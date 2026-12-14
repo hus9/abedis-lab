@@ -163,3 +163,253 @@
   topic: Why golden hour light looks different
   slug: golden-hour-light-different
   status: done
+- day: 33
+  category: Trading
+  topic: Stop-loss hunting, myth vs market mechanics
+  slug: stop-loss-hunting-myth-vs-market-mechanics
+  status: done
+- day: 34
+  category: AI
+  topic: Hallucinations, why LLMs bluff with confidence
+  slug: hallucinations-why-llms-bluff-with-confidence
+  status: pending
+- day: 35
+  category: Tech
+  topic: Why airplanes still run on 40-year-old code
+  slug: why-airplanes-run-on-40-year-old-code
+  status: pending
+- day: 36
+  category: Tinkering
+  topic: Why lens bokeh looks circular or cat-eyed
+  slug: why-lens-bokeh-looks-circular-or-cat-eyed
+  status: pending
+- day: 37
+  category: Trading
+  topic: Gamma squeeze, how options wag the stock market
+  slug: gamma-squeeze-how-options-wag-the-stock-market
+  status: pending
+- day: 38
+  category: AI
+  topic: Quantization, shrinking huge models onto a laptop
+  slug: quantization-shrinking-huge-models-onto-a-laptop
+  status: pending
+- day: 39
+  category: Tech
+  topic: SQLite, the tiny database running inside your phone
+  slug: sqlite-tiny-database-running-inside-your-phone
+  status: pending
+- day: 40
+  category: Tinkering
+  topic: How automatic watches wind themselves from wrist motion
+  slug: how-automatic-watches-wind-themselves-from-wrist-motion
+  status: pending
+- day: 41
+  category: Trading
+  topic: Fat-finger trades that shook global exchanges
+  slug: fat-finger-trades-that-shook-global-exchanges
+  status: pending
+- day: 42
+  category: AI
+  topic: Tokenizer quirks, why AI cannot count letters in strawberry
+  slug: tokenizer-quirks-why-ai-cannot-count-letters
+  status: pending
+- day: 43
+  category: Tech
+  topic: Why Ctrl+Alt+Del became a three-finger salute
+  slug: why-ctrl-alt-del-became-a-three-finger-salute
+  status: pending
+- day: 44
+  category: Tinkering
+  topic: Why vinyl records sound warmer than digital files
+  slug: why-vinyl-records-sound-warmer-than-digital
+  status: pending
+- day: 45
+  category: Trading
+  topic: Mean reversion vs momentum, the two moods of every market
+  slug: mean-reversion-vs-momentum-two-moods-of-markets
+  status: pending
+- day: 46
+  category: AI
+  topic: Mixture of Experts, why modern models wake up only part of their brain
+  slug: mixture-of-experts-models-wake-part-of-brain
+  status: pending
+- day: 47
+  category: Tech
+  topic: BGP hijacks, how one typo can reroute the internet
+  slug: bgp-hijacks-how-one-typo-reroutes-the-internet
+  status: pending
+- day: 48
+  category: Tinkering
+  topic: Why camera sensors use a Bayer grid of mostly green pixels
+  slug: why-camera-sensors-use-bayer-grid-green-pixels
+  status: pending
+- day: 49
+  category: Trading
+  topic: Order book depth, reading the poker table before you bet
+  slug: order-book-depth-reading-the-poker-table
+  status: pending
+- day: 50
+  category: AI
+  topic: MCP and tool use, giving AI models hands
+  slug: mcp-and-tool-use-giving-ai-models-hands
+  status: pending
+- day: 51
+  category: Tech
+  topic: Why time zones and leap seconds break production servers
+  slug: why-time-zones-and-leap-seconds-break-servers
+  status: pending
+- day: 52
+  category: Tinkering
+  topic: Why titanium watches feel warm while steel feels cold
+  slug: why-titanium-watches-feel-warm-steel-feels-cold
+  status: pending
+- day: 53
+  category: Trading
+  topic: Max pain theory, why options expire where most traders lose
+  slug: max-pain-theory-why-options-expire-where-traders-lose
+  status: pending
+- day: 54
+  category: AI
+  topic: LoRA adapters, teaching an old model new tricks cheaply
+  slug: lora-adapters-teaching-old-models-new-tricks
+  status: pending
+- day: 55
+  category: Tech
+  topic: How Git tracks history without storing duplicate files
+  slug: how-git-tracks-history-without-duplicate-files
+  status: pending
+- day: 56
+  category: Tinkering
+  topic: Why burr grinders beat blade grinders for every brew method
+  slug: why-burr-grinders-beat-blade-grinders
+  status: pending
+- day: 57
+  category: Trading
+  topic: Contango and backwardation, why futures prices disagree with spot
+  slug: contango-and-backwardation-futures-vs-spot
+  status: pending
+- day: 58
+  category: AI
+  topic: Reasoning models, what happens when AI thinks before speaking
+  slug: reasoning-models-when-ai-thinks-before-speaking
+  status: pending
+- day: 59
+  category: Tech
+  topic: Zero-downtime deployments, changing airplane engines mid-flight
+  slug: zero-downtime-deployments-changing-engines-mid-flight
+  status: pending
+- day: 60
+  category: Tinkering
+  topic: How mechanical rangefinders focus a lens using pure geometry
+  slug: how-mechanical-rangefinders-focus-using-geometry
+  status: pending
+- day: 61
+  category: Trading
+  topic: Drawdown math, why a 50 percent loss needs a 100 percent gain
+  slug: drawdown-math-why-50-percent-loss-needs-100-gain
+  status: pending
+- day: 62
+  category: AI
+  topic: Synthetic data collapse, what happens when AI trains on AI
+  slug: synthetic-data-collapse-ai-training-on-ai
+  status: pending
+- day: 63
+  category: Tech
+  topic: Why GPS satellites need Einstein's relativity to stay accurate
+  slug: why-gps-satellites-need-einsteins-relativity
+  status: pending
+- day: 64
+  category: Tinkering
+  topic: Why watch crystals use synthetic sapphire instead of glass
+  slug: why-watch-crystals-use-synthetic-sapphire
+  status: pending
+- day: 65
+  category: Trading
+  topic: Implied volatility crush, winning the direction and still losing money
+  slug: implied-volatility-crush-winning-direction-losing-money
+  status: pending
+- day: 66
+  category: AI
+  topic: KV cache, why long AI chats slow down and burn memory
+  slug: kv-cache-why-long-ai-chats-slow-down
+  status: pending
+- day: 67
+  category: Tech
+  topic: How Shazam identifies a song in 3 seconds inside a noisy cafe
+  slug: how-shazam-identifies-a-song-in-3-seconds
+  status: pending
+- day: 68
+  category: Tinkering
+  topic: Why cast iron seasoning turns liquid oil into a nonstick polymer
+  slug: why-cast-iron-seasoning-turns-oil-into-polymer
+  status: pending
+- day: 69
+  category: Trading
+  topic: Dark pools, where institutions trade without moving the ticker
+  slug: dark-pools-where-institutions-trade-quietly
+  status: pending
+- day: 70
+  category: AI
+  topic: Distillation, how a tiny model learns from a giant teacher
+  slug: distillation-how-tiny-model-learns-from-giant
+  status: pending
+- day: 71
+  category: Tech
+  topic: Rate limiters and token buckets, how APIs survive traffic spikes
+  slug: rate-limiters-and-token-buckets-surviving-spikes
+  status: pending
+- day: 72
+  category: Tinkering
+  topic: Why focal length compresses backgrounds even though perspective stays the same
+  slug: why-focal-length-compresses-backgrounds
+  status: pending
+- day: 73
+  category: Trading
+  topic: Correlation breakdown, why diversification fails during a crash
+  slug: correlation-breakdown-why-diversification-fails
+  status: pending
+- day: 74
+  category: AI
+  topic: Prompt injection, the SQL injection of the AI era
+  slug: prompt-injection-sql-injection-of-the-ai-era
+  status: pending
+- day: 75
+  category: Tech
+  topic: How QR codes still scan when a third of the sticker is torn off
+  slug: how-qr-codes-scan-when-partially-torn
+  status: pending
+- day: 76
+  category: Trading
+  topic: Renko charts, filtering out time to see pure price movement
+  slug: renko-charts-filtering-time-for-pure-price
+  status: pending
+- day: 77
+  category: AI
+  topic: Eval benchmarks, why AI leaderboards lie about real-world usefulness
+  slug: eval-benchmarks-why-ai-leaderboards-lie
+  status: pending
+- day: 78
+  category: Tech
+  topic: Why end-to-end encryption lets servers deliver messages they cannot read
+  slug: why-end-to-end-encryption-hides-messages-from-servers
+  status: pending
+- day: 79
+  category: Trading
+  topic: Market makers, how they profit when prices go nowhere
+  slug: market-makers-how-they-profit-flat-markets
+  status: pending
+- day: 80
+  category: AI
+  topic: Voice-to-text latency, how modern dictation feels instant
+  slug: voice-to-text-latency-how-dictation-feels-instant
+  status: pending
+- day: 81
+  category: Trading
+  topic: Bid-ask spread, the hidden toll booth on every market order
+  slug: bid-ask-spread-hidden-toll-booth-market-orders
+  status: pending
+- day: 82
+  category: Tinkering
+  topic: Why water chemistry changes how the exact same coffee beans taste
+  slug: why-water-chemistry-changes-coffee-taste
+  status: pending
