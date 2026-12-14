@@ -1,0 +1,76 @@
+<svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diag2-title">
+  <title id="diag2-title">Domino cascade of the May 6, 2010 Flash Crash from a $4.1B sell algorithm through stop-losses into $0.01 and $99,999 stub quotes until a 5-second pause stops it</title>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .good { fill: #2f7d53; }
+      .good-soft { fill: #dfeee5; }
+      .heading { font-family: 'Fraunces', Georgia, serif; font-size: 20px; font-weight: 700; fill: #1f1b16; }
+      .card-num { font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 26px; font-weight: 600; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 12.5px; fill: #4a423a; }
+    </style>
+  </defs>
+
+  <rect width="800" height="420" class="paper"/>
+
+  <text x="400" y="40" class="heading" text-anchor="middle">May 6, 2010: How blind market orders hit joke quotes</text>
+
+  <!-- Domino 1 (tilted right) -->
+  <g transform="translate(115, 225) rotate(14)">
+    <rect x="-66" y="-110" width="132" height="210" rx="10" fill="#1f1b16"/>
+    <text x="0" y="-76" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#f4d9cb" text-anchor="middle">TRIGGER</text>
+    <text x="0" y="-32" class="card-num" fill="#f7f3ec" text-anchor="middle">$4.1B</text>
+    <text x="0" y="-8" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#f7f3ec" text-anchor="middle">sell algorithm</text>
+    <line x1="-42" y1="12" x2="42" y2="12" stroke="#4a423a" stroke-width="1.5"/>
+    <text x="0" y="38" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ebe4d6" text-anchor="middle">75,000 E-Mini</text>
+    <text x="0" y="56" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ebe4d6" text-anchor="middle">contracts drain</text>
+    <text x="0" y="74" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#ebe4d6" text-anchor="middle">resting bids</text>
+  </g>
+
+  <!-- Domino 2 (tilted right) -->
+  <g transform="translate(295, 225) rotate(18)">
+    <rect x="-66" y="-110" width="132" height="210" rx="10" fill="#ebe4d6" stroke="#1f1b16" stroke-width="2.5"/>
+    <text x="0" y="-76" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#d6552b" text-anchor="middle">CASCADE</text>
+    <text x="0" y="-32" class="card-num" fill="#1f1b16" text-anchor="middle">STOPS</text>
+    <text x="0" y="-8" class="label" text-anchor="middle">fire at once</text>
+    <line x1="-42" y1="12" x2="42" y2="12" stroke="#c3b9a8" stroke-width="1.5"/>
+    <text x="0" y="38" class="sub" text-anchor="middle">Hidden stops turn</text>
+    <text x="0" y="56" class="sub" text-anchor="middle">into blind market</text>
+    <text x="0" y="74" class="sub" text-anchor="middle">orders at any price</text>
+  </g>
+
+  <!-- Domino 3 (tilted steeply into stub quotes, orange highlight) -->
+  <g transform="translate(475, 228) rotate(22)">
+    <rect x="-70" y="-110" width="140" height="210" rx="10" fill="#d6552b"/>
+    <text x="0" y="-76" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#f7f3ec" text-anchor="middle">STUB QUOTES</text>
+    <text x="0" y="-36" class="card-num" fill="#f7f3ec" text-anchor="middle">$0.01</text>
+    <text x="0" y="-12" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#f4d9cb" text-anchor="middle">and $99,999</text>
+    <line x1="-44" y1="10" x2="44" y2="10" stroke="#f4d9cb" stroke-width="1.5" opacity="0.6"/>
+    <text x="0" y="36" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#f7f3ec" text-anchor="middle">20,000+ trades fill</text>
+    <text x="0" y="54" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#f7f3ec" text-anchor="middle">against placeholder</text>
+    <text x="0" y="72" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#f7f3ec" text-anchor="middle">quotes (&gt;60% off)</text>
+  </g>
+
+  <!-- Upright Wall / Circuit Breaker stopping the cascade -->
+  <g transform="translate(675, 220)">
+    <rect x="-72" y="-116" width="144" height="220" rx="10" class="good-soft" stroke="#2f7d53" stroke-width="3"/>
+    <text x="0" y="-82" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#2f7d53" text-anchor="middle">CIRCUIT BREAKER</text>
+    <text x="0" y="-34" class="card-num" fill="#2f7d53" text-anchor="middle">5 sec</text>
+    <text x="0" y="-8" class="label" text-anchor="middle">trading pause</text>
+    <line x1="-44" y1="12" x2="44" y2="12" stroke="#2f7d53" stroke-width="1.5" opacity="0.4"/>
+    <text x="0" y="40" class="sub" text-anchor="middle">Halts the panic,</text>
+    <text x="0" y="58" class="sub" text-anchor="middle">lets books refill,</text>
+    <text x="0" y="76" class="sub" text-anchor="middle">snaps prices back</text>
+  </g>
+
+  <!-- Ground line -->
+  <line x1="40" y1="342" x2="760" y2="342" stroke="#1f1b16" stroke-width="2.5"/>
+
+  <!-- Caption -->
+  <text x="400" y="388" class="sub" text-anchor="middle">Source: Joint SEC &amp; CFTC Report on the Market Events of May 6, 2010</text>
+</svg>

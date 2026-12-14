@@ -1,0 +1,82 @@
+---
+title: "Real Blue-Chip Stocks Sold for $0.01 While Others Traded for $100,000"
+gist: "Nobody can see your stop-loss on a public exchange, yet it still gets hit because retail traders cluster at the same obvious prices — turning small accounts into the liquidity whales need."
+category: Trading
+topic: "Stop-loss hunting, myth vs market mechanics"
+pubDate: 2026-12-14
+readingTime: 6
+---
+
+import CompareCard from '../../components/CompareCard.astro';
+
+On May 6, 2010, real blue-chip stocks sold for a penny while other stocks traded for $100,000. A $4.1 billion sell algorithm had knocked over a row of hidden exit orders, and only a 5-second trading pause snapped prices back.
+
+If you have ever watched a price dip one tick below your exit line, knock you out of a trade, and immediately reverse without you, it feels personal. It feels like someone on Wall Street is watching your screen. They aren't — what hit you is pure market plumbing.
+
+![An editorial diagram of a giant dark whale gliding toward a dense pool of small orange stop-loss flags clustered right under the 1.1000 round-number line, while a lone retail trader watches a small screen](../../assets/posts/stop-loss-hunting-myth-vs-market-mechanics/hero.svg)
+
+## The crowded movie theater
+
+Picture a packed movie theater where everyone quietly makes the same plan: if the fire alarm rings, run for the exit.
+
+When the alarm finally goes off, nobody in the projection booth is targeting *you* personally. Everyone just picked the same narrow door, and everyone tries to shove through it at the exact same second.
+
+In trading, that fire alarm is a **stop-loss** — an automatic instruction to close your trade if the price reaches a line you set. The narrow door is a thin **order book** — the public list of buyers and sellers waiting at each price. And the stampede is a **market-order cascade**, where everyone's automatic exit fires at once.
+
+## Nobody can see your stop anyway
+
+On exchange-traded markets, market makers — the firms constantly quoting buy and sell prices — cannot even see your individual stop-loss order.
+
+A standard **limit order** (an order to buy or sell at a specific price or better) sits right out in the open on the public order book. A stop-loss does not. Exchanges tuck stop-losses into a hidden stop book, or your broker holds them privately, until the trigger price is actually touched.
+
+Even if a multi-billion-dollar fund could spot your 1-lot or 100-share order, chasing it would make zero financial sense. You are not worth the effort.
+
+## You aren't hunted. You're whale food.
+
+So if nobody can see your stop-loss, why does price still tap it and reverse right after?
+
+Because retail traders all read the same textbooks. Those textbooks tell everyone to park their stops in the exact same obvious spots: 1 tick below a double bottom (a floor price that held twice), just past a recent peak or dip (a swing high or low), or right next to a neat round number.
+
+Former Federal Reserve Bank of New York economist Carol L. Osler showed this in a study of foreign exchange order books (Staff Report No. 150). She found that sell stops pile up tightly just below round numbers — such as 1.1000 or 1.3000 in EUR/USD — while buy stops cluster just above them.
+
+That turns a crowd of small traders into one massive puddle of orders. Meanwhile, big institutions have a real problem: they cannot execute huge block orders at a single price without severe **slippage** (getting worse fills as their order eats through every available buyer or seller).
+
+So price naturally gravitates toward those clustered stop-loss pools. The moment price touches the round number, every hidden stop wakes up and turns into an immediate **market order** — an instruction to trade right now at whatever waiting buyers or sellers are left. Those forced market orders hand the big fund the exact opposing orders — the liquidity — it needs to fill a giant position. Once the whale has drunk its fill, the rush ends and price reverses.
+
+![Diagram showing EUR/USD price dipping just below the 1.1000 round number to trigger a dense cluster of hidden stop-losses into forced market sell orders, filling a large institutional buy order before reversing upward](../../assets/posts/stop-loss-hunting-myth-vs-market-mechanics/diagram.svg)
+
+<CompareCard
+  caption="What feels like a sniper shot is usually just a crowded exit."
+  rows={[
+    { term: "The myth", meaning: "A market maker spots your stop and pushes price to steal your trade" },
+    { term: "Where stops live", meaning: "Hidden in an exchange stop book or held by your broker until triggered" },
+    { term: "Why price goes there", meaning: "Big funds need clustered stops to fill massive orders without slippage" },
+    { term: "Why it reverses", meaning: "Once forced market orders fill the big trade, the wave of pressure ends" },
+  ]}
+/>
+
+## When joke quotes cost $100,000
+
+Once a stop-loss converts into a market order, it stops caring about price. It aggressively consumes whatever waiting bids or offers remain on the book, creating a sudden burst of directional pressure.
+
+In Carol Osler's currency research, breaching those round-number clusters caused discontinuous, "gappy" price drops because the sudden wave of market orders ate straight through thin pockets of liquidity.
+
+The wildest real-world example hit on May 6, 2010, during the Flash Crash — later detailed in an SEC and CFTC findings report. A $4.1 billion sell algorithm unloaded 75,000 E-Mini S&P 500 contracts, draining available buy orders below 1,050 contracts and setting off a wave of automated stop-loss market orders.
+
+Here is the genuinely absurd part. Market makers who didn't want to trade in the middle of the storm still had to post quotes to satisfy exchange rules. So they parked fake placeholder "stub quotes" on the book: offering to buy at **$0.01** and sell at **$99,999**.
+
+Because panicked stop-losses turn into blind market orders, they walked straight up to those placeholders and filled against them. Over 20,000 trades across more than 300 securities executed more than 60% away from pre-crash levels — selling real blue-chip stocks for a penny and buying others for $100,000 — before a 5-second trading pause snapped prices back.
+
+![Domino cascade diagram of the May 6, 2010 Flash Crash showing a $4.1 billion sell algorithm triggering automated stop-losses into $0.01 and $99,999 placeholder stub quotes before a 5-second trading pause stops the cascade](../../assets/posts/stop-loss-hunting-myth-vs-market-mechanics/diagram-2.svg)
+
+## The one place hunting actually happens
+
+On exchange-traded markets, hunting your individual stop is economically pointless. There is, however, one real exception.
+
+Unscrupulous offshore or **B-book** CFD and forex brokers — firms that take the opposite side of retail trades in-house — profit when their clients lose. Some have been caught widening their **spread** (the gap between buy and sell prices) during low-liquidity hours specifically to clip tight retail stops.
+
+## How to stay out of the stampede
+
+You can't stop a multi-billion-dollar fund from needing liquidity, and you can't rewrite exchange order books. You *can* stop standing in the most obvious doorway in the room.
+
+Instead of placing a textbook stop 1 tick below a swing low or right under a round number, traders use the **Average True Range (ATR)** indicator — a measure of normal market noise — to add a volatility buffer. Pushing your stop outside everyday price swings keeps you clear of the crowd when the fire alarm goes off.

@@ -1,0 +1,104 @@
+<svg viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diag1-title">
+  <title id="diag1-title">EUR/USD price dipping just under 1.1000 to trigger clustered stop-losses into market orders, filling a whale buy order before reversing</title>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .good { fill: #2f7d53; }
+      .good-soft { fill: #dfeee5; }
+      .grid { stroke: #e3dccf; stroke-width: 1.5; fill: none; }
+      .heading { font-family: 'Fraunces', Georgia, serif; font-size: 20px; font-weight: 700; fill: #1f1b16; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 12.5px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 13px; font-weight: 600; fill: #1f1b16; }
+    </style>
+  </defs>
+
+  <rect width="800" height="440" class="paper"/>
+
+  <text x="400" y="38" class="heading" text-anchor="middle">EUR/USD: How a clustered stop pool flips price around</text>
+
+  <!-- Chart frame -->
+  <g transform="translate(65, 65)">
+    <!-- Background grid -->
+    <line x1="0" y1="30" x2="670" y2="30" class="grid"/>
+    <line x1="0" y1="90" x2="670" y2="90" class="grid"/>
+    <line x1="0" y1="210" x2="670" y2="210" class="grid"/>
+    <line x1="0" y1="270" x2="670" y2="270" class="grid"/>
+
+    <!-- Round number 1.1000 dashed threshold -->
+    <line x1="0" y1="150" x2="670" y2="150" stroke="#1f1b16" stroke-width="2" stroke-dasharray="8 6"/>
+    <rect x="-56" y="137" width="66" height="26" rx="4" class="ink"/>
+    <text x="-23" y="155" font-family="'IBM Plex Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#f7f3ec" text-anchor="middle">1.1000</text>
+
+    <!-- Hidden stop cluster band just under 1.1000 -->
+    <rect x="176" y="158" width="244" height="66" rx="8" class="accent-soft" stroke="#d6552b" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="298" y="213" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#d6552b" text-anchor="middle">hidden stop book (1.0995&#8211;1.0999)</text>
+
+    <!-- Stop flags / dots inside band -->
+    <g fill="#d6552b">
+      <circle cx="220" cy="176" r="5"/>
+      <circle cx="242" cy="182" r="5"/>
+      <circle cx="264" cy="174" r="5"/>
+      <circle cx="286" cy="186" r="5"/>
+      <circle cx="308" cy="178" r="5"/>
+      <circle cx="330" cy="184" r="5"/>
+      <circle cx="352" cy="175" r="5"/>
+      <circle cx="374" cy="182" r="5"/>
+    </g>
+
+    <!-- Price path: approaches, dips under 1.1000, sweeps cluster, snaps up -->
+    <path d="M 15 104
+             L 85 122
+             L 145 108
+             L 200 132
+             L 240 144
+             L 272 192
+             L 310 198
+             L 345 186
+             L 405 130
+             L 485 92
+             L 575 62
+             L 650 38"
+          fill="none" stroke="#1f1b16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Accent highlight on the sweep segment -->
+    <path d="M 240 144 L 272 192 L 310 198 L 345 186"
+          fill="none" stroke="#d6552b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Arrow head at end of reversal -->
+    <polygon points="654,36 638,34 645,48" class="good"/>
+
+    <!-- Step 1 badge -->
+    <circle cx="115" cy="92" r="13" class="ink"/>
+    <text x="115" y="97" font-family="'IBM Plex Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#f7f3ec" text-anchor="middle">1</text>
+    <text x="115" y="54" class="label" text-anchor="middle">Retail parks stops</text>
+    <text x="115" y="70" class="sub" text-anchor="middle">just under 1.1000</text>
+
+    <!-- Step 2 badge + cascade arrows -->
+    <circle cx="298" cy="245" r="13" class="accent"/>
+    <text x="298" y="250" font-family="'IBM Plex Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#f7f3ec" text-anchor="middle">2</text>
+    <text x="298" y="272" class="label" text-anchor="middle">Dip triggers market sell orders</text>
+    <text x="298" y="288" class="sub" text-anchor="middle">everyone sells at once</text>
+
+    <!-- Step 3 institutional fill box -->
+    <rect x="440" y="180" width="242" height="68" rx="8" class="good-soft" stroke="#2f7d53" stroke-width="2"/>
+    <circle cx="460" cy="202" r="12" class="good"/>
+    <text x="460" y="207" font-family="'IBM Plex Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#f7f3ec" text-anchor="middle">3</text>
+    <text x="480" y="206" class="label">Whale buy order fills</text>
+    <text x="454" y="231" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4a423a">Absorbs forced sells without slippage</text>
+
+    <!-- Connector from sweep box edge to whale box -->
+    <path d="M 420 198 L 438 206" fill="none" stroke="#2f7d53" stroke-width="2.5" stroke-dasharray="4 3"/>
+
+    <!-- Step 4 reversal callout -->
+    <circle cx="540" cy="48" r="13" class="good"/>
+    <text x="540" y="53" font-family="'IBM Plex Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#f7f3ec" text-anchor="middle">4</text>
+    <text x="540" y="22" class="label" text-anchor="middle">Selling pressure ends &#8594; price reverses</text>
+  </g>
+
+  <text x="400" y="416" class="sub" text-anchor="middle">Based on Carol L. Osler&#8217;s NY Fed order-book study (Staff Report No. 150)</text>
+</svg>

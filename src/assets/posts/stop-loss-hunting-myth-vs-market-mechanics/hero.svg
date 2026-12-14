@@ -1,0 +1,112 @@
+<svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">A giant whale gliding toward a pool of small orange stop-loss flags clustered under a round number while a lone trader watches a screen</title>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .grid { stroke: #e3dccf; stroke-width: 1.5; fill: none; }
+      .title { font-family: 'Fraunces', Georgia, serif; font-size: 21px; font-weight: 700; fill: #1f1b16; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 14px; font-weight: 600; fill: #1f1b16; }
+      .mono-accent { font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 13px; font-weight: 600; fill: #d6552b; }
+    </style>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="420" class="paper"/>
+
+  <!-- Subtle chart gridlines -->
+  <g class="grid">
+    <line x1="60" y1="80" x2="740" y2="80"/>
+    <line x1="60" y1="240" x2="740" y2="240"/>
+    <line x1="60" y1="320" x2="740" y2="320"/>
+  </g>
+
+  <!-- Round number level line -->
+  <line x1="60" y1="140" x2="740" y2="140" stroke="#1f1b16" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="646" y="114" width="94" height="28" rx="4" fill="#1f1b16"/>
+  <text x="693" y="133" font-family="'IBM Plex Mono', Menlo, monospace" font-size="14" font-weight="600" fill="#f7f3ec" text-anchor="middle">1.1000</text>
+  <text x="634" y="132" class="sub" text-anchor="end">obvious round-number line</text>
+
+  <!-- Liquidity pool zone right under 1.1000 -->
+  <rect x="380" y="148" width="350" height="84" rx="12" class="accent-soft" stroke="#d6552b" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="555" y="222" class="mono-accent" text-anchor="middle">clustered retail stop-losses</text>
+
+  <!-- Dense row of small orange stop-loss flags under 1.1000 -->
+  <g id="stop-flags">
+    <!-- Row 1 -->
+    <g transform="translate(410, 186)"><line x1="0" y1="0" x2="0" y2="-24" stroke="#1f1b16" stroke-width="2"/><polygon points="0,-24 18,-18 0,-12" class="accent"/></g>
+    <g transform="translate(444, 192)"><line x1="0" y1="0" x2="0" y2="-24" stroke="#1f1b16" stroke-width="2"/><polygon points="0,-24 18,-18 0,-12" class="accent"/></g>
+    <g transform="translate(478, 184)"><line x1="0" y1="0" x2="0" y2="-24" stroke="#1f1b16" stroke-width="2"/><polygon points="0,-24 18,-18 0,-12" class="accent"/></g>
+    <g transform="translate(512, 190)"><line x1="0" y1="0" x2="0" y2="-24" stroke="#1f1b16" stroke-width="2"/><polygon points="0,-24 18,-18 0,-12" class="accent"/></g>
+    <g transform="translate(546, 185)"><line x1="0" y1="0" x2="0" y2="-24" stroke="#1f1b16" stroke-width="2"/><polygon points="0,-24 18,-18 0,-12" class="accent"/></g>
+    <g transform="translate(580, 191)"><line x1="0" y1="0" x2="0" y2="-24" stroke="#1f1b16" stroke-width="2"/><polygon points="0,-24 18,-18 0,-12" class="accent"/></g>
+    <g transform="translate(614, 184)"><line x1="0" y1="0" x2="0" y2="-24" stroke="#1f1b16" stroke-width="2"/><polygon points="0,-24 18,-18 0,-12" class="accent"/></g>
+    <g transform="translate(648, 189)"><line x1="0" y1="0" x2="0" y2="-24" stroke="#1f1b16" stroke-width="2"/><polygon points="0,-24 18,-18 0,-12" class="accent"/></g>
+    <g transform="translate(682, 186)"><line x1="0" y1="0" x2="0" y2="-24" stroke="#1f1b16" stroke-width="2"/><polygon points="0,-24 18,-18 0,-12" class="accent"/></g>
+  </g>
+
+  <!-- Giant geometric whale gliding from left toward the stop pool -->
+  <g transform="translate(72, 112)">
+    <!-- Whale tail & body -->
+    <path d="M 38 72
+             C 30 56, 8 44, 0 38
+             C 16 40, 34 48, 46 60
+             C 56 44, 62 28, 70 18
+             C 68 34, 62 52, 56 64
+             C 104 28, 198 18, 260 44
+             C 286 55, 298 72, 294 86
+             C 290 100, 266 108, 232 110
+             C 166 114, 96 104, 52 84
+             Z"
+          class="ink"/>
+    <!-- Belly accent stripe -->
+    <path d="M 118 96 C 170 106, 234 106, 276 92 C 254 96, 184 98, 128 88 Z" fill="#ebe4d6"/>
+    <!-- Eye -->
+    <circle cx="256" cy="70" r="4" fill="#f7f3ec"/>
+    <!-- Fin -->
+    <path d="M 186 92 C 174 114, 152 122, 144 118 C 154 108, 162 98, 168 88 Z" class="ink"/>
+    <!-- Label -->
+    <text x="178" y="10" class="label" text-anchor="middle">institutional order</text>
+  </g>
+
+  <!-- Motion lines toward cluster -->
+  <g stroke="#d6552b" stroke-width="2.5" stroke-linecap="round">
+    <line x1="354" y1="184" x2="372" y2="184"/>
+    <polyline points="365,178 373,184 365,190" fill="none"/>
+  </g>
+
+  <!-- Lone trader at bottom-left staring at a small screen -->
+  <g transform="translate(76, 264)">
+    <!-- Desk -->
+    <rect x="0" y="66" width="150" height="6" rx="3" class="ink"/>
+    <!-- Monitor -->
+    <rect x="52" y="16" width="84" height="46" rx="5" fill="#f7f3ec" stroke="#1f1b16" stroke-width="2.5"/>
+    <rect x="88" y="62" width="12" height="5" class="ink"/>
+    <!-- Mini chart on screen -->
+    <polyline points="62,48 78,42 94,45 110,54 126,34" fill="none" stroke="#1f1b16" stroke-width="2"/>
+    <circle cx="110" cy="54" r="3.5" class="accent"/>
+    <!-- Trader silhouette -->
+    <circle cx="24" cy="24" r="12" class="ink"/>
+    <path d="M 6 66 C 6 44, 42 44, 42 66 Z" class="ink"/>
+    <!-- Speech/thought callout -->
+    <rect x="166" y="20" width="236" height="44" rx="8" class="raised" stroke="#e3dccf" stroke-width="1.5"/>
+    <text x="284" y="40" class="label" text-anchor="middle">&#8220;Did they target MY stop?!&#8221;</text>
+    <text x="284" y="56" class="sub" text-anchor="middle">100 shares in a hidden order book</text>
+  </g>
+
+  <!-- Explanatory takeaway pill on right -->
+  <g transform="translate(502, 268)">
+    <rect x="0" y="16" width="238" height="48" rx="8" fill="#1f1b16"/>
+    <text x="119" y="38" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#f7f3ec" text-anchor="middle">Not personal &#8212; just liquidity.</text>
+    <text x="119" y="55" font-family="'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#f4d9cb" text-anchor="middle">Whales need your crowd to fill.</text>
+  </g>
+
+  <!-- Footer caption -->
+  <text x="400" y="396" class="sub" text-anchor="middle">Nobody is watching your screen &#8212; a crowd of traders just picked the exact same spot</text>
+</svg>
