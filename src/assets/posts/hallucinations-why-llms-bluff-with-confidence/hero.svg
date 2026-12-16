@@ -1,0 +1,150 @@
+<svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">A confident robot at a school desk bubbling in every circle on a multiple-choice exam without reading the questions, beside a scoreboard that reads Blank = 0, Lucky Guess = +1</title>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .grid { stroke: #e3dccf; stroke-width: 1.5; fill: none; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #4a423a; }
+    </style>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="420" class="paper"/>
+
+  <!-- Subtle editorial gridlines -->
+  <g class="grid">
+    <line x1="48" y1="68" x2="752" y2="68"/>
+    <line x1="48" y1="158" x2="752" y2="158"/>
+    <line x1="48" y1="248" x2="752" y2="248"/>
+    <line x1="48" y1="338" x2="752" y2="338"/>
+  </g>
+
+  <!-- Header label -->
+  <text x="52" y="46" font-family="'IBM Plex Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#d6552b" letter-spacing="1.5">EXAM HALL · 4,300+ QUESTIONS</text>
+
+  <!-- Left scene: Robot at school desk bubbling exam sheet -->
+  <g transform="translate(46, 76)">
+    <!-- Unread question booklet pushed to the far left -->
+    <g transform="translate(8, 148) rotate(-10)">
+      <rect x="0" y="0" width="80" height="60" rx="4" fill="#ebe4d6" stroke="#1f1b16" stroke-width="2"/>
+      <line x1="12" y1="15" x2="66" y2="15" stroke="#4a423a" stroke-width="2" stroke-dasharray="6 4"/>
+      <line x1="12" y1="27" x2="60" y2="27" stroke="#4a423a" stroke-width="2" stroke-dasharray="8 4"/>
+      <line x1="12" y1="39" x2="52" y2="39" stroke="#4a423a" stroke-width="2" stroke-dasharray="5 5"/>
+      <text x="40" y="53" font-family="'IBM Plex Mono', Menlo, monospace" font-size="9" font-weight="600" fill="#4a423a" text-anchor="middle">UNREAD</text>
+    </g>
+
+    <!-- Robot body behind desk -->
+    <!-- Antenna -->
+    <line x1="148" y1="14" x2="148" y2="34" stroke="#1f1b16" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="148" cy="12" r="7" class="accent"/>
+
+    <!-- Robot head -->
+    <rect x="106" y="34" width="84" height="62" rx="14" class="ink"/>
+    <!-- Confident visor + eyes -->
+    <rect x="118" y="48" width="60" height="22" rx="6" fill="#211c16" stroke="#d6552b" stroke-width="2"/>
+    <circle cx="134" cy="59" r="4.5" class="accent"/>
+    <circle cx="162" cy="59" r="4.5" class="accent"/>
+    <!-- Smug smile line -->
+    <path d="M 132 80 Q 148 88 166 78" fill="none" stroke="#f7f3ec" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Robot torso -->
+    <rect x="94" y="102" width="108" height="86" rx="16" class="ink"/>
+    <rect x="120" y="122" width="56" height="28" rx="6" fill="#211c16" stroke="#4a423a" stroke-width="1.5"/>
+    <text x="148" y="140" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#f47b4f" text-anchor="middle">100% SURE</text>
+
+    <!-- School desk top -->
+    <rect x="0" y="182" width="396" height="14" rx="5" class="ink"/>
+    <!-- Desk legs -->
+    <rect x="24" y="196" width="10" height="84" rx="3" class="ink"/>
+    <rect x="362" y="196" width="10" height="84" rx="3" class="ink"/>
+
+    <!-- Answer bubble sheet positioned clearly to the right of the robot -->
+    <g transform="translate(230, 108)">
+      <rect x="0" y="0" width="144" height="148" rx="8" fill="#ffffff" stroke="#1f1b16" stroke-width="2.5"/>
+      <rect x="0" y="0" width="144" height="26" rx="7" class="raised"/>
+      <text x="72" y="17" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#1f1b16" text-anchor="middle">ANSWER SHEET</text>
+
+      <!-- Columns A B C D -->
+      <text x="42" y="42" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10" fill="#4a423a" text-anchor="middle">A</text>
+      <text x="68" y="42" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10" fill="#4a423a" text-anchor="middle">B</text>
+      <text x="94" y="42" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10" fill="#4a423a" text-anchor="middle">C</text>
+      <text x="120" y="42" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10" fill="#4a423a" text-anchor="middle">D</text>
+
+      <!-- Row 1 -->
+      <text x="16" y="61" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" fill="#4a423a">1</text>
+      <circle cx="42" cy="57" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="68" cy="57" r="7" class="accent"/>
+      <circle cx="94" cy="57" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="120" cy="57" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+
+      <!-- Row 2 -->
+      <text x="16" y="83" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" fill="#4a423a">2</text>
+      <circle cx="42" cy="79" r="7" class="accent"/>
+      <circle cx="68" cy="79" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="94" cy="79" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="120" cy="79" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+
+      <!-- Row 3 -->
+      <text x="16" y="105" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" fill="#4a423a">3</text>
+      <circle cx="42" cy="101" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="68" cy="101" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="94" cy="101" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="120" cy="101" r="7" class="accent"/>
+
+      <!-- Row 4 -->
+      <text x="16" y="127" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" fill="#4a423a">4</text>
+      <circle cx="42" cy="123" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="68" cy="123" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="94" cy="123" r="7" class="accent"/>
+      <circle cx="120" cy="123" r="7" fill="none" stroke="#1f1b16" stroke-width="1.5"/>
+    </g>
+
+    <!-- Robot arm reaching under/beside the sheet to bubble Row 4 C without covering rows 1-3 -->
+    <path d="M 198 158 Q 204 232 288 266" fill="none" stroke="#1f1b16" stroke-width="11" stroke-linecap="round"/>
+    <g transform="translate(319, 236) rotate(36)">
+      <rect x="-5" y="0" width="10" height="44" rx="2" class="accent" stroke="#1f1b16" stroke-width="2"/>
+      <polygon points="-5,0 5,0 0,-12" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="0" cy="-12" r="2" class="ink"/>
+    </g>
+
+    <!-- Speech bubble from robot -->
+    <rect x="216" y="20" width="164" height="48" rx="10" class="raised" stroke="#1f1b16" stroke-width="2"/>
+    <text x="298" y="42" class="label" text-anchor="middle">&#8220;Never leave a blank!&#8221;</text>
+    <text x="298" y="58" class="sub" text-anchor="middle">guesses every single row</text>
+  </g>
+
+  <!-- Right side: Scoreboard card -->
+  <g transform="translate(474, 76)">
+    <rect x="0" y="0" width="276" height="278" rx="12" fill="#ebe4d6" stroke="#1f1b16" stroke-width="2.5"/>
+    <!-- Dark scoreboard header -->
+    <rect x="0" y="0" width="276" height="52" rx="11" class="ink"/>
+    <rect x="0" y="38" width="276" height="14" class="ink"/>
+    <text x="138" y="32" font-family="'IBM Plex Mono', Menlo, monospace" font-size="14" font-weight="600" fill="#f7f3ec" text-anchor="middle" letter-spacing="1.2">BENCHMARK SCOREBOARD</text>
+
+    <!-- Row 1: Blank = 0 -->
+    <rect x="20" y="72" width="236" height="68" rx="8" fill="#f7f3ec" stroke="#e3dccf" stroke-width="1.5"/>
+    <text x="36" y="100" class="label">Blank</text>
+    <text x="36" y="120" class="sub">&#8220;I don&#8217;t know&#8221;</text>
+    <rect x="176" y="84" width="64" height="44" rx="8" class="raised" stroke="#1f1b16" stroke-width="1.5"/>
+    <text x="208" y="113" font-family="'IBM Plex Mono', Menlo, monospace" font-size="22" font-weight="600" fill="#4a423a" text-anchor="middle">0</text>
+
+    <!-- Row 2: Lucky Guess = +1 -->
+    <rect x="20" y="156" width="236" height="68" rx="8" class="accent-soft" stroke="#d6552b" stroke-width="2"/>
+    <text x="36" y="184" class="label">Lucky Guess</text>
+    <text x="36" y="204" class="sub">Bluff pays off</text>
+    <rect x="176" y="168" width="64" height="44" rx="8" class="accent"/>
+    <text x="208" y="197" font-family="'IBM Plex Mono', Menlo, monospace" font-size="22" font-weight="600" fill="#f7f3ec" text-anchor="middle">+1</text>
+
+    <!-- Bottom rule note -->
+    <text x="138" y="256" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#1f1b16" text-anchor="middle">GPT-4o SimpleQA: &lt;40% accuracy</text>
+  </g>
+
+  <!-- Footer caption -->
+  <text x="400" y="396" class="sub" text-anchor="middle">When honesty scores zero, guessing every question is the winning strategy</text>
+</svg>

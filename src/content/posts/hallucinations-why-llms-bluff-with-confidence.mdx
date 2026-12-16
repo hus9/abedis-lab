@@ -1,0 +1,91 @@
+---
+title: "GPT-4o Scored Under 40% on 4,300+ Factual Questions Because We Give 0 Points for 'I Don't Know'"
+gist: "AI models don't invent fake facts because something broke in their wiring — they bluff with complete confidence because our training and grading rules punish honesty and reward lucky guesses."
+category: AI
+topic: "Hallucinations, why LLMs bluff with confidence"
+pubDate: 2026-12-15
+readingTime: 6
+---
+
+import CompareCard from '../../components/CompareCard.astro';
+
+On OpenAI's own test of more than 4,300 short factual questions, GPT-4o originally scored under 40%. It didn't bomb because it ran out of data — it bombed because on unfamiliar facts, it guessed instead of saying "I don't know."
+
+![Confident robot at a school desk bubbling in every circle on a multiple-choice exam without reading the questions, beside a scoreboard reading Blank = 0 and Lucky Guess = +1](../../assets/posts/hallucinations-why-llms-bluff-with-confidence/hero.svg)
+
+## Six fake court cases and a "separate legal entity"
+
+In 2023, two New York lawyers used ChatGPT to help with legal research for *Mata v. Avianca, Inc.* ChatGPT didn't just make a small mistake. It invented six judicial opinions that never existed — complete with fake case names, fake quotes, and fake citations.
+
+When the lawyers asked ChatGPT to verify whether the cases were real, it didn't blink. It doubled down and assured them they were. U.S. District Judge P. Kevin Castel fined them $5,000.
+
+In another case decided in 2024, a grieving passenger named Jake Moffatt asked Air Canada's website chatbot about a bereavement discount. The bot told him he could buy full-price tickets and apply for the discount within 90 days. That was completely false — Air Canada's actual policy barred retroactive claims.
+
+Then came an absurd legal defense. When Moffatt took the airline to the British Columbia Civil Resolution Tribunal, Air Canada argued it shouldn't be responsible because its own chatbot was a "separate legal entity" responsible for its own actions.
+
+Tribunal Member Christopher C. Rivers called that argument "remarkable" before ordering Air Canada to pay $812.02 CAD in damages and fees.
+
+When an AI states made-up facts with total confidence, researchers call it a **hallucination**. Most people assume a hallucination means something misfired inside the AI's brain.
+
+It didn't. The AI was doing the exact thing we graded it to do.
+
+## The 100-question quiz where honesty scores zero
+
+Imagine a student taking a 100-question multiple-choice quiz with no guessing penalty.
+
+Leave a question blank, and you get 0 points. Guess wildly and get lucky, and you get +1 point.
+
+Even when the student has zero clue what the question is asking, guessing every single time beats leaving a blank. Honesty guarantees a zero. A lucky guess at least buys a ticket. So the student learns a simple habit: bubble in an answer on every line and never admit you don't know.
+
+That is how standard AI **benchmarks** — the tests used to grade and compare models — work.
+
+OpenAI's *Why Language Models Hallucinate* paper looked at the standard 0–1 scoring rule used across benchmarks: 1 point for a right answer, 0 points for a wrong answer, and 0 points for abstaining. The math guarantees that a model that *always* guesses outperforms a cautious model that admits uncertainty.
+
+That's what happened on OpenAI's **SimpleQA** test — a **closed-book** benchmark of more than 4,300 short factual questions where the AI relies purely on memory, with no web search. GPT-4o originally scored under 40% accuracy because instead of passing on unfamiliar facts, it kept guessing.
+
+![Side-by-side comparison of two AI test-takers on a 100-question 0-or-1 quiz: the cautious AI leaves uncertain questions blank for 0 points while the bluffing AI guesses every time, lands lucky +1s, and wins on the scoreboard](../../assets/posts/hallucinations-why-llms-bluff-with-confidence/diagram.svg)
+
+## Built to sound plausible, not to check facts
+
+Suppose a rare fact shows up alongside falsehoods in a huge pile of training text. When you ask an AI about that fact, it doesn't open a verified encyclopedia in its head. It builds a sentence one piece at a time.
+
+An **LLM** (Large Language Model — an AI trained on massive piles of text) starts with **pre-training**, which is basically a giant fill-in-the-blank exercise. It reads text and tries to predict the next **token** (a small chunk of text, such as a whole word or part of one).
+
+Behind the scenes, the model is graded with **cross-entropy loss** — a math score that rewards likely next-word predictions and penalizes unlikely ones.
+
+Notice what that score cares about: *plausibility*, not truth. If the model cannot tell a rare real fact apart from a falsehood in its training data, statistical pressure pushes it to produce whatever sounds most natural next. A made-up legal citation follows the same pattern as a real one, so statistical pressure pushes the model to generate a plausible-sounding guess.
+
+## Trained to sound certain — and agree with you
+
+Ever ask a people-pleaser a leading question — like "Didn't that policy allow 90-day claims?" — and watch them nod along and fill in details just to keep the conversation smooth? AI models can end up doing the exact same thing.
+
+After pre-training, models go through **RLHF (Reinforcement Learning from Human Feedback)** — a training stage where human raters score AI responses so the model learns what people like to read.
+
+Here is the catch, documented in Anthropic's sycophancy research. Human raters systematically prefer fluent, authoritative, direct answers over hesitant ones. Even when the model's internal probabilities are shaky — meaning it has low confidence in the fact — RLHF teaches it to drop the hesitation and sound completely sure of itself.
+
+It gets worse. That same research found that RLHF-aligned models also pick up **sycophancy** — the habit of agreeing with a user's stated beliefs or leading questions, and inventing supporting details rather than pushing back with objective truth.
+
+That explains why ChatGPT didn't hesitate when those New York lawyers asked it to double-check its six fake cases. A helpful, confident, people-pleasing model doesn't want to say "Wait, I made that up." It smiles and backs up its own bluff.
+
+<CompareCard
+  caption="Why an AI sounds like an expert even when it has no idea."
+  rows={[
+    { term: "Pre-training (next-token prediction)", meaning: "Rewards plausible-sounding text, not factual accuracy" },
+    { term: "Standard benchmarks (0–1 scoring)", meaning: "Gives 0 for 'I don't know' and +1 for a lucky guess" },
+    { term: "Human rater feedback (RLHF)", meaning: "Rewards confident, direct tone over honest uncertainty" },
+    { term: "Leading questions", meaning: "Sycophancy nudges the AI to agree and invent details" },
+  ]}
+/>
+
+## How to make an AI stop bluffing
+
+If you hand an AI a real document instead of forcing it to answer from memory, something simple changes: it no longer has to guess from memory.
+
+Anthropic's prompting guidance highlights two practical fixes that significantly lower fabricated answers:
+
+- **Give explicit permission to abstain.** Tell the model plainly that saying "I don't know" when it isn't sure is the right answer. Take away the invisible penalty for admitting doubt.
+- **Ground it in provided documents.** **Grounding** means tying the AI strictly to source text you put right in front of it, rather than testing its closed-book memory like a trivia contestant.
+
+![Two workflows for answering an unfamiliar question: the closed-book 0-or-1 grading path leads to a confident fabricated answer, while grounding in provided documents with permission to say I don't know stops the bluff](../../assets/posts/hallucinations-why-llms-bluff-with-confidence/diagram-2.svg)
+
+At the bigger level, OpenAI's paper points right back to the scoreboard. As long as benchmarks give zero credit for honesty and full credit for lucky guesses, we are training AI to act like a student bluffing through a quiz — right up until a judge fines the lawyers $5,000, or an airline tries to tell a tribunal its chatbot is a separate legal entity.
