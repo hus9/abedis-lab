@@ -1,0 +1,140 @@
+<svg viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diag1-title">
+  <title id="diag1-title">A sealed glass-box roller coaster surrounded by safety inspectors checking every bolt, with a sign beside one rusted cup-holder reading: Swap this, and we re-inspect the whole track</title>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .good { fill: #2f7d53; }
+      .good-soft { fill: #dfeee5; }
+      .heading { font-family: 'Fraunces', Georgia, serif; font-size: 21px; font-weight: 700; fill: #1f1b16; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 12.5px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11.5px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="800" height="440" class="paper"/>
+
+  <!-- Heading -->
+  <text x="400" y="38" class="heading" text-anchor="middle">The Glass-Box Roller Coaster Rule (DO-178C)</text>
+
+  <!-- Subheader pill -->
+  <rect x="195" y="52" width="410" height="26" rx="13" class="raised" stroke="#e3dccf" stroke-width="1.5"/>
+  <text x="400" y="69" class="mono" fill="#4a423a" text-anchor="middle">CHANGE ONE TINY PART · RE-PROVE THE ENTIRE TRACK</text>
+
+  <!-- Left Inspector -->
+  <g transform="translate(46, 130)">
+    <rect x="0" y="0" width="110" height="164" rx="10" class="raised" stroke="#1f1b16" stroke-width="1.5"/>
+    <!-- Inspector figure -->
+    <circle cx="55" cy="36" r="14" fill="#f4d9cb" stroke="#1f1b16" stroke-width="2"/>
+    <path d="M 39 32 Q 55 18 71 32 Z" class="ink"/>
+    <rect x="33" y="54" width="44" height="44" rx="10" class="ink"/>
+    <!-- Clipboard -->
+    <rect x="64" y="62" width="24" height="30" rx="3" fill="#f7f3ec" stroke="#1f1b16" stroke-width="1.5"/>
+    <line x1="69" y1="71" x2="83" y2="71" stroke="#2f7d53" stroke-width="2"/>
+    <line x1="69" y1="78" x2="83" y2="78" stroke="#2f7d53" stroke-width="2"/>
+    <line x1="69" y1="85" x2="79" y2="85" stroke="#1f1b16" stroke-width="2"/>
+    <text x="55" y="122" class="label" text-anchor="middle" font-size="12.5">Inspector</text>
+    <text x="55" y="138" class="sub" text-anchor="middle" font-size="11.5">Checks every</text>
+    <text x="55" y="152" class="sub" text-anchor="middle" font-size="11.5">bolt &amp; line</text>
+  </g>
+  <!-- Magnifying ray to glass box -->
+  <line x1="158" y1="212" x2="184" y2="212" stroke="#1f1b16" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="186,212 178,207 178,217" class="ink"/>
+
+  <!-- Center: Sealed Glass Box with Roller Coaster -->
+  <g transform="translate(188, 96)">
+    <!-- Sealed glass box -->
+    <rect x="0" y="0" width="424" height="236" rx="12" fill="#ffffff" stroke="#1f1b16" stroke-width="2.5"/>
+    <!-- Glass sheen lines -->
+    <line x1="22" y1="14" x2="62" y2="54" stroke="#e3dccf" stroke-width="3" stroke-linecap="round"/>
+    <line x1="38" y1="14" x2="64" y2="40" stroke="#e3dccf" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Top Seal Badge -->
+    <rect x="108" y="-12" width="208" height="24" rx="12" class="good" stroke="#1f1b16" stroke-width="1.5"/>
+    <text x="212" y="4" class="mono" fill="#f7f3ec" text-anchor="middle" font-size="11">SEALED · CERTIFIED DAL-A</text>
+
+    <!-- Roller coaster support pillars -->
+    <line x1="56" y1="146" x2="56" y2="196" stroke="#4a423a" stroke-width="3"/>
+    <line x1="138" y1="104" x2="138" y2="196" stroke="#4a423a" stroke-width="3"/>
+    <line x1="214" y1="146" x2="214" y2="196" stroke="#4a423a" stroke-width="3"/>
+    <line x1="346" y1="138" x2="346" y2="196" stroke="#4a423a" stroke-width="3"/>
+    <line x1="26" y1="196" x2="398" y2="196" stroke="#1f1b16" stroke-width="2.5"/>
+
+    <!-- Roller coaster track with loop -->
+    <path d="M 28 168 C 76 168, 96 102, 138 102 C 180 102, 188 168, 232 168 C 280 168, 304 128, 396 144"
+          fill="none" stroke="#1f1b16" stroke-width="6" stroke-linecap="round"/>
+    <!-- Track bolts -->
+    <circle cx="56" cy="158" r="3.5" class="accent"/>
+    <circle cx="98" cy="124" r="3.5" class="accent"/>
+    <circle cx="138" cy="102" r="3.5" class="accent"/>
+    <circle cx="182" cy="134" r="3.5" class="accent"/>
+    <circle cx="232" cy="168" r="3.5" class="accent"/>
+    <circle cx="300" cy="146" r="3.5" class="accent"/>
+    <circle cx="356" cy="139" r="3.5" class="accent"/>
+
+    <!-- Coaster train car -->
+    <g transform="translate(116, 72)">
+      <rect x="0" y="6" width="48" height="22" rx="6" class="ink"/>
+      <circle cx="12" cy="30" r="4" class="raised" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="36" cy="30" r="4" class="raised" stroke="#1f1b16" stroke-width="1.5"/>
+    </g>
+
+    <!-- Highlighted Rusted Cup-Holder on front car / rail -->
+    <g transform="translate(274, 34)">
+      <!-- Sign card -->
+      <rect x="0" y="0" width="136" height="82" rx="8" class="accent-soft" stroke="#d6552b" stroke-width="2"/>
+      <text x="68" y="20" class="mono" fill="#d6552b" text-anchor="middle" font-size="10">RUSTED CUP-HOLDER</text>
+      <text x="68" y="40" class="label" text-anchor="middle" font-size="12">Swap this, and we</text>
+      <text x="68" y="56" class="label" text-anchor="middle" font-size="12">re-inspect the</text>
+      <text x="68" y="72" class="label" text-anchor="middle" font-size="12" fill="#d6552b">whole track</text>
+    </g>
+    <!-- Cup-holder icon on track rail -->
+    <rect x="292" y="128" width="16" height="18" rx="3" class="accent" stroke="#1f1b16" stroke-width="2"/>
+    <line x1="300" y1="116" x2="300" y2="127" stroke="#d6552b" stroke-width="2"/>
+
+    <!-- Bottom label inside box -->
+    <text x="212" y="220" class="mono" fill="#4a423a" text-anchor="middle" font-size="11">100% TRACED · MC/DC COVERAGE PROVED</text>
+  </g>
+
+  <!-- Right Inspector -->
+  <line x1="642" y1="212" x2="616" y2="212" stroke="#1f1b16" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="614,212 622,207 622,217" class="ink"/>
+  <g transform="translate(644, 130)">
+    <rect x="0" y="0" width="110" height="164" rx="10" class="raised" stroke="#1f1b16" stroke-width="1.5"/>
+    <circle cx="55" cy="36" r="14" fill="#f4d9cb" stroke="#1f1b16" stroke-width="2"/>
+    <path d="M 39 32 Q 55 18 71 32 Z" class="ink"/>
+    <rect x="33" y="54" width="44" height="44" rx="10" class="ink"/>
+    <!-- Magnifying glass -->
+    <circle cx="28" cy="70" r="10" fill="#f7f3ec" stroke="#d6552b" stroke-width="2.5"/>
+    <line x1="21" y1="77" x2="14" y2="86" stroke="#1f1b16" stroke-width="3" stroke-linecap="round"/>
+    <text x="55" y="122" class="label" text-anchor="middle" font-size="12.5">FAA / EASA</text>
+    <text x="55" y="138" class="sub" text-anchor="middle" font-size="11.5">Demands full</text>
+    <text x="55" y="152" class="sub" text-anchor="middle" font-size="11.5">re-verification</text>
+  </g>
+
+  <!-- Bottom 3-step chain -->
+  <g transform="translate(46, 350)">
+    <rect x="0" y="0" width="218" height="42" rx="8" class="raised" stroke="#1f1b16" stroke-width="1.5"/>
+    <text x="109" y="26" class="label" text-anchor="middle" font-size="12.5">1. Swap 1 drive or chip</text>
+
+    <line x1="220" y1="21" x2="240" y2="21" stroke="#d6552b" stroke-width="2.5"/>
+    <polygon points="244,21 236,16 236,26" class="accent"/>
+
+    <rect x="246" y="0" width="218" height="42" rx="8" class="raised" stroke="#1f1b16" stroke-width="1.5"/>
+    <text x="355" y="26" class="label" text-anchor="middle" font-size="12.5">2. Binary &amp; timings shift</text>
+
+    <line x1="466" y1="21" x2="486" y2="21" stroke="#d6552b" stroke-width="2.5"/>
+    <polygon points="490,21 482,16 482,26" class="accent"/>
+
+    <rect x="492" y="0" width="216" height="42" rx="8" class="ink"/>
+    <text x="600" y="26" class="mono" fill="#f47b4f" text-anchor="middle" font-size="11.5">3. RE-PROVE FROM SCRATCH</text>
+  </g>
+
+  <!-- Footer caption -->
+  <text x="400" y="420" class="sub" text-anchor="middle">In civil aviation, keeping the proven cup-holder beats unlocking the sealed glass box</text>
+</svg>

@@ -1,0 +1,90 @@
+---
+title: "A $400 Million Jetliner Still Needs 1.44 MB Floppy Disks Every 28 Days"
+gist: "Airplanes run on decades-old code and hardware not out of neglect, but because swapping even one modern part forces engineers to re-prove from scratch that the plane can't crash."
+category: Tech
+topic: "Why airplanes still run on 40-year-old code"
+pubDate: 2026-12-17
+readingTime: 5
+---
+
+import CompareCard from '../../components/CompareCard.astro';
+
+Every 28 days, a maintenance engineer had to board a $400 million Boeing 747-400 carrying a binder of 1.44 MB floppy disks and feed them into the cockpit one by one.
+
+![Maintenance engineer seated in a Boeing 747-400 cockpit feeding 3.5-inch 1.44 MB floppy disks from a navigation database binder into the center pedestal loader, beside a note that swapping to USB triggers multi-million-dollar FAA recertification](../../assets/posts/why-airplanes-run-on-40-year-old-code/hero.svg)
+
+## The $400 million plane with a floppy slot
+
+In 2020, cybersecurity researchers toured a newly retired British Airways Boeing 747-400 and documented a ritual that looks completely out of place on a modern jet.
+
+The technician had to sit in the cockpit and feed 3.5-inch floppy disks into the center pedestal loader, one after another, to update airport runways and radio frequencies. Classic Boeing 747-400s—which entered service in the late 1980s—refresh their navigation databases on that 28-day **AIRAC** schedule (the international cycle for updating navigation databases). A single update can take eight or more 1.44 MB disks.
+
+Your natural first question is probably: why didn't someone pop out the floppy drive and plug in a USB port?
+
+Because swapping that one drive would trigger a multi-million-dollar recertification of the plane's **avionics** (the cockpit electronics and flight computers) by the **FAA**, the U.S. aviation regulator.
+
+In consumer tech, "old" means neglected, slow, and insecure. On an airplane, 40-year-old tech is often the reason your flight lands safely.
+
+## The cup-holder that breaks the whole roller coaster
+
+Imagine a roller coaster sealed inside a giant glass box. Safety engineers have inspected every single bolt until they proved the ride can never derail.
+
+Now imagine you want to swap one rusted cup-holder for a sleeker cup-holder. Under the safety rules, you cannot just check the cup-holder and unlock the gate. You have to tear down and re-inspect the entire track from scratch.
+
+So you keep the rusted cup-holder.
+
+That is how civil aircraft software works. Before a commercial plane can legally carry passengers, its software has to pass **DO-178C** (or its predecessor, **DO-178B**)—the mandatory safety standard enforced by regulators like the **FAA** and Europe's **EASA**.
+
+DO-178C leaves zero wiggle room:
+
+- **Every line has a paper trail.** Every single line of executable code must trace back to a system requirement and be tested.
+- **No untested switches.** For the highest safety tier—**Design Assurance Level A (Catastrophic)**, meaning a failure could bring the plane down—engineers must prove **Modified Condition/Decision Coverage (MC/DC)**. In plain words, every tiny true-or-false condition inside every decision must be tested to prove it can independently change the outcome.
+
+When proving one piece of software is safe takes that much mathematical evidence, you don't casually push an update on a Tuesday.
+
+![Editorial diagram of the DO-178C safety rule: a roller coaster sealed inside a glass box surrounded by safety inspectors, with a sign on one rusted cup-holder warning that swapping it requires re-inspecting the whole track](../../assets/posts/why-airplanes-run-on-40-year-old-code/diagram.svg)
+
+## Swap the chip, re-prove the plane
+
+Even if the software works perfectly, the hardware underneath it creates a quiet bind known as the **Processor Trap**.
+
+Think about **ARINC 429**—the aviation data bus standard (basically the shared digital language cockpit instruments use to talk to one another). First published in 1977 and formalized as ARINC 429-1 in April 1978, it is more than 48 years old. Yet it still serves as the digital backbone inside Boeing 737, 747, 757, 767, and Airbus A320, A330, and A340 cockpits.
+
+Hardware lock-in goes deeper than data buses. Why not drop modern, fast microprocessors into those planes and keep the same old code?
+
+Airplanes stay in service for 30 to 40 years, while microprocessors evolve every few years. Even if you don't change a single line of human-written **source code**, moving to a newer chip changes what the **compiler** (the translator that turns human code into machine instructions) spits out. It also changes exact instruction timings.
+
+That produces different **binary object code**—the raw ones and zeros the chip actually executes. Under DO-178C, new binary code forces partial or full re-verification of the system, even though nobody touched the source code.
+
+## Why airplanes ban "helpful" modern languages
+
+Suppose you open a modern app built in **Python** or **Java**. Those languages hand out memory on the fly (**dynamic memory allocation**) and run an automatic cleanup crew (**garbage collection**) to sweep up unused leftovers in the background.
+
+On your laptop, you barely notice when the program pauses to take out the trash. In a cockpit, an unpredictable pause is called **non-determinism**—meaning you can no longer guarantee strict, predictable timing for a flight calculation.
+
+Avionics refuse that trade. Instead of chasing modern convenience, flight computers run heavily constrained subsets of **C** or **Ada** on a **Real-Time Operating System (RTOS)**—an operating system built to hit strict, predictable deadlines every single time.
+
+When the **Boeing 777** arrived in the mid-1990s, its avionics suite used a mandated **Ada** codebase—widely cited at around 99%—to run core systems like Honeywell's **Airplane Information Management System (AIMS)** and **Air Data/Inertial Reference System (ADIRU)**.
+
+![Two-track timing comparison: a modern Python or Java lane halted by a garbage-collection sweeper causing unpredictable pauses, versus an avionics RTOS lane in constrained C or Ada ticking along predictably at fixed intervals (10 ms, 20 ms, 30 ms, 40 ms) like a metronome](../../assets/posts/why-airplanes-run-on-40-year-old-code/diagram-2.svg)
+
+<CompareCard
+  caption="Same word — 'software.' Completely opposite survival rules."
+  rows={[
+    { term: "Your phone or laptop", meaning: "Dynamic memory & garbage collection; quick updates, rare pauses tolerated" },
+    { term: "Cockpit avionics", meaning: "Constrained C or Ada on an RTOS; strict, predictable timing" },
+    { term: "Consumer hardware cycle", meaning: "New chips every few years; old standards get dropped fast" },
+    { term: "Aircraft lifespan", meaning: "30–40 years; standards like ARINC 429 (1977) stay put" },
+    { term: "Changing one small part", meaning: "Consumer: quick patch. Aviation: DO-178C re-verification of the binary" },
+  ]}
+/>
+
+## Proven flight hours beat "cleaner" rewrites
+
+Imagine two versions of the same flight control program. One looks tidy and modern on a developer's monitor, freshly rewritten from scratch. The other has already flown millions of real-world flight hours.
+
+In aviation, the old code wins by a landslide.
+
+Millions of flight hours have already exposed and resolved obscure edge cases that are easy to miss in a lab. Rewriting that proven code in a modern language throws away millions of dollars of existing certification evidence and invites unknown **regression** risks (new bugs sneaking into behavior that used to work).
+
+So yes, it looks hilarious when a technician walks onto a $400 million jetliner holding a binder of 1.44 MB floppy disks. Aviation can live with looking forty years behind on the ground—because in the air, boring and proven is the whole point.
