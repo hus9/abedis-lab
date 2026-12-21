@@ -1,0 +1,201 @@
+<svg width="800" height="440" viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">Out-of-focus night scene showing round bokeh balls in the center that gradually narrow into almond-shaped cat-eyes toward the corners due to optical vignetting</title>
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#2c221b"/>
+      <stop offset="65%" stop-color="#1b1612"/>
+      <stop offset="100%" stop-color="#120e0b"/>
+    </radialGradient>
+    <!-- Flat, luminous optical bokeh disc gradients (bright rim, translucent center) -->
+    <radialGradient id="orbCream" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4df" stop-opacity="0.52"/>
+      <stop offset="72%" stop-color="#f2d9b4" stop-opacity="0.58"/>
+      <stop offset="93%" stop-color="#fff2d6" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#f2d9b4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff8d5c" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#d6552b" stop-opacity="0.62"/>
+      <stop offset="92%" stop-color="#ffaa82" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d6552b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.52"/>
+      <stop offset="72%" stop-color="#e39d42" stop-opacity="0.56"/>
+      <stop offset="92%" stop-color="#ffe5ad" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#e39d42" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbSoft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f2ebdf" stop-opacity="0.22"/>
+      <stop offset="85%" stop-color="#f2ebdf" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f2ebdf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frameClip">
+      <rect x="40" y="54" width="720" height="330" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="440" fill="#f7f3ec"/>
+
+  <!-- Top editorial meta bar -->
+  <text x="42" y="36" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#d6552b" letter-spacing="1.4">OPTICS · EXIT PUPIL</text>
+  <text x="758" y="36" text-anchor="end" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#5a5046" letter-spacing="1.2">WIDE OPEN · f/1.4</text>
+
+  <!-- Night scene viewfinder frame -->
+  <rect x="40" y="54" width="720" height="330" rx="12" fill="url(#bgGlow)"/>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Subtle concentric guide rings centered at (400, 214) showing radial vignetting zones -->
+    <circle cx="400" cy="214" r="105" fill="none" stroke="#f2ebdf" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="400" cy="214" r="205" fill="none" stroke="#f2ebdf" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="400" cy="214" r="305" fill="none" stroke="#d6552b" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6"/>
+
+    <!-- Background distant soft bokeh haze -->
+    <g opacity="0.55">
+      <circle cx="348" cy="180" r="22" fill="url(#orbSoft)"/>
+      <circle cx="445" cy="150" r="18" fill="url(#orbSoft)"/>
+      <circle cx="420" cy="260" r="25" fill="url(#orbSoft)"/>
+      <circle cx="320" cy="248" r="16" fill="url(#orbSoft)"/>
+      <circle cx="482" cy="238" r="20" fill="url(#orbSoft)"/>
+    </g>
+
+    <!-- Distant city silhouette along the bottom for night context -->
+    <path d="M 40 384 L 40 338 L 96 338 L 96 318 L 146 318 L 146 344 L 212 344 L 212 326 L 268 326 L 268 348 L 352 348 L 352 332 L 430 332 L 430 346 L 510 346 L 510 322 L 572 322 L 572 342 L 642 342 L 642 316 L 708 316 L 708 338 L 760 338 L 760 384 Z" fill="#100d0a" fill-opacity="0.72"/>
+
+    <!-- NOTE: Vertical almond path's long axis is along Y (0° = vertical, 90° = horizontal).
+         For tangent alignment to circle centered at (400,214): angle = atan2(dy, dx) in degrees. -->
+
+    <!-- OUTER RING: Sharp tangential cat-eyes in the four corners -->
+    <!-- Top-left corner: (106,108), dx=-294, dy=-106 -> atan2=-160° -> +20° -->
+    <g transform="translate(106,108) rotate(20)">
+      <path d="M 0,-32 A 40,40 0 0 1 0,32 A 40,40 0 0 1 0,-32 Z" fill="url(#orbOrange)" stroke="#ffb08a" stroke-opacity="0.75" stroke-width="1.3"/>
+    </g>
+    <!-- (182,88), dx=-218, dy=-126 -> +30° -->
+    <g transform="translate(182,88) rotate(30)">
+      <path d="M 0,-22 A 28,28 0 0 1 0,22 A 28,28 0 0 1 0,-22 Z" fill="url(#orbCream)" stroke="#fff3db" stroke-opacity="0.7" stroke-width="1.1"/>
+    </g>
+    <!-- (88,186), dx=-312, dy=-28 -> +5° -->
+    <g transform="translate(88,186) rotate(5)">
+      <path d="M 0,-26 A 33,33 0 0 1 0,26 A 33,33 0 0 1 0,-26 Z" fill="url(#orbGold)" stroke="#ffe09e" stroke-opacity="0.7" stroke-width="1.1"/>
+    </g>
+
+    <!-- Top-right corner: (694,108), dx=+294, dy=-106 -> -20° -->
+    <g transform="translate(694,108) rotate(-20)">
+      <path d="M 0,-32 A 40,40 0 0 1 0,32 A 40,40 0 0 1 0,-32 Z" fill="url(#orbOrange)" stroke="#ffb08a" stroke-opacity="0.78" stroke-width="1.3"/>
+    </g>
+    <!-- (618,88), dx=+218, dy=-126 -> -30° -->
+    <g transform="translate(618,88) rotate(-30)">
+      <path d="M 0,-22 A 28,28 0 0 1 0,22 A 28,28 0 0 1 0,-22 Z" fill="url(#orbCream)" stroke="#fff3db" stroke-opacity="0.68" stroke-width="1.1"/>
+    </g>
+    <!-- (716,214), dx=+316, dy=0 -> 0° -->
+    <g transform="translate(716,214) rotate(0)">
+      <path d="M 0,-26 A 33,33 0 0 1 0,26 A 33,33 0 0 1 0,-26 Z" fill="url(#orbGold)" stroke="#ffe09e" stroke-opacity="0.7" stroke-width="1.1"/>
+    </g>
+
+    <!-- Bottom-left corner: (106,320), dx=-294, dy=+106 -> -20° -->
+    <g transform="translate(106,320) rotate(-20)">
+      <path d="M 0,-31 A 39,39 0 0 1 0,31 A 39,39 0 0 1 0,-31 Z" fill="url(#orbGold)" stroke="#ffe09e" stroke-opacity="0.7" stroke-width="1.2"/>
+    </g>
+    <!-- (182,342), dx=-218, dy=+128 -> -30° -->
+    <g transform="translate(182,342) rotate(-30)">
+      <path d="M 0,-22 A 28,28 0 0 1 0,22 A 28,28 0 0 1 0,-22 Z" fill="url(#orbOrange)" stroke="#ffaa82" stroke-opacity="0.7" stroke-width="1.1"/>
+    </g>
+    <!-- (88,256), dx=-312, dy=+42 -> -8° -->
+    <g transform="translate(88,256) rotate(-8)">
+      <path d="M 0,-23 A 29,29 0 0 1 0,23 A 29,29 0 0 1 0,-23 Z" fill="url(#orbCream)" stroke="#fff3db" stroke-opacity="0.65" stroke-width="1.1"/>
+    </g>
+
+    <!-- Bottom-right corner: (694,320), dx=+294, dy=+106 -> +20° -->
+    <g transform="translate(694,320) rotate(20)">
+      <path d="M 0,-32 A 40,40 0 0 1 0,32 A 40,40 0 0 1 0,-32 Z" fill="url(#orbOrange)" stroke="#ffb08a" stroke-opacity="0.78" stroke-width="1.3"/>
+    </g>
+    <!-- (618,342), dx=+218, dy=+128 -> +30° -->
+    <g transform="translate(618,342) rotate(30)">
+      <path d="M 0,-22 A 28,28 0 0 1 0,22 A 28,28 0 0 1 0,-22 Z" fill="url(#orbCream)" stroke="#fff3db" stroke-opacity="0.68" stroke-width="1.1"/>
+    </g>
+    <!-- (704,264), dx=+304, dy=+50 -> +9° -->
+    <g transform="translate(704,264) rotate(9)">
+      <path d="M 0,-22 A 28,28 0 0 1 0,22 A 28,28 0 0 1 0,-22 Z" fill="url(#orbCream)" stroke="#fff3db" stroke-opacity="0.65" stroke-width="1.1"/>
+    </g>
+
+    <!-- MID RING: Gentle tangential almonds transitioning toward circles -->
+    <!-- (218,144), dx=-182, dy=-70 -> +21° -->
+    <g transform="translate(218,144) rotate(21)">
+      <path d="M 0,-25 A 29,29 0 0 1 0,25 A 29,29 0 0 1 0,-25 Z" fill="url(#orbCream)" stroke="#fff3db" stroke-opacity="0.72" stroke-width="1.1"/>
+    </g>
+    <!-- (192,226), dx=-208, dy=+12 -> -3° -->
+    <g transform="translate(192,226) rotate(-3)">
+      <path d="M 0,-23 A 27,27 0 0 1 0,23 A 27,27 0 0 1 0,-23 Z" fill="url(#orbOrange)" stroke="#ffab85" stroke-opacity="0.72" stroke-width="1.1"/>
+    </g>
+    <!-- (244,292), dx=-156, dy=+78 -> -27° -->
+    <g transform="translate(244,292) rotate(-27)">
+      <path d="M 0,-22 A 26,26 0 0 1 0,22 A 26,26 0 0 1 0,-22 Z" fill="url(#orbGold)" stroke="#ffe09e" stroke-opacity="0.72" stroke-width="1.1"/>
+    </g>
+    <!-- (576,138), dx=+176, dy=-76 -> -23° -->
+    <g transform="translate(576,138) rotate(-23)">
+      <path d="M 0,-24 A 28,28 0 0 1 0,24 A 28,28 0 0 1 0,-24 Z" fill="url(#orbGold)" stroke="#ffe09e" stroke-opacity="0.72" stroke-width="1.1"/>
+    </g>
+    <!-- (556,294), dx=+156, dy=+80 -> +27° -->
+    <g transform="translate(556,294) rotate(27)">
+      <path d="M 0,-22 A 26,26 0 0 1 0,22 A 26,26 0 0 1 0,-22 Z" fill="url(#orbOrange)" stroke="#ffab85" stroke-opacity="0.72" stroke-width="1.1"/>
+    </g>
+    <!-- Top center-ish (314,96), dx=-86, dy=-118 -> +54° -->
+    <g transform="translate(314,96) rotate(54)">
+      <path d="M 0,-20 A 23,23 0 0 1 0,20 A 23,23 0 0 1 0,-20 Z" fill="url(#orbOrange)" stroke="#ffab85" stroke-opacity="0.68" stroke-width="1"/>
+    </g>
+    <!-- Top right-ish (488,96), dx=+88, dy=-118 -> -53° -->
+    <g transform="translate(488,96) rotate(-53)">
+      <path d="M 0,-20 A 23,23 0 0 1 0,20 A 23,23 0 0 1 0,-20 Z" fill="url(#orbCream)" stroke="#fff3db" stroke-opacity="0.7" stroke-width="1"/>
+    </g>
+    <!-- Bottom-left-ish (310,330), dx=-90, dy=+116 -> -52° -->
+    <g transform="translate(310,330) rotate(-52)">
+      <path d="M 0,-20 A 23,23 0 0 1 0,20 A 23,23 0 0 1 0,-20 Z" fill="url(#orbCream)" stroke="#fff3db" stroke-opacity="0.65" stroke-width="1"/>
+    </g>
+    <!-- Bottom-right-ish (488,330), dx=+88, dy=+116 -> +53° -->
+    <g transform="translate(488,330) rotate(53)">
+      <path d="M 0,-20 A 23,23 0 0 1 0,20 A 23,23 0 0 1 0,-20 Z" fill="url(#orbGold)" stroke="#ffe09e" stroke-opacity="0.65" stroke-width="1"/>
+    </g>
+
+    <!-- CENTER ZONE: Crisp luminous full circular bokeh balls -->
+    <circle cx="400" cy="212" r="34" fill="url(#orbOrange)" stroke="#ffbc9c" stroke-opacity="0.88" stroke-width="1.5"/>
+    <circle cx="342" cy="186" r="24" fill="url(#orbCream)" stroke="#fff6e6" stroke-opacity="0.82" stroke-width="1.2"/>
+    <circle cx="458" cy="190" r="27" fill="url(#orbGold)" stroke="#ffe6b2" stroke-opacity="0.82" stroke-width="1.2"/>
+    <circle cx="364" cy="256" r="22" fill="url(#orbGold)" stroke="#ffe6b2" stroke-opacity="0.78" stroke-width="1.1"/>
+    <circle cx="444" cy="260" r="19" fill="url(#orbCream)" stroke="#fff6e6" stroke-opacity="0.78" stroke-width="1.1"/>
+    <circle cx="404" cy="148" r="16" fill="url(#orbCream)" stroke="#fff6e6" stroke-opacity="0.74" stroke-width="1"/>
+    <circle cx="294" cy="216" r="18" fill="url(#orbOrange)" stroke="#ffab85" stroke-opacity="0.72" stroke-width="1"/>
+    <circle cx="508" cy="222" r="17" fill="url(#orbOrange)" stroke="#ffab85" stroke-opacity="0.72" stroke-width="1"/>
+
+    <!-- Viewfinder corner crop brackets -->
+    <g stroke="#f2ebdf" stroke-opacity="0.48" stroke-width="1.8" fill="none">
+      <path d="M 60 88 L 60 72 L 76 72"/>
+      <path d="M 740 88 L 740 72 L 724 72"/>
+      <path d="M 60 350 L 60 366 L 76 366"/>
+      <path d="M 740 350 L 740 366 L 724 366"/>
+    </g>
+
+    <!-- Editorial callout: Center round bokeh -->
+    <g>
+      <line x1="400" y1="248" x2="400" y2="300" stroke="#f2ebdf" stroke-width="1.4" stroke-opacity="0.85"/>
+      <circle cx="400" cy="248" r="3" fill="#f2ebdf"/>
+      <rect x="341" y="300" width="118" height="24" rx="12" fill="#f7f3ec" fill-opacity="0.96"/>
+      <text x="400" y="316" text-anchor="middle" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f1b16">Round center</text>
+    </g>
+
+    <!-- Editorial callout: Corner cat-eye (placed cleanly in open dark space) -->
+    <g>
+      <line x1="688" y1="142" x2="652" y2="196" stroke="#ff9b6b" stroke-width="1.4"/>
+      <circle cx="688" cy="142" r="3" fill="#ff9b6b"/>
+      <rect x="546" y="196" width="140" height="24" rx="12" fill="#d6552b"/>
+      <text x="616" y="212" text-anchor="middle" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#fcfaf5">Clipped cat-eye</text>
+    </g>
+  </g>
+
+  <!-- Crisp border around viewfinder -->
+  <rect x="40" y="54" width="720" height="330" rx="12" fill="none" stroke="#1f1b16" stroke-width="2"/>
+
+  <!-- Bottom caption strip -->
+  <text x="42" y="416" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f1b16">One lens. One shot. Two completely different shapes.</text>
+  <text x="758" y="416" text-anchor="end" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#5a5046">STOP TO f/2.8 → ROUND</text>
+</svg>

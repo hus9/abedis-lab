@@ -1,0 +1,156 @@
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diag2-title">
+  <title id="diag2-title">Four-panel comparison grid of bokeh ball shapes: Helios 44-2 swirly cat-eyes, 5- and 7-blade straight polygons, mirror lens hollow donut bokeh, and aspherical lens onion ring bokeh</title>
+  <defs>
+    <radialGradient id="onionGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7dfc0" stop-opacity="0.92"/>
+      <stop offset="82%" stop-color="#d89e64" stop-opacity="0.72"/>
+      <stop offset="96%" stop-color="#ffe5be" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#d89e64" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="donutGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a1612"/>
+      <stop offset="42%" stop-color="#1a1612"/>
+      <stop offset="46%" stop-color="#ffaa82"/>
+      <stop offset="72%" stop-color="#d6552b"/>
+      <stop offset="92%" stop-color="#ffb894"/>
+      <stop offset="100%" stop-color="#d6552b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="donutCream" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a1612"/>
+      <stop offset="43%" stop-color="#1a1612"/>
+      <stop offset="47%" stop-color="#fff4de"/>
+      <stop offset="78%" stop-color="#e5c89b"/>
+      <stop offset="93%" stop-color="#fff8ea"/>
+      <stop offset="100%" stop-color="#e5c89b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="450" fill="#f7f3ec"/>
+
+  <!-- Top header bar -->
+  <text x="36" y="34" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#d6552b" letter-spacing="1.4">FOUR BOKEH SIGNATURES</text>
+  <text x="764" y="34" text-anchor="end" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#5a5046" letter-spacing="1.2">WHAT BLOCKS THE LIGHT</text>
+
+  <!-- PANEL 1: Helios 44-2 Swirly Cat-Eyes -->
+  <g transform="translate(32,50)">
+    <rect width="356" height="170" rx="12" fill="#fcfaf5" stroke="#1f1b16" stroke-width="2"/>
+    <!-- Dark specimen window -->
+    <rect x="14" y="14" width="142" height="142" rx="10" fill="#1a1612"/>
+    <!-- Subtle swirl guide -->
+    <circle cx="85" cy="85" r="46" fill="none" stroke="#f2ebdf" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 4"/>
+    <!-- Center round orb -->
+    <circle cx="85" cy="85" r="14" fill="#f2d9b4" fill-opacity="0.85" stroke="#fff6e6" stroke-width="1"/>
+    <!-- Tangential cat-eyes swirling around center -->
+    <g fill="#d6552b" fill-opacity="0.82" stroke="#ffad85" stroke-width="1">
+      <path d="M 0,-16 A 21,21 0 0 1 0,16 A 21,21 0 0 1 0,-16 Z" transform="translate(85,38) rotate(90)"/>
+      <path d="M 0,-16 A 21,21 0 0 1 0,16 A 21,21 0 0 1 0,-16 Z" transform="translate(85,132) rotate(90)"/>
+      <path d="M 0,-16 A 21,21 0 0 1 0,16 A 21,21 0 0 1 0,-16 Z" transform="translate(38,85)"/>
+      <path d="M 0,-16 A 21,21 0 0 1 0,16 A 21,21 0 0 1 0,-16 Z" transform="translate(132,85)"/>
+    </g>
+    <g fill="#f2d9b4" fill-opacity="0.78" stroke="#fff3da" stroke-width="1">
+      <path d="M 0,-14 A 18,18 0 0 1 0,14 A 18,18 0 0 1 0,-14 Z" transform="translate(51,51) rotate(45)"/>
+      <path d="M 0,-14 A 18,18 0 0 1 0,14 A 18,18 0 0 1 0,-14 Z" transform="translate(119,51) rotate(-45)"/>
+      <path d="M 0,-14 A 18,18 0 0 1 0,14 A 18,18 0 0 1 0,-14 Z" transform="translate(51,119) rotate(-45)"/>
+      <path d="M 0,-14 A 18,18 0 0 1 0,14 A 18,18 0 0 1 0,-14 Z" transform="translate(119,119) rotate(45)"/>
+    </g>
+    <!-- Outer corner swirl accents -->
+    <g fill="#e5b368" fill-opacity="0.55" stroke="#ffe5b5" stroke-width="0.9">
+      <path d="M 0,-11 A 15,15 0 0 1 0,11 A 15,15 0 0 1 0,-11 Z" transform="translate(34,34) rotate(45)"/>
+      <path d="M 0,-11 A 15,15 0 0 1 0,11 A 15,15 0 0 1 0,-11 Z" transform="translate(136,34) rotate(-45)"/>
+      <path d="M 0,-11 A 15,15 0 0 1 0,11 A 15,15 0 0 1 0,-11 Z" transform="translate(34,136) rotate(-45)"/>
+      <path d="M 0,-11 A 15,15 0 0 1 0,11 A 15,15 0 0 1 0,-11 Z" transform="translate(136,136) rotate(45)"/>
+    </g>
+    <!-- Copy -->
+    <rect x="172" y="20" width="32" height="20" rx="10" fill="#d6552b"/>
+    <text x="188" y="34" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#fcfaf5">01</text>
+    <text x="172" y="64" font-family="'Fraunces', Georgia, serif" font-size="17.5" font-weight="900" fill="#1f1b16">Helios 44-2</text>
+    <text x="172" y="84" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#d6552b">Swirly cat-eyes</text>
+    <text x="172" y="108" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">Heavy barrel clipping plus</text>
+    <text x="172" y="124" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">curved focus plane &amp; astigmatism</text>
+    <text x="172" y="140" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">spin the edge into a vortex.</text>
+  </g>
+
+  <!-- PANEL 2: 5- and 7-blade straight polygons -->
+  <g transform="translate(412,50)">
+    <rect width="356" height="170" rx="12" fill="#fcfaf5" stroke="#1f1b16" stroke-width="2"/>
+    <rect x="14" y="14" width="142" height="142" rx="10" fill="#1a1612"/>
+    <!-- 5-blade pentagon -->
+    <polygon points="56,36 86,58 74,94 38,94 26,58" fill="#d6552b" fill-opacity="0.86" stroke="#ffba96" stroke-width="1.5"/>
+    <text x="56" y="72" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#fcfaf5">5</text>
+    <text x="56" y="112" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="9.5" fill="#f2ebdf" fill-opacity="0.72">PENTAGON</text>
+    <!-- 7-blade heptagon -->
+    <polygon points="116,58 136,68 142,90 128,108 104,108 90,90 96,68" fill="#f2d9b4" fill-opacity="0.86" stroke="#fff6e6" stroke-width="1.5"/>
+    <text x="116" y="88" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#1f1b16">7</text>
+    <text x="116" y="128" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="9.5" fill="#f2ebdf" fill-opacity="0.72">HEPTAGON</text>
+
+    <!-- Copy -->
+    <rect x="172" y="20" width="32" height="20" rx="10" fill="#1f1b16"/>
+    <text x="188" y="34" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#fcfaf5">02</text>
+    <text x="172" y="64" font-family="'Fraunces', Georgia, serif" font-size="17.5" font-weight="900" fill="#1f1b16">Straight Blades</text>
+    <text x="172" y="84" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#d6552b">5- &amp; 7-sided polygons</text>
+    <text x="172" y="108" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">Stopped down, flat metal blades</text>
+    <text x="172" y="124" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">become the border of the hole.</text>
+    <text x="172" y="140" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">9–11 rounded blades stay round.</text>
+  </g>
+
+  <!-- PANEL 3: Mirror lens hollow donut bokeh -->
+  <g transform="translate(32,238)">
+    <rect width="356" height="170" rx="12" fill="#fcfaf5" stroke="#1f1b16" stroke-width="2"/>
+    <rect x="14" y="14" width="142" height="142" rx="10" fill="#1a1612"/>
+    <!-- Hollow donut rings -->
+    <circle cx="62" cy="68" r="32" fill="url(#donutGlow)"/>
+    <circle cx="62" cy="68" r="14" fill="#1a1612" stroke="#ff9f73" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="114" cy="108" r="26" fill="url(#donutCream)"/>
+    <circle cx="114" cy="108" r="11" fill="#1a1612" stroke="#fff3da" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="116" cy="44" r="16" fill="url(#donutGlow)"/>
+    <circle cx="116" cy="44" r="7" fill="#1a1612"/>
+    <circle cx="44" cy="126" r="15" fill="url(#donutCream)"/>
+    <circle cx="44" cy="126" r="6.5" fill="#1a1612"/>
+
+    <!-- Copy -->
+    <rect x="172" y="20" width="32" height="20" rx="10" fill="#1f1b16"/>
+    <text x="188" y="34" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#fcfaf5">03</text>
+    <text x="172" y="64" font-family="'Fraunces', Georgia, serif" font-size="17.5" font-weight="900" fill="#1f1b16">Mirror Lens</text>
+    <text x="172" y="84" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#d6552b">Hollow donut bokeh</text>
+    <text x="172" y="108" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">A secondary mirror sits right</text>
+    <text x="172" y="124" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">in the middle of the front glass,</text>
+    <text x="172" y="140" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">punching out every dot's center.</text>
+  </g>
+
+  <!-- PANEL 4: Aspherical lens onion ring bokeh -->
+  <g transform="translate(412,238)">
+    <rect width="356" height="170" rx="12" fill="#fcfaf5" stroke="#1f1b16" stroke-width="2"/>
+    <rect x="14" y="14" width="142" height="142" rx="10" fill="#1a1612"/>
+    <!-- Large bokeh orb with concentric onion rings -->
+    <circle cx="85" cy="85" r="52" fill="url(#onionGlow)" stroke="#ffe5be" stroke-width="1.5"/>
+    <g fill="none" stroke="#1f1b16" stroke-opacity="0.28" stroke-width="1.4">
+      <circle cx="85" cy="85" r="46"/>
+      <circle cx="85" cy="85" r="40"/>
+      <circle cx="85" cy="85" r="34"/>
+      <circle cx="85" cy="85" r="28"/>
+      <circle cx="85" cy="85" r="22"/>
+      <circle cx="85" cy="85" r="16"/>
+      <circle cx="85" cy="85" r="10"/>
+    </g>
+    <!-- Highlight ridge rings -->
+    <g fill="none" stroke="#fff6e6" stroke-opacity="0.32" stroke-width="0.9">
+      <circle cx="85" cy="85" r="43"/>
+      <circle cx="85" cy="85" r="31"/>
+      <circle cx="85" cy="85" r="19"/>
+    </g>
+    <circle cx="85" cy="85" r="3" fill="#1f1b16" fill-opacity="0.25"/>
+
+    <!-- Copy -->
+    <rect x="172" y="20" width="32" height="20" rx="10" fill="#d6552b"/>
+    <text x="188" y="34" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#fcfaf5">04</text>
+    <text x="172" y="64" font-family="'Fraunces', Georgia, serif" font-size="17.5" font-weight="900" fill="#1f1b16">Aspherical Glass</text>
+    <text x="172" y="84" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#d6552b">Onion ring bokeh</text>
+    <text x="172" y="108" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">Microscopic tool marks left</text>
+    <text x="172" y="124" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">from lens polishing show up as</text>
+    <text x="172" y="140" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5a5046">faint concentric rings in lights.</text>
+  </g>
+
+  <!-- Bottom caption bar -->
+  <text x="400" y="432" text-anchor="middle" font-family="'Atkinson Hyperlegible', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#5a5046">Every blurry dot is just your lens signing its name.</text>
+</svg>

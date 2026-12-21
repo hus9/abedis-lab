@@ -1,0 +1,116 @@
+---
+title: "Shrinking the Opening From f/1.4 to f/2.8 Turns Corner Cat-Eyes Back Into Circles"
+gist: "Blurry lights in a photo mirror the shape of your lens opening from each light's angle — which is why the lens tube itself slices corner dots into cat-eyes, and slightly closing the lens makes them round again."
+category: Tinkering
+topic: "Why lens bokeh looks circular or cat-eyed"
+pubDate: 2026-12-21
+readingTime: 5
+---
+
+import CompareCard from '../../components/CompareCard.astro';
+
+Closing a lens from f/1.4 to f/2.8 makes the blurry lights in the corners *rounder* — because those almond shapes were never drawn by the aperture blades at all.
+
+They are the shadow of the lens barrel clipping light on its way to the edges. One lens, one shot, two totally different shapes.
+
+![Editorial viewfinder diagram of out-of-focus night lights at f/1.4 showing crisp round bokeh balls in the center of the frame that gradually narrow into almond-shaped cat-eyes toward the corners due to optical vignetting](../../assets/posts/why-lens-bokeh-looks-circular-or-cat-eyed/hero.svg)
+
+## Grab a paper-towel tube
+
+Find an empty cardboard paper-towel tube. Hold it up and look straight down the middle toward a light.
+
+You see a clean, perfect circle.
+
+Now keep the tube aimed straight ahead and shift your eye toward the rim to peek in at an angle. Suddenly the far end of the tube blocks part of your view. The round opening turns into a narrow almond — a cat's eye.
+
+That cardboard tube is basically a camera lens. Light coming straight down the center sees the whole opening. Light squeezing in diagonally toward the corners gets clipped by the tube's own walls.
+
+## Every blurry dot is a portrait of a hole
+
+In photography, **bokeh** is the look of the out-of-focus background blur. When a small point of light falls out of focus, it swells into a soft glowing dot — often called a **bokeh ball**.
+
+That dot isn't random fuzz. It is an unfocused image of the lens opening itself.
+
+Optics folks call that opening the **exit pupil**. In plain English, it is the **aperture** (the adjustable hole inside the lens) as seen from the **image sensor** (the light-catching chip inside the camera).
+
+If the exit pupil looks round from a light's angle, you get a round bokeh ball. If it looks pinched or angular, the dot matches it.
+
+## Why the corners go cat-eyed
+
+When a lens is **wide open** — set to its lowest f-number, meaning the hole is as big as it gets — the metal **aperture blades** pull back out of the way.
+
+In the center of the frame, the round barrel and glass elements shape the opening into a full circle. Round bokeh balls appear.
+
+Near the edges and corners, light has to travel diagonally through the tube. Front and rear glass elements, plus the inner walls of the lens barrel, step into the path and slice off the sides of that circle.
+
+That clipping is called **optical vignetting**. No blade caused it. Your lens is just photobombing its own corners.
+
+![Side-by-side cutaway diagram comparing a cardboard paper-towel tube next to a camera lens barrel at f/1.4, showing straight-on rays seeing a full circle while angled corner rays get clipped by the inner rims into a cat-eye almond shape](../../assets/posts/why-lens-bokeh-looks-circular-or-cat-eyed/diagram.svg)
+
+## The f/1.4 to f/2.8 trick
+
+So how do you fix cat-eyes in the corners? You *close* the lens slightly.
+
+This is called **stopping down** — moving to a higher f-number to shrink the opening. Going from f/1.4 to f/2.8 makes the hole smaller, which tucks it neatly inside the clear path of the tube.
+
+Now the inner barrel stops blocking those angled rays. Suddenly the cat-eyes in the corners puff right back out into circles.
+
+## When blades take over
+
+Keep stopping down, though, and the trick flips. Now the metal aperture blades slide inward far enough to become the borders of the hole. Their shape becomes your bokeh's shape.
+
+- **5 straight blades** turn blurry lights into pentagons (five-sided shapes).
+- **7 straight blades** turn them into heptagons (seven-sided shapes).
+- **9, 10, or 11 curved (rounded) blades** keep the opening close to a circle even as it shrinks.
+
+You can see that trade-off directly inside Canon's own lineup.
+
+The compact **Canon RF 50mm f/1.8 STM** uses a **7-blade rounded diaphragm** (the ring of blades that forms the aperture). Step up to the pro-tier **Canon RF 50mm f/1.2L USM**, and Canon packs in **10 rounded blades** specifically to keep out-of-focus highlights smooth and near-circular when stopped down.
+
+<CompareCard
+  caption="Same idea every time: whatever blocks the light draws the shape of the blurry dot."
+  rows={[
+    { term: "Wide open, center of frame", meaning: "Blades retract — round barrel draws a circle" },
+    { term: "Wide open (f/1.4), corners", meaning: "Barrel clips angled light — almond cat-eye" },
+    { term: "Slightly stopped down (f/2.8)", meaning: "Hole clears the barrel — corner circles return" },
+    { term: "5 or 7 straight blades", meaning: "Pentagons or heptagons" },
+    { term: "Canon RF 50mm f/1.8 STM", meaning: "7 rounded blades" },
+    { term: "Canon RF 50mm f/1.2L USM", meaning: "10 rounded blades for rounder stopped-down bokeh" },
+  ]}
+/>
+
+## Three lenses that break the circle completely
+
+Once you know a bokeh ball is just a silhouette of the light path, weird lenses suddenly make total sense.
+
+### 1. Swirly bokeh: the defect people buy on purpose
+
+Between 1958 and the early 1990s, the Soviet Union mass-produced a lens called the **Helios 44-2 58mm f/2**. It used a 6-element, 4-group **double-Gauss** design (a classic, roughly symmetrical glass layout) based on the 1936 **Carl Zeiss Jena Biotar 58mm f/2** formula, originally brought over after WWII.
+
+Its heavy optical vignetting — plus **field curvature** (a curved focus plane) and **astigmatism** (where angled rays fail to meet at a single crisp point) — shears edge lights into dramatic cat-eyes. Together, they spin the background into its famous **"swirly bokeh"** vortex.
+
+Here is the funny part. Optical engineers spent decades trying to eliminate cat-eye distortion, field curvature, and swirling edge blur. Today, digital photographers hunt down cheap vintage Helios 44-2 kit lenses — mass-produced by the millions — on purpose, just to get those exact "flaws" back.
+
+### 2. Donut bokeh: a mirror blocking the middle
+
+Ever seen blurry lights shaped like little rings? That is a **catadioptric** (mirror) lens — common in 500mm and 1000mm designs inspired by Maksutov-Cassegrain telescopes.
+
+A physical secondary mirror sits smack in the middle of the front glass element. It blocks the center of the light path. Since the exit pupil is now a ring instead of a solid disc, every out-of-focus point of light turns into a hollow ring: **donut bokeh**.
+
+### 3. Onion ring bokeh: polishing marks in the glass
+
+Modern lenses often use molded **aspherical glass elements** (non-spherical curved glass) to stay sharper and smaller.
+
+The catch hides on the surface. Microscopic tool marks left behind during polishing create faint concentric ridges inside bokeh balls — known as **"onion ring" bokeh**.
+
+Photographers can spot a lens's manufacturing texture just by staring at a blurry streetlamp.
+
+![Four-panel comparison grid of bokeh ball shapes labeled Helios 44-2 swirly cat-eyes, 5- and 7-blade straight polygons, mirror lens hollow donut bokeh, and aspherical lens onion ring bokeh](../../assets/posts/why-lens-bokeh-looks-circular-or-cat-eyed/diagram-2.svg)
+
+## The whole rule in one glance
+
+Stop trying to memorize lens names. Just picture what the light has to squeeze through on its way to the sensor.
+
+A round unobstructed hole gives you circles. A tight barrel clips the corners into cat-eyes. Straight blades carve out polygons. A mirror in the middle punches out donuts. And faint polishing grooves leave onion rings behind.
+
+Every blurry dot is just your lens signing its name.
