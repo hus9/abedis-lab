@@ -1,0 +1,104 @@
+<svg viewBox="0 0 800 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="loop-title loop-desc">
+  <title id="loop-title">Gamma squeeze circular feedback loop</title>
+  <desc id="loop-desc">Four-step clockwise feedback loop showing call-option buying pushing dealers to buy shares, nudging the stock price higher and jumping delta from 0.30 to 0.70, forcing dealers to buy even more shares.</desc>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .title { font-family: 'Fraunces', Georgia, serif; font-size: 24px; font-weight: 700; fill: #1f1b16; }
+      .card-title { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #1f1b16; }
+      .card-body { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #4a423a; }
+      .card-title-light { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #f7f3ec; }
+      .card-body-light { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #e3dccf; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; font-weight: 600; fill: #1f1b16; }
+      .mono-accent { font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; font-weight: 600; fill: #d6552b; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #4a423a; }
+    </style>
+    <marker id="arrowOrange" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#d6552b"/>
+    </marker>
+    <marker id="arrowInk" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1f1b16"/>
+    </marker>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="480" class="paper"/>
+
+  <!-- Header -->
+  <text x="400" y="38" class="title" text-anchor="middle">How the Tail Wags the Dog</text>
+  <text x="400" y="60" class="sub" text-anchor="middle">Short-dated call options turn dealer hedging into a self-reinforcing spiral</text>
+
+  <!-- Base dashed track circle -->
+  <circle cx="400" cy="256" r="144" fill="none" stroke="#dfd7c8" stroke-width="10"/>
+
+  <!-- Directional curved arrows connecting the 4 nodes clockwise -->
+  <!-- Top -> Right -->
+  <path d="M 518 134 A 164 164 0 0 1 562 198" fill="none" stroke="#d6552b" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrowOrange)"/>
+  <!-- Right -> Bottom -->
+  <path d="M 556 312 A 164 164 0 0 1 536 338" fill="none" stroke="#d6552b" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrowOrange)"/>
+  <!-- Bottom -> Left -->
+  <path d="M 282 378 A 164 164 0 0 1 238 314" fill="none" stroke="#1f1b16" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrowInk)"/>
+  <!-- Left -> Top -->
+  <path d="M 238 198 A 164 164 0 0 1 282 134" fill="none" stroke="#d6552b" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrowOrange)"/>
+
+  <!-- Center Gamma Hub -->
+  <circle cx="400" cy="256" r="71" class="accent-soft" stroke="#d6552b" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="400" cy="256" r="58" class="paper" stroke="#d6552b" stroke-width="1.5"/>
+  <text x="400" y="246" font-family="'Fraunces', Georgia, serif" font-size="22" font-weight="900" fill="#d6552b" text-anchor="middle">GAMMA</text>
+  <text x="400" y="266" class="mono" text-anchor="middle">accelerates Δ</text>
+  <text x="400" y="283" font-family="'IBM Plex Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#d6552b" text-anchor="middle">loop repeats ↻</text>
+
+  <!-- Node 1: Top (12 o'clock) -->
+  <g transform="translate(274, 82)">
+    <rect x="0" y="0" width="252" height="84" rx="10" fill="#ffffff" stroke="#d6552b" stroke-width="2.5"/>
+    <rect x="14" y="-11" width="68" height="22" rx="11" class="accent"/>
+    <text x="48" y="4" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#f7f3ec" text-anchor="middle">STEP 01</text>
+    <text x="16" y="34" class="card-title">Traders pile into calls</text>
+    <text x="16" y="54" class="card-body">Heavy buying in short-dated,</text>
+    <text x="16" y="70" class="card-body">out-of-the-money call options.</text>
+  </g>
+
+  <!-- Node 2: Right (3 o'clock) -->
+  <g transform="translate(526, 214)">
+    <rect x="0" y="0" width="234" height="88" rx="10" class="raised" stroke="#1f1b16" stroke-width="2"/>
+    <rect x="14" y="-11" width="68" height="22" rx="11" class="ink"/>
+    <text x="48" y="4" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#f7f3ec" text-anchor="middle">STEP 02</text>
+    <text x="16" y="34" class="card-title">Dealers hedge with stock</text>
+    <text x="16" y="54" class="card-body">Market makers sell the calls</text>
+    <text x="16" y="70" class="card-body">&amp; buy real shares to stay neutral.</text>
+  </g>
+
+  <!-- Node 3: Bottom (6 o'clock) with Delta 0.30 -> 0.70 meter -->
+  <g transform="translate(262, 344)">
+    <rect x="0" y="0" width="276" height="90" rx="10" fill="#ffffff" stroke="#d6552b" stroke-width="2.5"/>
+    <rect x="14" y="-11" width="68" height="22" rx="11" class="accent"/>
+    <text x="48" y="4" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#f7f3ec" text-anchor="middle">STEP 03</text>
+    <text x="16" y="32" class="card-title">Price rises → Delta jumps</text>
+    <!-- Mini Delta bar meter -->
+    <rect x="16" y="46" width="244" height="16" rx="8" class="raised"/>
+    <rect x="16" y="46" width="74" height="16" rx="8" fill="#1f1b16"/>
+    <rect x="86" y="46" width="94" height="16" rx="0" class="accent"/>
+    <circle cx="180" cy="54" r="8" class="accent" stroke="#ffffff" stroke-width="2"/>
+    <text x="53" y="58" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#f7f3ec" text-anchor="middle">0.30</text>
+    <text x="134" y="58" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#f7f3ec" text-anchor="middle">→ 0.70</text>
+    <text x="138" y="79" class="mono-accent" text-anchor="middle">old hedge ratio is no longer enough</text>
+  </g>
+
+  <!-- Node 4: Left (9 o'clock) -->
+  <g transform="translate(40, 214)">
+    <rect x="0" y="0" width="234" height="88" rx="10" class="ink"/>
+    <rect x="14" y="-11" width="68" height="22" rx="11" class="accent"/>
+    <text x="48" y="4" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#f7f3ec" text-anchor="middle">STEP 04</text>
+    <text x="16" y="34" class="card-title-light">Buy even more shares</text>
+    <text x="16" y="54" class="card-body-light">Higher delta forces dealers</text>
+    <text x="16" y="70" class="card-body-light">to add shares — pushing up again.</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="400" y="462" class="sub" text-anchor="middle">Not driven by company news — driven by dealers chasing their own hedging math.</text>
+</svg>

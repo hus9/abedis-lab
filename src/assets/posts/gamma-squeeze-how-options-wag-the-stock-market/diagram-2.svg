@@ -1,0 +1,101 @@
+<svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="gme-title gme-desc">
+  <title id="gme-title">GameStop retail options volume bar chart with SEC staff report stamp</title>
+  <desc id="gme-desc">Rising bar chart showing retail GameStop options trading volume jumping from $58.5 million on January 21, 2021 to $563.4 million on January 22, 2021 to $2.4 billion on January 27, 2021, stamped with a note that the SEC found no evidence of a gamma squeeze.</desc>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .title { font-family: 'Fraunces', Georgia, serif; font-size: 24px; font-weight: 700; fill: #1f1b16; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; font-weight: 600; fill: #4a423a; }
+      .val { font-family: 'Fraunces', Georgia, serif; font-size: 24px; font-weight: 900; fill: #1f1b16; }
+      .val-accent { font-family: 'Fraunces', Georgia, serif; font-size: 28px; font-weight: 900; fill: #d6552b; }
+      .grid { stroke: #dfd7c8; stroke-width: 1.5; stroke-dasharray: 4 4; }
+    </style>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="460" class="paper"/>
+
+  <!-- Header -->
+  <text x="48" y="42" class="title">GameStop Retail Options Volume</text>
+  <text x="48" y="64" class="sub">Six days from quiet spike to vertical wall — January 2021</text>
+
+  <!-- Chart area: y=112 ($2.5B) to y=362 ($0) -> 250px = $2.5B -> 100px per $1B -->
+  <g>
+    <!-- Horizontal gridlines & y-axis labels -->
+    <line x1="104" y1="112" x2="744" y2="112" class="grid"/>
+    <text x="92" y="116" class="mono" text-anchor="end">$2.5B</text>
+
+    <line x1="104" y1="162" x2="744" y2="162" class="grid"/>
+    <text x="92" y="166" class="mono" text-anchor="end">$2.0B</text>
+
+    <line x1="104" y1="212" x2="744" y2="212" class="grid"/>
+    <text x="92" y="216" class="mono" text-anchor="end">$1.5B</text>
+
+    <line x1="104" y1="262" x2="744" y2="262" class="grid"/>
+    <text x="92" y="266" class="mono" text-anchor="end">$1.0B</text>
+
+    <line x1="104" y1="312" x2="744" y2="312" class="grid"/>
+    <text x="92" y="316" class="mono" text-anchor="end">$0.5B</text>
+
+    <!-- Baseline -->
+    <line x1="104" y1="362" x2="744" y2="362" stroke="#1f1b16" stroke-width="2.5"/>
+    <text x="92" y="366" class="mono" text-anchor="end">$0</text>
+  </g>
+
+  <!-- Subtle rising trend segments linking bars without crossing text labels -->
+  <path d="M 264 358 Q 320 348 370 326" fill="none" stroke="#d6552b" stroke-width="2" stroke-dasharray="6 5" opacity="0.7"/>
+  <path d="M 476 306 Q 532 246 580 148" fill="none" stroke="#d6552b" stroke-width="2" stroke-dasharray="6 5" opacity="0.7"/>
+
+  <!-- Bar 1: Jan 21, 2021 — $58.5M -> height 5.85px (rendered 6px at y=356) -->
+  <rect x="164" y="356" width="100" height="6" rx="2" class="ink"/>
+  <line x1="214" y1="354" x2="214" y2="332" stroke="#1f1b16" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="214" y="318" class="val" text-anchor="middle">$58.5M</text>
+  <text x="214" y="388" class="label" text-anchor="middle">Jan 21, 2021</text>
+  <text x="214" y="406" class="sub" text-anchor="middle">baseline day</text>
+
+  <!-- Bar 2: Jan 22, 2021 — $563.4M -> height 56.34px (y=305.7) -->
+  <rect x="374" y="306" width="100" height="56" rx="4" class="ink"/>
+  <text x="424" y="294" class="val" text-anchor="middle">$563.4M</text>
+  <rect x="382" y="246" width="84" height="22" rx="11" class="raised" stroke="#cfc5b4" stroke-width="1"/>
+  <text x="424" y="261" class="mono" text-anchor="middle">9.6× jump</text>
+  <text x="424" y="388" class="label" text-anchor="middle">Jan 22, 2021</text>
+  <text x="424" y="406" class="sub" text-anchor="middle">Friday frenzy</text>
+
+  <!-- Bar 3: Jan 27, 2021 — $2.4B -> height 240px (y=122) -->
+  <rect x="584" y="122" width="100" height="240" rx="4" class="accent"/>
+  <!-- Diagonal stripe editorial texture inside peak bar -->
+  <g stroke="#f4d9cb" stroke-width="2" opacity="0.25">
+    <line x1="584" y1="152" x2="614" y2="122"/>
+    <line x1="584" y1="184" x2="646" y2="122"/>
+    <line x1="584" y1="216" x2="678" y2="122"/>
+    <line x1="584" y1="248" x2="684" y2="148"/>
+    <line x1="584" y1="280" x2="684" y2="180"/>
+    <line x1="584" y1="312" x2="684" y2="212"/>
+    <line x1="584" y1="344" x2="684" y2="244"/>
+  </g>
+  <text x="634" y="106" class="val-accent" text-anchor="middle">$2.4B</text>
+  <rect x="590" y="140" width="88" height="22" rx="11" class="ink"/>
+  <text x="634" y="155" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#f7f3ec" text-anchor="middle">41× Jan 21</text>
+  <text x="634" y="388" class="label" text-anchor="middle">Jan 27, 2021</text>
+  <text x="634" y="406" class="sub" text-anchor="middle">rally peak</text>
+
+  <!-- Tilted editorial stamp in upper-left negative space -->
+  <g transform="translate(302, 168) rotate(-7)">
+    <rect x="-158" y="-44" width="316" height="88" rx="8" fill="#f4d9cb" fill-opacity="0.72" stroke="#d6552b" stroke-width="4"/>
+    <rect x="-150" y="-36" width="300" height="72" rx="4" fill="none" stroke="#d6552b" stroke-width="1.5" stroke-dasharray="6 3"/>
+    <text x="0" y="-14" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#d6552b" text-anchor="middle" letter-spacing="1.2">SEC STAFF REPORT · OCT 2021</text>
+    <text x="0" y="10" font-family="'Fraunces', Georgia, serif" font-size="22" font-weight="900" fill="#d6552b" text-anchor="middle">NO GAMMA SQUEEZE</text>
+    <text x="0" y="28" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#1f1b16" text-anchor="middle">NO EVIDENCE FOUND IN DATA</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="48" y1="426" x2="752" y2="426" stroke="#e3dccf" stroke-width="1.5"/>
+  <text x="400" y="446" class="sub" text-anchor="middle">Surge skewed toward puts; dealers mostly bought calls. Academics still dispute the verdict.</text>
+</svg>

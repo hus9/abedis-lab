@@ -1,0 +1,100 @@
+---
+title: "How $4 Billion in Tech Bets Created $30 Billion of Stock Exposure"
+gist: "When traders pile into call options, the middlemen selling them have to buy real shares to stay neutral — turning side bets into a feedback loop that can drag stock prices uphill."
+category: Trading
+topic: "Gamma squeeze, how options wag the stock market"
+pubDate: 2026-12-22
+readingTime: 5
+---
+
+import CompareCard from '../../components/CompareCard.astro';
+
+In the summer of 2020, one venture-capital giant spent roughly $4 billion on tech call options — and ended up tied to about $30 billion in Amazon, Alphabet, Apple, and Tesla stock.
+
+The side-bet market isn't just watching stock prices from the bleachers. Sometimes it reaches onto the field and shoves the ball down the yard itself.
+
+![Editorial diagram of a giant seesaw where a tiny trader tosses glowing orange call-option pebbles onto the left side while a frantic balancing robot dumps heavy stock-share weights onto the right, tilting the beam even harder in a feedback loop](../../assets/posts/gamma-squeeze-how-options-wag-the-stock-market/hero.svg)
+
+## Meet the seesaw robot
+
+Picture a playground seesaw with a robot bolted to one end. The robot has one job: keep the board perfectly level.
+
+Now a kid walks up and starts tossing a few pebbles onto the opposite side. To balance the beam, the robot grabs a stack of heavy weights and jumps onto its end.
+
+Here's the catch. The robot's own jumping makes the seesaw tilt harder. So it panics, grabs *even heavier* weights, and jumps again.
+
+That chaotic feedback loop is a **gamma squeeze**. The pebbles are **call options** (contracts that bet a stock's price will go up). The heavy weights are real shares of stock. And the stressed-out robot is the **options market maker** — the firm taking the other side of the trade, trying desperately to stay balanced.
+
+## Speed, acceleration, and the bored middlemen
+
+When a crowd suddenly buys call options, market makers (also called dealers) are usually the ones selling them.
+
+Dealers don't want to gamble on whether a stock jumps or crashes. They want to stay **delta-neutral** — balanced, with no directional bet either way. So whenever they sell a call, they buy real shares of the stock to offset the risk.
+
+Two Greek letters run the whole machine:
+
+- **Delta** is the speed (and the hedge ratio). It measures how much an option's price moves when the stock rises $1. A **0.50 delta** call gains roughly **$0.50** when the stock climbs **$1**, and it tells the dealer how many shares to hold to stay neutral.
+- **Gamma** is the acceleration. It measures how fast delta itself changes for every **$1** move in the stock. Gamma peaks sharply for short-term, **at-the-money** options (options sitting right near the stock's current price).
+
+Buying shares to offset changing delta is called **delta-hedging**. Most days, it's quiet, mechanical plumbing. On wild days, the robot starts sprinting.
+
+## How the tail wags the dog
+
+The loop kicks off when traders pile into short-dated, **out-of-the-money** calls — bets whose target price sits above where the stock trades right now.
+
+1. Traders buy huge stacks of those call options.
+2. Dealers sell them and buy real shares of the underlying stock to stay balanced.
+3. All that buying nudges the stock price higher.
+4. A higher price drives the options' delta up — say, from **0.30 to 0.70**.
+5. Now the dealers' old balance isn't enough, so they buy *even more* shares.
+6. That fresh buying shoves the stock price higher again, restarting the loop.
+
+The stock isn't climbing because the company invented a miracle product. It's climbing because dealers are chasing their own math.
+
+![Circular feedback loop diagram showing call-option buying pushing dealers to buy shares, nudging the stock price higher, jumping delta from 0.30 to 0.70, and forcing dealers to buy even more shares](../../assets/posts/gamma-squeeze-how-options-wag-the-stock-market/diagram.svg)
+
+People often lump this together with a **short squeeze** — when short-sellers (traders betting a stock will fall) are forced to buy back shares to cut losses. Both send prices ripping upward, and both run on forced buying. The difference is *who* is doing the buying.
+
+<CompareCard
+  caption="Same upward rocket, completely different pilot."
+  rows={[
+    { term: "Short squeeze", meaning: "Short-sellers forced to buy back shares to cut losses" },
+    { term: "Gamma squeeze", meaning: "Options market makers buying shares to adjust delta hedges" },
+    { term: "Main fuel (short squeeze)", meaning: "Painful losses on bets that a stock would fall" },
+    { term: "Main fuel (gamma squeeze)", meaning: "Mechanical hedging as rising prices push delta higher" },
+  ]}
+/>
+
+## The "Nasdaq Whale" in the room
+
+Back to that summer 2020 mystery buyer: it was **SoftBank**.
+
+SoftBank is famous for its **$100 billion** Vision Fund — a giant pool of money for backing private startups. It is not normally the firm you expect to moonlight as a short-term options trader.
+
+Yet it quietly set up an internal unit called **SB Northstar** to buy billions in short-term U.S. tech calls. Those roughly **$4 billion** in option premiums across **Amazon, Alphabet, Apple, and Tesla** created exposure to about **$30 billion** in underlying stock — pulling dealers into a massive upward hedging loop.
+
+The best part? When the *Financial Times* unmasked SoftBank as the **"Nasdaq Whale,"** SoftBank's *own* stock tumbled on the **Tokyo Stock Exchange**. Turns out investors were less charmed to learn their startup giant was secretly day-trading calls like a retail trader on a heater.
+
+## Wait — wasn't GameStop the famous one?
+
+If you have heard the phrase "gamma squeeze" before, it was probably glued to **GameStop (GME)**.
+
+And the numbers really did go vertical. Retail options trading volume in GameStop jumped from **$58.5 million** on **January 21, 2021**, to **$563.4 million** on **January 22, 2021**, and peaked at **$2.4 billion** on **January 27, 2021**.
+
+![Rising bar chart of retail GameStop options trading volume jumping from $58.5 million on January 21, 2021 to $563.4 million on January 22, 2021 and peaking at $2.4 billion on January 27, 2021, stamped with a note that the SEC found no evidence of a gamma squeeze](../../assets/posts/gamma-squeeze-how-options-wag-the-stock-market/diagram-2.svg)
+
+Plot twist: in **October 2021**, the SEC published its official staff report on the rally and concluded it **did not find evidence of a gamma squeeze**.
+
+Why? The surge skewed heavily toward **put options** (bets that a stock will fall), and during key windows, market makers were mostly *buying* calls rather than selling them. No giant pile of dealer-sold calls, no classic runaway seesaw.
+
+Even that didn't settle the bar fight. Academic researchers pushed back on the SEC's findings, arguing that total delta-hedging flows across the whole options chain *did* meaningfully amplify how fast the stock moved. In other words, Wall Street's regulators and professors still can't agree on whether the most famous gamma squeeze in history even happened.
+
+## Now it all happens before 4:00 PM
+
+If you think this only happens during once-a-decade manias, meet **0DTE** options — **Zero Days to Expiration**. These are contracts that live and die on the exact same trading day.
+
+After Cboe rolled out daily Monday-through-Friday expirations for **SPX** (options tied to the S&P 500), traders swarmed them. Zero-day contracts grew from roughly **5%** of SPX options volume in **2016** to routinely capturing **50% to over 60%** of daily SPX volume.
+
+Remember where gamma peaks: short-term options hovering near the current price. Cramming more than half of daily SPX options volume into contracts expiring the same afternoon packs extreme gamma straight into the final hours before the **4:00 PM ET** closing bell.
+
+Once you know about the balancing robot, late-day market swings look a little less magical — and a lot funnier. Sometimes stocks aren't reacting to breaking news at all. The seesaw is just trying to stay level.
