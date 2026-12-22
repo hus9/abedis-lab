@@ -187,7 +187,7 @@
   category: Trading
   topic: Gamma squeeze, how options wag the stock market
   slug: gamma-squeeze-how-options-wag-the-stock-market
-  status: pending
+  status: done
 - day: 38
   category: AI
   topic: Quantization, shrinking huge models onto a laptop
