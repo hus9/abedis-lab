@@ -1,0 +1,97 @@
+<svg width="800" height="440" viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diag2-title diag2-desc">
+  <title id="diag2-title">BitNet b1.58 rubber stamps replacing multiplications with add, skip, subtract</title>
+  <desc id="diag2-desc">Editorial diagram of three rubber stamps labeled -1, 0, and 1 stamping across a math worksheet, crossing out expensive floating-point multiplications and replacing them with plain additions, subtractions, and skipped zeros.</desc>
+  <defs>
+    <linearGradient id="handleWood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9c6a3f"/>
+      <stop offset="45%" stop-color="#d6a06c"/>
+      <stop offset="100%" stop-color="#784c28"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="440" fill="#f7f3ec"/>
+  <rect x="20" y="16" width="760" height="408" rx="16" fill="none" stroke="#e4dccf" stroke-width="1"/>
+
+  <!-- Top meta bar -->
+  <text x="42" y="46" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#d6552b" letter-spacing="1.4">BITNET b1.58 · TERNARY WEIGHTS</text>
+  <text x="758" y="46" text-anchor="end" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#6b5f52" letter-spacing="1.2">log₂(3) ≈ 1.58 BITS</text>
+
+  <!-- Math worksheet card -->
+  <rect x="44" y="68" width="712" height="296" rx="14" fill="#fffdf9" stroke="#d9cfc0" stroke-width="1.5"/>
+  <!-- Subtle horizontal ruled notebook lines -->
+  <g stroke="#efe8dc" stroke-width="1">
+    <line x1="68" y1="126" x2="732" y2="126"/>
+    <line x1="68" y1="186" x2="732" y2="186"/>
+    <line x1="68" y1="246" x2="732" y2="246"/>
+    <line x1="68" y1="306" x2="732" y2="306"/>
+  </g>
+  <!-- Left notebook margin line -->
+  <line x1="104" y1="68" x2="104" y2="364" stroke="#efc7b7" stroke-width="1.5"/>
+
+  <!-- Column headers -->
+  <text x="128" y="106" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#8a7e70" letter-spacing="1">OLD: FLOATING-POINT MULTIPLY</text>
+  <text x="422" y="106" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#d6552b" letter-spacing="1">STAMP</text>
+  <text x="536" y="106" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#1a1612" letter-spacing="1">NEW: BITNET MATH</text>
+
+  <!-- ROW 1: -1 -> SUBTRACT -->
+  <text x="72" y="162" font-family="'IBM Plex Mono', Menlo, monospace" font-size="12" fill="#a89c8d">01</text>
+  <text x="128" y="162" font-family="'IBM Plex Mono', Menlo, monospace" font-size="18" fill="#8a7e70">x × (−0.74382)</text>
+  <!-- Diagonal strike-through -->
+  <line x1="122" y1="166" x2="294" y2="147" stroke="#d6552b" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Stamp -1 -->
+  <g transform="translate(414, 129)">
+    <rect x="0" y="6" width="60" height="44" rx="8" fill="#1a1612"/>
+    <rect x="20" y="-4" width="20" height="14" rx="4" fill="url(#handleWood)"/>
+    <text x="30" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="24" font-weight="900" fill="#f7f3ec">−1</text>
+  </g>
+  <path d="M484 156 L516 156" stroke="#d6552b" stroke-width="2.2"/>
+  <polygon points="522,156 513,151 513,161" fill="#d6552b"/>
+  <rect x="534" y="136" width="192" height="40" rx="10" fill="#efe8dc"/>
+  <text x="630" y="162" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="900" fill="#1a1612">Subtract  (−x)</text>
+
+  <!-- ROW 2: 0 -> SKIP -->
+  <text x="72" y="222" font-family="'IBM Plex Mono', Menlo, monospace" font-size="12" fill="#a89c8d">02</text>
+  <text x="128" y="222" font-family="'IBM Plex Mono', Menlo, monospace" font-size="18" fill="#8a7e70">x × ( 0.00419)</text>
+  <line x1="122" y1="226" x2="294" y2="207" stroke="#d6552b" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Stamp 0 -->
+  <g transform="translate(414, 189)">
+    <rect x="0" y="6" width="60" height="44" rx="8" fill="#efe8dc" stroke="#5a5046" stroke-width="2"/>
+    <rect x="20" y="-4" width="20" height="14" rx="4" fill="url(#handleWood)"/>
+    <text x="30" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="24" font-weight="900" fill="#4a423a">0</text>
+  </g>
+  <path d="M484 216 L516 216" stroke="#8a7e70" stroke-width="2.2" stroke-dasharray="4 3"/>
+  <polygon points="522,216 513,211 513,221" fill="#8a7e70"/>
+  <rect x="534" y="196" width="192" height="40" rx="10" fill="#f7f3ec" stroke="#c9bfb0" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="630" y="222" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="900" fill="#6b5f52">Skip completely</text>
+
+  <!-- ROW 3: +1 -> ADD -->
+  <text x="72" y="282" font-family="'IBM Plex Mono', Menlo, monospace" font-size="12" fill="#a89c8d">03</text>
+  <text x="128" y="282" font-family="'IBM Plex Mono', Menlo, monospace" font-size="18" fill="#8a7e70">x × (+1.28904)</text>
+  <line x1="122" y1="286" x2="294" y2="267" stroke="#d6552b" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Stamp +1 -->
+  <g transform="translate(414, 249)">
+    <rect x="0" y="6" width="60" height="44" rx="8" fill="#d6552b"/>
+    <rect x="20" y="-4" width="20" height="14" rx="4" fill="url(#handleWood)"/>
+    <text x="30" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="24" font-weight="900" fill="#fffdf9">1</text>
+  </g>
+  <path d="M484 276 L516 276" stroke="#d6552b" stroke-width="2.2"/>
+  <polygon points="522,276 513,271 513,281" fill="#d6552b"/>
+  <rect x="534" y="256" width="192" height="40" rx="10" fill="#fae5dc" stroke="#d6552b" stroke-width="1.5"/>
+  <text x="630" y="282" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="900" fill="#d6552b">Add  (+x)</text>
+
+  <!-- Summary pill row at bottom of sheet -->
+  <rect x="128" y="319" width="598" height="32" rx="16" fill="#1a1612"/>
+  <text x="427" y="339" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#f7f3ec">
+    3 CHOICES (−1, 0, 1)  →  log₂(3) ≈ <tspan fill="#f47b4f">1.58 BITS PER WEIGHT</tspan>  ·  NO FLOAT MULTIPLY
+  </text>
+
+  <!-- Footer caption -->
+  <line x1="42" y1="382" x2="758" y2="382" stroke="#ded6c8" stroke-width="1"/>
+  <text x="400" y="406" text-anchor="middle" font-family="'Atkinson Hyperlegible', sans-serif" font-size="13.5" fill="#4a423a">
+    Trained from scratch with ternary weights so <tspan font-weight="700" fill="#1a1612">bitnet.cpp</tspan> replaces costly math with add, subtract, and skip.
+  </text>
+</svg>

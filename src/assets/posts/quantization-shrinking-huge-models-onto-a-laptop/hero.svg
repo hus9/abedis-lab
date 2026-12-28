@@ -1,0 +1,124 @@
+<svg width="800" height="440" viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Restaurant receipt rounding from $14.378291 to $14.40 and $14 beside a giant boxed AI model sliding into a laptop</title>
+  <desc id="hero-desc">Editorial illustration showing a paper receipt rounding $14.378291 (FP16) down to $14.40 (INT8) and $14 (INT4), paired with a huge boxed AI model sliding cleanly inside a regular laptop.</desc>
+  <defs>
+    <linearGradient id="screenDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a231c"/>
+      <stop offset="100%" stop-color="#16130f"/>
+    </linearGradient>
+    <linearGradient id="boxSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2e6d5"/>
+      <stop offset="100%" stop-color="#dfd0b8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm paper canvas -->
+  <rect width="800" height="440" fill="#f7f3ec"/>
+  <rect x="20" y="16" width="760" height="408" rx="16" fill="none" stroke="#e4dccf" stroke-width="1"/>
+
+  <!-- Top meta bar -->
+  <text x="44" y="46" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#d6552b" letter-spacing="1.4">QUANTIZATION · PRECISION VS. SIZE</text>
+  <text x="756" y="46" text-anchor="end" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#6b5f52" letter-spacing="1.2">LIT BULB LAB</text>
+
+  <!-- LEFT: Restaurant Receipt rounding card -->
+  <g transform="translate(46, 66)">
+    <!-- Soft shadow -->
+    <rect x="6" y="8" width="276" height="292" rx="6" fill="#e4dccd"/>
+    <!-- Receipt body with zigzag bottom -->
+    <path d="M0,6 Q0,0 6,0 L270,0 Q276,0 276,6 L276,282 L262,294 L248,282 L234,294 L220,282 L206,294 L192,282 L178,294 L164,282 L150,294 L136,282 L122,294 L108,282 L94,294 L80,282 L66,294 L52,282 L38,294 L24,282 L10,294 L0,282 Z" fill="#fffdf9" stroke="#d9cfc0" stroke-width="1.2"/>
+
+    <!-- Receipt header -->
+    <text x="138" y="34" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#6b5f52" letter-spacing="1.8">LUNCH RECEIPT</text>
+    <text x="138" y="51" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="9.5" fill="#9c9082">SAME MEAL · FEWER DIGITS</text>
+    <line x1="24" y1="64" x2="252" y2="64" stroke="#dcd2c2" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Row 1: FP16 ($14.378291) -->
+    <text x="26" y="96" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#6b5f52">FP16 / BF16</text>
+    <text x="26" y="114" font-family="'Atkinson Hyperlegible', sans-serif" font-size="11" fill="#9a8d7e">2 bytes / weight</text>
+    <text x="250" y="106" text-anchor="end" font-family="'IBM Plex Mono', Menlo, monospace" font-size="17" font-weight="600" fill="#1a1612">$14.378291</text>
+
+    <!-- Down connector arrow -->
+    <line x1="138" y1="124" x2="138" y2="140" stroke="#d6552b" stroke-width="1.8" stroke-dasharray="3 2"/>
+    <polygon points="138,144 133,137 143,137" fill="#d6552b"/>
+
+    <!-- Row 2: INT8 ($14.40) -->
+    <rect x="18" y="148" width="240" height="48" rx="8" fill="#f7f1e7"/>
+    <text x="28" y="169" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#4a423a">INT8</text>
+    <text x="28" y="186" font-family="'Atkinson Hyperlegible', sans-serif" font-size="11" fill="#7a6f63">1 byte (~50% smaller)</text>
+    <text x="246" y="178" text-anchor="end" font-family="'IBM Plex Mono', Menlo, monospace" font-size="20" font-weight="600" fill="#1a1612">$14.40</text>
+
+    <!-- Down connector arrow -->
+    <line x1="138" y1="201" x2="138" y2="216" stroke="#d6552b" stroke-width="1.8" stroke-dasharray="3 2"/>
+    <polygon points="138,220 133,213 143,213" fill="#d6552b"/>
+
+    <!-- Row 3: INT4 ($14) highlighted -->
+    <rect x="18" y="224" width="240" height="50" rx="8" fill="#d6552b"/>
+    <text x="28" y="245" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#ffe2d6">INT4</text>
+    <text x="28" y="263" font-family="'Atkinson Hyperlegible', sans-serif" font-size="11" fill="#fffdf9">0.5 bytes (~25% size)</text>
+    <text x="246" y="257" text-anchor="end" font-family="'Fraunces', Georgia, serif" font-size="28" font-weight="900" fill="#fffdf9">$14</text>
+  </g>
+
+  <!-- CENTER: Equals / compression bridge -->
+  <g transform="translate(338, 176)">
+    <line x1="0" y1="26" x2="54" y2="26" stroke="#d6552b" stroke-width="3" stroke-dasharray="5 4"/>
+    <polygon points="62,26 50,18 50,34" fill="#d6552b"/>
+    <rect x="1" y="-12" width="58" height="24" rx="12" fill="#fae5dc"/>
+    <text x="30" y="4" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#d6552b">SAME</text>
+    <text x="30" y="48" text-anchor="middle" font-family="'Atkinson Hyperlegible', sans-serif" font-size="10.5" fill="#6b5f52">Drop decimals,</text>
+    <text x="30" y="61" text-anchor="middle" font-family="'Atkinson Hyperlegible', sans-serif" font-size="10.5" fill="#6b5f52">keep the meal.</text>
+  </g>
+
+  <!-- RIGHT: Giant boxed AI model sliding cleanly into a regular laptop -->
+  <rect x="414" y="66" width="342" height="292" rx="14" fill="#efe8dc" stroke="#ddd4c5" stroke-width="1.5"/>
+  <text x="585" y="92" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#6b5f52" letter-spacing="1.2">QUANTIZED MODEL → REGULAR LAPTOP</text>
+
+  <!-- Giant AI Model Box sliding down into screen slot -->
+  <g transform="translate(494, 108)">
+    <!-- 3D Top flap -->
+    <polygon points="18,16 54,0 164,0 128,16" fill="#f29f4b" stroke="#2c2520" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Left front face -->
+    <rect x="18" y="16" width="110" height="84" rx="3" fill="#d6552b" stroke="#2c2520" stroke-width="1.5"/>
+    <!-- Right side face -->
+    <polygon points="128,16 164,0 164,84 128,100" fill="#a83b18" stroke="#2c2520" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Big label on box -->
+    <text x="73" y="50" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="22" font-weight="900" fill="#fffdf9">8B AI</text>
+    <text x="73" y="70" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#ffe1c9">Q4_K_M · GGUF</text>
+    <rect x="34" y="79" width="78" height="14" rx="7" fill="#1a1612"/>
+    <text x="73" y="89" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="8.5" font-weight="600" fill="#ffe19e">~4.92 GB</text>
+    <!-- Ghost dashed outline showing old FP16 size (16 GB) -->
+    <rect x="1" y="-8" width="180" height="114" rx="6" fill="none" stroke="#8a7e70" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.65"/>
+    <text x="190" y="11" font-family="'IBM Plex Mono', Menlo, monospace" font-size="8.5" font-weight="600" fill="#7a6f63">was</text>
+    <text x="190" y="23" font-family="'IBM Plex Mono', Menlo, monospace" font-size="8.5" font-weight="600" fill="#7a6f63">~16 GB</text>
+    <text x="190" y="35" font-family="'IBM Plex Mono', Menlo, monospace" font-size="8" fill="#9a8d7e">(FP16)</text>
+  </g>
+
+  <!-- Downward slide arrows -->
+  <line x1="560" y1="216" x2="560" y2="236" stroke="#d6552b" stroke-width="2.5"/>
+  <polygon points="560,242 553,232 567,232" fill="#d6552b"/>
+  <line x1="596" y1="216" x2="596" y2="236" stroke="#d6552b" stroke-width="2.5"/>
+  <polygon points="596,242 589,232 603,232" fill="#d6552b"/>
+
+  <!-- Sleek regular laptop receiving the box -->
+  <g transform="translate(466, 246)">
+    <!-- Lid -->
+    <rect x="24" y="0" width="190" height="86" rx="9" fill="#2c2520"/>
+    <rect x="33" y="9" width="172" height="68" rx="4" fill="url(#screenDark)"/>
+    <!-- Window dots -->
+    <circle cx="44" cy="19" r="2.8" fill="#d6552b"/>
+    <circle cx="54" cy="19" r="2.8" fill="#f29f4b"/>
+    <circle cx="64" cy="19" r="2.8" fill="#4f9b73"/>
+    <!-- Loaded status inside screen -->
+    <rect x="46" y="34" width="146" height="10" rx="5" fill="#3a3128"/>
+    <rect x="46" y="34" width="90" height="10" rx="5" fill="#d6552b"/>
+    <text x="119" y="61" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#a8e8c3">FITS IN 8 GB RAM ✓</text>
+    <!-- Base -->
+    <path d="M0,86 L238,86 L224,99 L14,99 Z" fill="#4a423a"/>
+    <rect x="96" y="88" width="46" height="4" rx="2" fill="#7a6f63"/>
+  </g>
+
+  <!-- Footer caption -->
+  <line x1="42" y1="378" x2="758" y2="378" stroke="#ded6c8" stroke-width="1"/>
+  <text x="400" y="405" text-anchor="middle" font-family="'Atkinson Hyperlegible', sans-serif" font-size="13.5" fill="#4a423a">
+    <tspan font-weight="700" fill="#1a1612">35,000 experiments:</tspan> a bigger model rounded to 4 bits beats a smaller model kept at 16-bit precision.
+  </text>
+</svg>
