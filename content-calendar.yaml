@@ -192,7 +192,7 @@
   category: AI
   topic: Quantization, shrinking huge models onto a laptop
   slug: quantization-shrinking-huge-models-onto-a-laptop
-  status: pending
+  status: done
 - day: 39
   category: Tech
   topic: SQLite, the tiny database running inside your phone
