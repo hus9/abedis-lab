@@ -1,0 +1,166 @@
+<svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diag1-title">
+  <title id="diag1-title">Side-by-side comparison diagram: on the left, a client-server database works like a busy restaurant kitchen with a counter, waiter, and back-room crew; on the right, SQLite works like writing directly into an open spiral notebook on your desk</title>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-weight: 600; }
+      .display { font-family: 'Fraunces', Georgia, serif; font-weight: 900; fill: #1f1b16; }
+    </style>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4a423a"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d6552b"/>
+    </marker>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="420" class="paper"/>
+
+  <!-- Top header -->
+  <text x="44" y="38" class="mono" style="font-size: 11px; fill: #d6552b; letter-spacing: 1.4px;">TWO WAYS TO STORE DATA</text>
+  <text x="756" y="38" class="mono" style="font-size: 11px; fill: #4a423a; letter-spacing: 1.2px;" text-anchor="end">SEPARATE SERVER VS. IN-PROCESS LIBRARY</text>
+  <line x1="44" y1="52" x2="756" y2="52" stroke="#e3dccf" stroke-width="1.5"/>
+
+  <!-- Center VS divider -->
+  <line x1="400" y1="72" x2="400" y2="380" stroke="#e3dccf" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="400" cy="222" r="20" fill="#1f1b16"/>
+  <text x="400" y="227" class="mono" style="font-size: 12px; fill: #f7f3ec;" text-anchor="middle">VS</text>
+
+  <!-- LEFT PANEL: Client-server database (Restaurant kitchen) -->
+  <g transform="translate(44, 68)">
+    <rect x="0" y="0" width="326" height="312" rx="14" class="raised" stroke="#1f1b16" stroke-width="2"/>
+    <!-- Pill badge -->
+    <rect x="18" y="16" width="166" height="24" rx="12" fill="#1f1b16"/>
+    <text x="101" y="32" class="mono" style="font-size: 10px; fill: #f7f3ec; letter-spacing: 0.7px;" text-anchor="middle">CLIENT-SERVER DATABASE</text>
+    <text x="18" y="64" class="display" style="font-size: 19px;">The restaurant kitchen</text>
+
+    <!-- Inner scene box -->
+    <rect x="18" y="80" width="290" height="172" rx="10" fill="#fffdf8" stroke="#e3dccf" stroke-width="1.5"/>
+
+    <!-- Back kitchen wall & stoves -->
+    <rect x="190" y="96" width="102" height="106" rx="6" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.8"/>
+    <text x="241" y="112" class="mono" style="font-size: 8.5px; fill: #4a423a;" text-anchor="middle">SERVER DAEMON</text>
+    <text x="241" y="122" class="mono" style="font-size: 7.5px; fill: #d6552b;" text-anchor="middle">MySQL · PG</text>
+    <!-- Cook hat + body -->
+    <circle cx="222" cy="146" r="9" fill="#f7f3ec" stroke="#1f1b16" stroke-width="1.6"/>
+    <path d="M 212 140 C 212 130, 232 130, 232 140 Z" fill="#fffdf8" stroke="#1f1b16" stroke-width="1.4"/>
+    <rect x="210" y="157" width="24" height="26" rx="4" fill="#4a423a"/>
+    <!-- Server rack / stove icon -->
+    <rect x="252" y="134" width="28" height="49" rx="3" fill="#1f1b16"/>
+    <line x1="257" y1="144" x2="275" y2="144" stroke="#d6552b" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="257" y1="154" x2="275" y2="154" stroke="#f4d9cb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="257" y1="164" x2="275" y2="164" stroke="#c3b9a8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="261" cy="175" r="2" fill="#2f7d53"/>
+    <circle cx="269" cy="175" r="2" fill="#d6552b"/>
+    <!-- Steam curls -->
+    <path d="M 258 131 C 256 128, 261 127, 259 124" fill="none" stroke="#c3b9a8" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M 268 131 C 266 128, 271 127, 269 124" fill="none" stroke="#c3b9a8" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Service counter -->
+    <rect x="150" y="132" width="24" height="64" rx="3" fill="#d6552b" stroke="#1f1b16" stroke-width="1.8"/>
+    <text x="162" y="213" class="mono" style="font-size: 8px; fill: #4a423a;" text-anchor="middle">COUNTER</text>
+
+    <!-- Waiter carrying tray -->
+    <g transform="translate(106, 134)">
+      <circle cx="0" cy="12" r="8" fill="#f7f3ec" stroke="#1f1b16" stroke-width="1.6"/>
+      <rect x="-10" y="22" width="20" height="30" rx="4" fill="#1f1b16"/>
+      <!-- Tray -->
+      <line x1="8" y1="30" x2="32" y2="30" stroke="#1f1b16" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 12 30 C 12 20, 28 20, 28 30" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.5"/>
+    </g>
+
+    <!-- Customer / App -->
+    <g transform="translate(52, 136)">
+      <rect x="-18" y="4" width="36" height="58" rx="6" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.8"/>
+      <text x="0" y="36" class="mono" style="font-size: 9px; fill: #1f1b16;" text-anchor="middle">APP</text>
+    </g>
+
+    <!-- Back-and-forth request/response arrows -->
+    <line x1="72" y1="118" x2="184" y2="118" stroke="#4a423a" stroke-width="1.8" marker-end="url(#arrow-ink)"/>
+    <text x="128" y="111" class="mono" style="font-size: 8px; fill: #4a423a;" text-anchor="middle">1. ORDER / QUERY</text>
+    <line x1="184" y1="224" x2="72" y2="224" stroke="#d6552b" stroke-width="1.8" marker-end="url(#arrow-accent)"/>
+    <text x="128" y="241" class="mono" style="font-size: 8px; fill: #d6552b;" text-anchor="middle">2. RESPONSE OVER NETWORK</text>
+
+    <!-- Bottom summary tags -->
+    <text x="18" y="274" class="sub"><tspan font-weight="700" fill="#1f1b16">Best for:</tspan> Crowds ordering at once</text>
+    <text x="18" y="294" class="sub"><tspan font-weight="700" fill="#1f1b16">Upkeep:</tspan> Install, tune, and keep a crew running</text>
+  </g>
+
+  <!-- RIGHT PANEL: SQLite (Open spiral notebook on your desk) -->
+  <g transform="translate(430, 68)">
+    <rect x="0" y="0" width="326" height="312" rx="14" class="raised" stroke="#d6552b" stroke-width="2.5"/>
+    <!-- Pill badge -->
+    <rect x="18" y="16" width="110" height="24" rx="12" fill="#d6552b"/>
+    <text x="73" y="32" class="mono" style="font-size: 10px; fill: #fffdf8; letter-spacing: 0.7px;" text-anchor="middle">SQLITE</text>
+    <text x="18" y="64" class="display" style="font-size: 19px;">The notebook on your desk</text>
+
+    <!-- Inner scene box -->
+    <rect x="18" y="80" width="290" height="172" rx="10" fill="#fffdf8" stroke="#f4d9cb" stroke-width="2"/>
+
+    <!-- Desk surface strip -->
+    <rect x="34" y="206" width="258" height="12" rx="4" fill="#ebe4d6"/>
+
+    <!-- Open Spiral Notebook -->
+    <g transform="translate(86, 114)">
+      <!-- Left page -->
+      <rect x="0" y="0" width="84" height="92" rx="5" fill="#f7f3ec" stroke="#1f1b16" stroke-width="2"/>
+      <!-- Right page -->
+      <rect x="92" y="0" width="84" height="92" rx="5" fill="#f7f3ec" stroke="#1f1b16" stroke-width="2"/>
+      <!-- Spiral binding rings down the middle -->
+      <g fill="none" stroke="#1f1b16" stroke-width="2.4" stroke-linecap="round">
+        <path d="M 80 14 Q 88 8, 96 14"/>
+        <path d="M 80 28 Q 88 22, 96 28"/>
+        <path d="M 80 42 Q 88 36, 96 42"/>
+        <path d="M 80 56 Q 88 50, 96 56"/>
+        <path d="M 80 70 Q 88 64, 96 70"/>
+        <path d="M 80 82 Q 88 76, 96 82"/>
+      </g>
+      <!-- Left page header + lines -->
+      <rect x="12" y="14" width="58" height="12" rx="3" fill="#f4d9cb"/>
+      <text x="41" y="23" class="mono" style="font-size: 7.5px; fill: #d6552b;" text-anchor="middle">APP.DB</text>
+      <line x1="12" y1="38" x2="68" y2="38" stroke="#e3dccf" stroke-width="2"/>
+      <line x1="12" y1="50" x2="62" y2="50" stroke="#e3dccf" stroke-width="2"/>
+      <line x1="12" y1="62" x2="68" y2="62" stroke="#e3dccf" stroke-width="2"/>
+      <line x1="12" y1="74" x2="54" y2="74" stroke="#e3dccf" stroke-width="2"/>
+      <!-- Right page written data -->
+      <line x1="106" y1="22" x2="162" y2="22" stroke="#e3dccf" stroke-width="2"/>
+      <line x1="106" y1="38" x2="158" y2="38" stroke="#d6552b" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="106" y1="50" x2="144" y2="50" stroke="#4a423a" stroke-width="2" stroke-linecap="round"/>
+      <line x1="106" y1="62" x2="160" y2="62" stroke="#e3dccf" stroke-width="2"/>
+      <line x1="106" y1="74" x2="138" y2="74" stroke="#e3dccf" stroke-width="2"/>
+    </g>
+
+    <!-- Stylized pencil writing directly onto right page -->
+    <g transform="translate(234, 135) rotate(38)">
+      <rect x="-5" y="-34" width="10" height="44" rx="2" fill="#d6552b" stroke="#1f1b16" stroke-width="1.6"/>
+      <rect x="-5" y="-38" width="10" height="7" rx="1.5" fill="#f4d9cb" stroke="#1f1b16" stroke-width="1.4"/>
+      <polygon points="-5,10 5,10 0,22" fill="#f7f3ec" stroke="#1f1b16" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="-2,17 2,17 0,22" fill="#1f1b16"/>
+    </g>
+
+    <!-- Person / App badge leaning right in -->
+    <g transform="translate(52, 146)">
+      <circle cx="0" cy="0" r="11" fill="#d6552b" stroke="#1f1b16" stroke-width="1.8"/>
+      <path d="M -14 34 C -14 16, 14 16, 14 34 Z" fill="#1f1b16"/>
+      <text x="0" y="49" class="mono" style="font-size: 8.5px; fill: #1f1b16;" text-anchor="middle">APP</text>
+    </g>
+
+    <!-- Direct line badge -->
+    <rect x="86" y="88" width="154" height="19" rx="9" fill="#2f7d53"/>
+    <text x="163" y="101" class="mono" style="font-size: 8.5px; fill: #fffdf8;" text-anchor="middle">NO WAITER · NO SERVER</text>
+
+    <text x="174" y="238" class="mono" style="font-size: 8.5px; fill: #d6552b;" text-anchor="middle">DIRECT READ / WRITE TO ONE FILE</text>
+
+    <!-- Bottom summary tags -->
+    <text x="18" y="274" class="sub"><tspan font-weight="700" fill="#1f1b16">Best for:</tspan> Fast, local, embedded storage</text>
+    <text x="18" y="294" class="sub"><tspan font-weight="700" fill="#1f1b16">Upkeep:</tspan> Zero config, zero server, zero DBA</text>
+  </g>
+</svg>

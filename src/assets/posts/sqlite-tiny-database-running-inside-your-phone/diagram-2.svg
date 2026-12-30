@@ -1,0 +1,162 @@
+<svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diag2-title">
+  <title id="diag2-title">Editorial diagram of an Airbus A350 XWB jet soaring above a Test Harness #3 panel showing three simulated disasters — an unplugged power cord, an overflowing memory gauge, and jumbled fuzz-test symbols — bouncing cleanly off a sturdy SQLite spiral notebook</title>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-weight: 600; }
+      .display { font-family: 'Fraunces', Georgia, serif; font-weight: 900; fill: #1f1b16; }
+    </style>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="420" class="paper"/>
+
+  <!-- Top header -->
+  <text x="48" y="38" class="mono" style="font-size: 11px; fill: #d6552b; letter-spacing: 1.4px;">DO-178B/C INSPIRED · TEST HARNESS #3 (TH3)</text>
+  <text x="752" y="38" class="mono" style="font-size: 11px; fill: #2f7d53; letter-spacing: 1.2px;" text-anchor="end">100% BRANCH · 100% MC/DC</text>
+  <line x1="48" y1="52" x2="752" y2="52" stroke="#e3dccf" stroke-width="1.5"/>
+
+  <!-- UPPER BAND: Airbus A350 XWB soaring cleanly -->
+  <g transform="translate(0, 62)">
+    <!-- Soft sky band -->
+    <rect x="48" y="0" width="704" height="106" rx="14" class="raised" stroke="#e3dccf" stroke-width="1.5"/>
+    <!-- Altitude / flight path trail -->
+    <line x1="78" y1="68" x2="310" y2="56" stroke="#d6552b" stroke-width="2.5" stroke-dasharray="6 6" opacity="0.7"/>
+    <circle cx="78" cy="68" r="4" fill="#d6552b"/>
+    <text x="78" y="88" class="mono" style="font-size: 10px; fill: #4a423a;">FLIGHT-GRADE TESTING</text>
+
+    <!-- Airliner -->
+    <g transform="translate(420, 50) rotate(-4)">
+      <!-- Tail -->
+      <path d="M -84 -4 L -68 -34 L -48 -34 L -54 -4 Z" fill="#d6552b" stroke="#1f1b16" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Fuselage -->
+      <path d="M -88 4 L 62 4 C 86 4, 100 -4, 100 -10 C 100 -18, 78 -22, 48 -22 L -58 -22 L -88 -8 Z" fill="#fffdf8" stroke="#1f1b16" stroke-width="2.5" stroke-linejoin="round"/>
+      <!-- Cockpit -->
+      <path d="M 68 -18 L 86 -14 L 70 -8 Z" fill="#1f1b16"/>
+      <!-- Accent stripe -->
+      <line x1="-68" y1="-2" x2="54" y2="-2" stroke="#d6552b" stroke-width="3"/>
+      <!-- Swept wing -->
+      <path d="M -12 -6 L -40 24 L -12 24 L 26 -6 Z" fill="#ebe4d6" stroke="#1f1b16" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Engine -->
+      <rect x="-8" y="10" width="26" height="11" rx="5" fill="#1f1b16"/>
+      <rect x="10" y="11" width="6" height="9" rx="2" fill="#d6552b"/>
+      <!-- Windows -->
+      <g fill="#4a423a">
+        <circle cx="-38" cy="-11" r="2"/>
+        <circle cx="-26" cy="-11" r="2"/>
+        <circle cx="-14" cy="-11" r="2"/>
+        <circle cx="-2" cy="-11" r="2"/>
+        <circle cx="10" cy="-11" r="2"/>
+        <circle cx="22" cy="-11" r="2"/>
+        <circle cx="34" cy="-11" r="2"/>
+        <circle cx="46" cy="-11" r="2"/>
+      </g>
+    </g>
+
+    <!-- Callout badge right side -->
+    <rect x="556" y="24" width="174" height="58" rx="10" fill="#1f1b16"/>
+    <text x="643" y="48" class="label" style="font-size: 13px; fill: #f7f3ec;" text-anchor="middle">Airbus A350 XWB</text>
+    <text x="643" y="67" class="mono" style="font-size: 9.5px; fill: #f47b4f;" text-anchor="middle">RUNS SQLITE ONBOARD</text>
+  </g>
+
+  <!-- LOWER BAND: Test Harness #3 Panel -->
+  <g transform="translate(48, 186)">
+    <rect x="0" y="0" width="704" height="202" rx="14" fill="#fffdf8" stroke="#1f1b16" stroke-width="2"/>
+    <text x="24" y="28" class="mono" style="font-size: 10.5px; fill: #4a423a; letter-spacing: 1px;">SIMULATED DISASTER BENCH · AS-DEPLOYED BUILD</text>
+    <line x1="24" y1="38" x2="680" y2="38" stroke="#e3dccf" stroke-width="1.5"/>
+
+    <!-- LEFT: 3 Disaster Cards stacked neatly -->
+    <!-- Disaster 1: Unplugged power cord -->
+    <g transform="translate(24, 52)">
+      <rect x="0" y="0" width="268" height="40" rx="8" class="raised" stroke="#1f1b16" stroke-width="1.5"/>
+      <!-- Plug icon -->
+      <path d="M 14 20 L 24 20 M 24 14 L 24 26 L 34 26 C 38 26, 38 14, 34 14 Z" fill="none" stroke="#d6552b" stroke-width="2" stroke-linejoin="round"/>
+      <line x1="37" y1="17" x2="43" y2="17" stroke="#1f1b16" stroke-width="2" stroke-linecap="round"/>
+      <line x1="37" y1="23" x2="43" y2="23" stroke="#1f1b16" stroke-width="2" stroke-linecap="round"/>
+      <line x1="48" y1="12" x2="48" y2="28" stroke="#d6552b" stroke-width="2" stroke-dasharray="2 3"/>
+      <text x="60" y="18" class="label" style="font-size: 12px;">Fake Power Loss</text>
+      <text x="60" y="32" class="sub" style="font-size: 10.5px;">Simulated sudden power cuts</text>
+    </g>
+
+    <!-- Disaster 2: Overflowing memory gauge -->
+    <g transform="translate(24, 100)">
+      <rect x="0" y="0" width="268" height="40" rx="8" class="raised" stroke="#1f1b16" stroke-width="1.5"/>
+      <!-- Gauge icon -->
+      <path d="M 14 28 A 14 14 0 0 1 42 28" fill="none" stroke="#1f1b16" stroke-width="2.2"/>
+      <path d="M 32 15 A 14 14 0 0 1 42 28" fill="none" stroke="#d6552b" stroke-width="3.2"/>
+      <line x1="28" y1="28" x2="40" y2="16" stroke="#d6552b" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="28" cy="28" r="2.5" fill="#1f1b16"/>
+      <text x="60" y="18" class="label" style="font-size: 12px;">Out-of-Memory Faults</text>
+      <text x="60" y="32" class="sub" style="font-size: 10.5px;">Deliberate allocation failures</text>
+    </g>
+
+    <!-- Disaster 3: Jumbled fuzz-test symbols -->
+    <g transform="translate(24, 148)">
+      <rect x="0" y="0" width="268" height="40" rx="8" class="raised" stroke="#1f1b16" stroke-width="1.5"/>
+      <text x="28" y="25" class="mono" style="font-size: 12px; fill: #d6552b;" text-anchor="middle">#@?</text>
+      <text x="60" y="18" class="label" style="font-size: 12px;">Fuzz Testing</text>
+      <text x="60" y="32" class="sub" style="font-size: 10.5px;">Random, broken, malformed inputs</text>
+    </g>
+
+    <!-- MIDDLE: Bounce / deflection arcs hitting shield -->
+    <g fill="none" stroke-linecap="round">
+      <!-- Attack lines coming in -->
+      <path d="M 298 72 L 420 112" stroke="#d6552b" stroke-width="2" stroke-dasharray="4 4"/>
+      <path d="M 298 120 L 418 120" stroke="#d6552b" stroke-width="2" stroke-dasharray="4 4"/>
+      <path d="M 298 168 L 420 128" stroke="#d6552b" stroke-width="2" stroke-dasharray="4 4"/>
+      <!-- Bounced-off ricochet lines -->
+      <path d="M 424 108 L 368 62" stroke="#4a423a" stroke-width="1.8"/>
+      <polygon points="366,60 374,60 368,68" fill="#4a423a"/>
+      <path d="M 424 132 L 368 178" stroke="#4a423a" stroke-width="1.8"/>
+      <polygon points="366,180 374,180 368,172" fill="#4a423a"/>
+      <!-- Impact spark marks -->
+      <line x1="422" y1="98" x2="412" y2="90" stroke="#d6552b" stroke-width="2"/>
+      <line x1="418" y1="120" x2="404" y2="120" stroke="#d6552b" stroke-width="2"/>
+      <line x1="422" y1="142" x2="412" y2="150" stroke="#d6552b" stroke-width="2"/>
+    </g>
+    <!-- Floating deflected fuzz chars -->
+    <text x="352" y="64" class="mono" style="font-size: 11px; fill: #d6552b; opacity: 0.75;">*!</text>
+    <text x="346" y="182" class="mono" style="font-size: 11px; fill: #4a423a; opacity: 0.7;">%</text>
+
+    <!-- Sturdy Shielded Spiral Notebook -->
+    <g transform="translate(432, 54)">
+      <!-- Subtle protective ring -->
+      <rect x="-10" y="-4" width="120" height="134" rx="18" fill="#f4d9cb" opacity="0.6"/>
+      <!-- Notebook body -->
+      <rect x="6" y="8" width="94" height="114" rx="8" fill="#1f1b16"/>
+      <rect x="2" y="4" width="94" height="114" rx="8" fill="#f7f3ec" stroke="#1f1b16" stroke-width="2.5"/>
+      <!-- Orange spine -->
+      <rect x="2" y="4" width="16" height="114" rx="6" fill="#d6552b"/>
+      <rect x="12" y="4" width="6" height="114" fill="#d6552b"/>
+      <!-- Spiral rings -->
+      <g fill="none" stroke="#1f1b16" stroke-width="2.4" stroke-linecap="round">
+        <path d="M -4 20 C -6 14, 10 14, 10 20"/>
+        <path d="M -4 40 C -6 34, 10 34, 10 40"/>
+        <path d="M -4 60 C -6 54, 10 54, 10 60"/>
+        <path d="M -4 80 C -6 74, 10 74, 10 80"/>
+        <path d="M -4 100 C -6 94, 10 94, 10 100"/>
+      </g>
+      <text x="56" y="54" class="display" style="font-size: 16px;" text-anchor="middle">SQLite</text>
+      <!-- Green checkmark shield badge -->
+      <circle cx="56" cy="84" r="18" fill="#2f7d53"/>
+      <path d="M 48 84 L 54 90 L 65 78" fill="none" stroke="#fffdf8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- RIGHT: Coverage readout card -->
+    <g transform="translate(556, 54)">
+      <rect x="0" y="0" width="124" height="122" rx="10" class="raised" stroke="#e3dccf" stroke-width="1.5"/>
+      <text x="62" y="34" class="display" style="font-size: 26px; fill: #2f7d53;" text-anchor="middle">100%</text>
+      <text x="62" y="52" class="mono" style="font-size: 9px; fill: #4a423a;" text-anchor="middle">BRANCH COV.</text>
+      <line x1="20" y1="64" x2="104" y2="64" stroke="#e3dccf" stroke-width="1.5"/>
+      <text x="62" y="92" class="display" style="font-size: 26px; fill: #d6552b;" text-anchor="middle">100%</text>
+      <text x="62" y="110" class="mono" style="font-size: 9px; fill: #4a423a;" text-anchor="middle">MC/DC COV.</text>
+    </g>
+  </g>
+</svg>
