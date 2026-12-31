@@ -1,0 +1,120 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diag2-title">
+  <title id="diag2-title">Schematic of Seiko's 1959 Magic Lever showing an off-center eccentric pin moving a fork-shaped lever with two spring-loaded pawls so both clockwise and counter-clockwise rotor spins push and pull the transmission wheel in the same direction</title>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .rule { stroke: #e3dccf; stroke-width: 1.5; fill: none; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 12.5px; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-weight: 600; }
+    </style>
+    <marker id="d2-arr-o" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d6552b"/>
+    </marker>
+    <marker id="d2-arr-k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1f1b16"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="400" class="paper"/>
+
+  <!-- Header -->
+  <text x="44" y="36" class="mono" style="font-size: 11px; fill: #d6552b; letter-spacing: 1.4px;">LIT BULB LAB · TINKERING</text>
+  <text x="756" y="36" class="mono" style="font-size: 11px; fill: #4a423a; letter-spacing: 1.1px;" text-anchor="end">SEIKO MAGIC LEVER · 1959</text>
+  <line x1="44" y1="50" x2="756" y2="50" class="rule"/>
+
+  <!-- Schematic Stage Box -->
+  <rect x="44" y="66" width="712" height="236" rx="14" fill="#fffdf8" stroke="#1f1b16" stroke-width="2"/>
+
+  <!-- Subtle drafting crosshairs -->
+  <line x1="176" y1="84" x2="176" y2="286" stroke="#e3dccf" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <line x1="552" y1="84" x2="552" y2="286" stroke="#e3dccf" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <line x1="80" y1="198" x2="670" y2="198" stroke="#e3dccf" stroke-width="1.2" stroke-dasharray="3 5"/>
+
+  <!-- 1. ROTOR HUB + ECCENTRIC PIN (left, centered at 176, 198) -->
+  <g>
+    <!-- Rotor hub disc -->
+    <circle cx="176" cy="198" r="58" fill="#ebe4d6" stroke="#1f1b16" stroke-width="2.2"/>
+    <!-- Eccentric pin orbit ring -->
+    <circle cx="176" cy="198" r="24" fill="none" stroke="#d6552b" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <!-- Bidirectional rotor spin arrows outside hub -->
+    <path d="M 110 174 A 72 72 0 0 1 176 126" fill="none" stroke="#1f1b16" stroke-width="2.2" marker-end="url(#d2-arr-k)"/>
+    <path d="M 110 222 A 72 72 0 0 0 176 270" fill="none" stroke="#4a423a" stroke-width="2.2" marker-end="url(#d2-arr-k)"/>
+    <text x="98" y="160" class="mono" style="font-size: 10px; fill: #1f1b16;" text-anchor="end">CW ↻</text>
+    <text x="98" y="242" class="mono" style="font-size: 10px; fill: #4a423a;" text-anchor="end">CCW ↺</text>
+
+    <!-- Center axis -->
+    <circle cx="176" cy="198" r="7" fill="#fffdf8" stroke="#1f1b16" stroke-width="2"/>
+    <circle cx="176" cy="198" r="2.5" fill="#1f1b16"/>
+  </g>
+
+  <!-- 2. TRANSMISSION WHEEL (right, centered at 552, 198, scaled for crisp top/bottom margin) -->
+  <g transform="translate(552, 198) scale(0.88) translate(-552, -198)">
+    <path d="M 627.6,190.4 L 644.0,195.3 L 625.4,217.6 L 624.8,219.9 L 638.0,230.7 L 612.3,244.2 L 610.8,246.1 L 618.9,261.1 L 590.0,263.8 L 587.9,265.0 L 589.7,281.9 L 562.0,273.3 L 559.6,273.6 L 554.7,290.0 L 532.4,271.4 L 530.1,270.8 L 519.3,284.0 L 505.8,258.3 L 503.9,256.8 L 488.9,264.9 L 486.2,236.0 L 485.0,233.9 L 468.1,235.7 L 476.7,208.0 L 476.4,205.6 L 460.0,200.7 L 478.6,178.4 L 479.2,176.1 L 466.0,165.3 L 491.7,151.8 L 493.2,149.9 L 485.1,134.9 L 514.0,132.2 L 516.1,131.0 L 514.3,114.1 L 542.0,122.7 L 544.4,122.4 L 549.3,106.0 L 571.6,124.6 L 573.9,125.2 L 584.7,112.0 L 598.2,137.7 L 600.1,139.2 L 615.1,131.1 L 617.8,160.0 L 619.0,162.1 L 635.9,160.3 L 627.3,188.0 Z" fill="#ebe4d6" stroke="#1f1b16" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="552" cy="198" r="54" fill="#fffdf8" stroke="#1f1b16" stroke-width="1.6"/>
+    <!-- Inner pinion gear -->
+    <path d="M 589.0,198.0 L 593.9,200.3 L 593.2,206.3 L 587.8,207.4 L 585.3,214.1 L 588.8,218.2 L 585.5,223.4 L 580.2,222.0 L 575.1,226.9 L 576.4,232.2 L 571.2,235.4 L 567.0,231.8 L 560.2,234.1 L 559.1,239.4 L 553.1,240.0 L 550.8,235.0 L 543.8,234.1 L 540.5,238.4 L 534.7,236.3 L 534.9,230.8 L 528.9,226.9 L 524.1,229.4 L 519.8,225.0 L 522.4,220.1 L 518.7,214.1 L 513.2,214.2 L 511.3,208.4 L 515.7,205.1 L 515.0,198.0 L 510.1,195.7 L 510.8,189.7 L 516.2,188.6 L 518.7,181.9 L 515.2,177.8 L 518.5,172.6 L 523.8,174.0 L 528.9,169.1 L 527.6,163.8 L 532.8,160.6 L 537.0,164.2 L 543.8,161.9 L 544.9,156.6 L 550.9,156.0 L 553.2,161.0 L 560.2,161.9 L 563.5,157.6 L 569.3,159.7 L 569.1,165.2 L 575.1,169.1 L 579.9,166.6 L 584.2,171.0 L 581.6,175.9 L 585.3,181.9 L 590.8,181.8 L 592.7,187.6 L 588.3,190.9 Z" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.4"/>
+    <circle cx="552" cy="198" r="14" fill="#d6552b" stroke="#1f1b16" stroke-width="1.8"/>
+    <circle cx="552" cy="198" r="4.5" fill="#fffdf8"/>
+
+    <!-- Big consistent ONE-WAY rotation arrow -->
+    <path d="M 642 152 A 104 104 0 0 1 642 246" fill="none" stroke="#d6552b" stroke-width="4" stroke-linecap="round" marker-end="url(#d2-arr-o)"/>
+  </g>
+  <text x="658" y="188" class="mono" style="font-size: 11px; fill: #d6552b; letter-spacing: 0.6px;">ONE WAY</text>
+  <text x="658" y="206" class="sub" style="font-weight: 700;">→ winds</text>
+  <text x="658" y="220" class="sub">mainspring</text>
+
+  <!-- 3. FORK-SHAPED MAGIC LEVER + TWO SPRING-LOADED PAWLS -->
+  <g>
+    <!-- Bearing ring around eccentric pin (at 200, 198) -->
+    <!-- Upper pushing pawl arm -->
+    <path d="M 200 184 L 316 184 L 368 128 L 498 128 L 510 135 L 496 144 L 376 144 L 328 198 L 376 252 L 486 252 L 498 242 L 502 256 L 488 268 L 368 268 L 316 212 L 200 212 A 16 16 0 0 1 200 184 Z" fill="#f4d9cb" stroke="#1f1b16" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Highlighted pushing pawl tip (top) -->
+    <path d="M 484 128 L 512 128 L 518 136 L 502 142 L 484 142 Z" fill="#d6552b" stroke="#1f1b16" stroke-width="1.6"/>
+    <!-- Highlighted pulling pawl tip (bottom) -->
+    <path d="M 476 252 L 500 244 L 506 254 L 492 268 L 476 266 Z" fill="#1f1b16"/>
+
+    <!-- Tiny back-and-forth motion arrows along lever -->
+    <line x1="252" y1="172" x2="296" y2="172" stroke="#d6552b" stroke-width="2.4" marker-start="url(#d2-arr-o)" marker-end="url(#d2-arr-o)"/>
+    <line x1="414" y1="115" x2="466" y2="115" stroke="#d6552b" stroke-width="2.4" marker-end="url(#d2-arr-o)"/>
+    <line x1="466" y1="277" x2="414" y2="277" stroke="#1f1b16" stroke-width="2.4" marker-end="url(#d2-arr-k)"/>
+
+    <!-- Eccentric pin (drawn on top of collar) -->
+    <circle cx="200" cy="198" r="9.5" fill="#d6552b" stroke="#1f1b16" stroke-width="2.2"/>
+    <circle cx="200" cy="198" r="3" fill="#fffdf8"/>
+  </g>
+
+  <!-- Crisp Schematic Labels -->
+  <text x="176" y="96" class="label" text-anchor="middle">Eccentric pin</text>
+  <text x="176" y="111" class="sub" text-anchor="middle">off-center wobble drives fork</text>
+
+  <text x="434" y="102" class="label" style="fill: #b43e19;" text-anchor="middle">Top pawl pushes</text>
+  <text x="440" y="294" class="label" style="font-size: 12px;" text-anchor="middle">Bottom pawl pulls</text>
+
+  <text x="292" y="232" class="mono" style="font-size: 9.5px; fill: #4a423a;" text-anchor="middle">FORK LEVER</text>
+
+  <text x="560" y="92" class="label" text-anchor="middle">Transmission wheel</text>
+
+  <!-- BOTTOM DUAL-STATE COMPARISON CARDS -->
+  <g transform="translate(44, 316)">
+    <!-- State 1 -->
+    <rect x="0" y="0" width="346" height="62" rx="10" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.6"/>
+    <rect x="14" y="14" width="108" height="24" rx="12" fill="#d6552b"/>
+    <text x="68" y="30" class="mono" style="font-size: 10px; fill: #fffdf8;" text-anchor="middle">ROTOR SPINS ↻</text>
+    <text x="134" y="29" class="label" style="font-size: 12px;">Top pawl pushes forward</text>
+    <text x="14" y="51" class="sub">Bottom pawl glides over teeth · Wheel still turns ↻</text>
+
+    <!-- State 2 -->
+    <rect x="366" y="0" width="346" height="62" rx="10" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.6"/>
+    <rect x="380" y="14" width="108" height="24" rx="12" fill="#1f1b16"/>
+    <text x="434" y="30" class="mono" style="font-size: 10px; fill: #f7f3ec;" text-anchor="middle">ROTOR SPINS ↺</text>
+    <text x="500" y="29" class="label" style="font-size: 12px;">Bottom pawl pulls forward</text>
+    <text x="380" y="51" class="sub">Top pawl glides over teeth · Wheel still turns ↻</text>
+  </g>
+</svg>

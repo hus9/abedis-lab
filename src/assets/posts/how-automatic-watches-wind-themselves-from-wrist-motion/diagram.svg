@@ -1,0 +1,179 @@
+<svg viewBox="0 0 800 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diag1-title">
+  <title id="diag1-title">Two-panel comparison matching a weighted tire swing, one-way ratchet, and slipping clutch on the left to an automatic watch's half-moon rotor, coiled mainspring, and slipping bridle inside the barrel wall on the right</title>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .rule { stroke: #e3dccf; stroke-width: 1.5; fill: none; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 12.5px; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-weight: 600; }
+      .display { font-family: 'Fraunces', Georgia, serif; font-weight: 900; fill: #1f1b16; }
+    </style>
+    <marker id="d1-arr-o" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d6552b"/>
+    </marker>
+    <marker id="d1-arr-k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1f1b16"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="410" class="paper"/>
+
+  <!-- Top bar -->
+  <text x="40" y="34" class="mono" style="font-size: 11px; fill: #d6552b; letter-spacing: 1.4px;">LIT BULB LAB · TINKERING</text>
+  <text x="760" y="34" class="mono" style="font-size: 11px; fill: #4a423a; letter-spacing: 1.1px;" text-anchor="end">ANALOGY ↔ MECHANISM</text>
+  <line x1="40" y1="48" x2="760" y2="48" class="rule"/>
+
+  <!-- LEFT PANEL: Tire Swing Analogy -->
+  <g>
+    <rect x="40" y="64" width="336" height="248" rx="12" fill="#fffdf8" stroke="#1f1b16" stroke-width="2"/>
+    <rect x="40" y="64" width="336" height="34" rx="12" fill="#ebe4d6"/>
+    <rect x="40" y="84" width="336" height="14" fill="#ebe4d6"/>
+    <line x1="40" y1="98" x2="376" y2="98" stroke="#1f1b16" stroke-width="1.6"/>
+    <text x="58" y="86" class="mono" style="font-size: 10.5px; fill: #d6552b; letter-spacing: 1.2px;">01 · THE ANALOGY</text>
+    <text x="358" y="86" class="sub" style="font-weight: 700;" text-anchor="end">Tire swing + wind-up key</text>
+
+    <!-- Frame crossbar -->
+    <line x1="88" y1="122" x2="188" y2="122" stroke="#1f1b16" stroke-width="5" stroke-linecap="round"/>
+    <line x1="98" y1="122" x2="76" y2="288" stroke="#1f1b16" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Swinging Tire (tilted right slightly) -->
+    <g transform="translate(150, 122)">
+      <line x1="0" y1="0" x2="-22" y2="96" stroke="#1f1b16" stroke-width="3" stroke-linecap="round"/>
+      <!-- Tire circle -->
+      <circle cx="-26" cy="116" r="24" fill="#1f1b16"/>
+      <circle cx="-26" cy="116" r="11" fill="#fffdf8" stroke="#d6552b" stroke-width="3"/>
+      <!-- Motion arc (sweeps cleanly below tire) -->
+      <path d="M -58 144 Q -24 162 10 144" fill="none" stroke="#d6552b" stroke-width="2.2" stroke-dasharray="5 4" marker-start="url(#d1-arr-o)" marker-end="url(#d1-arr-o)"/>
+      <!-- Pivot pin -->
+      <circle cx="0" cy="0" r="6" fill="#d6552b" stroke="#1f1b16" stroke-width="2"/>
+    </g>
+
+    <!-- Number badge 1 -->
+    <circle cx="76" cy="240" r="11" fill="#1f1b16"/>
+    <text x="76" y="244" class="mono" style="font-size: 11px; fill: #f7f3ec;" text-anchor="middle">1</text>
+
+    <!-- Linkage rod from swing pivot to ratchet -->
+    <path d="M 150 122 C 188 122, 198 160, 202 198" fill="none" stroke="#1f1b16" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#d1-arr-k)"/>
+
+    <!-- One-way ratchet gear (centered at 202, 232) -->
+    <path d="M 228.0,232.0 L 235.8,235.2 L 225.0,244.0 L 224.5,245.0 L 229.7,251.7 L 215.9,254.0 L 215.0,254.5 L 216.2,262.9 L 203.1,258.0 L 202.0,258.0 L 198.8,265.8 L 190.0,255.0 L 189.0,254.5 L 182.3,259.7 L 180.0,245.9 L 179.5,245.0 L 171.1,246.2 L 176.0,233.1 L 176.0,232.0 L 168.2,228.8 L 179.0,220.0 L 179.5,219.0 L 174.3,212.3 L 188.1,210.0 L 189.0,209.5 L 187.8,201.1 L 200.9,206.0 L 202.0,206.0 L 205.2,198.2 L 214.0,209.0 L 215.0,209.5 L 221.7,204.3 L 224.0,218.1 L 224.5,219.0 L 232.9,217.8 L 228.0,230.9 Z" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.8"/>
+    <circle cx="202" cy="232" r="9" fill="#d6552b" stroke="#1f1b16" stroke-width="1.8"/>
+    <!-- Tiny pawl arm -->
+    <path d="M 226 198 L 216 206" stroke="#d6552b" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Shaft from ratchet to slipping clutch + wind-up key -->
+    <rect x="234" y="226" width="38" height="12" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.8"/>
+
+    <!-- Slipping clutch collar -->
+    <rect x="268" y="202" width="22" height="60" rx="5" fill="#f4d9cb" stroke="#d6552b" stroke-width="2.4"/>
+    <line x1="279" y1="208" x2="279" y2="256" stroke="#d6552b" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="279" y="191" class="mono" style="font-size: 9px; fill: #b43e19;" text-anchor="middle">CLUTCH</text>
+    <text x="279" y="278" class="sub" style="font-size: 10px; fill: #b43e19; font-weight: 700;" text-anchor="middle">slides at max</text>
+
+    <!-- Number badge 3 -->
+    <circle cx="279" cy="296" r="10" fill="#d6552b"/>
+    <text x="279" y="300" class="mono" style="font-size: 10.5px; fill: #fffdf8;" text-anchor="middle">3</text>
+
+    <!-- Wind-up key -->
+    <g transform="translate(294, 232)">
+      <line x1="0" y1="0" x2="32" y2="0" stroke="#1f1b16" stroke-width="4"/>
+      <ellipse cx="42" cy="-14" rx="13" ry="11" fill="none" stroke="#1f1b16" stroke-width="4"/>
+      <ellipse cx="42" cy="14" rx="13" ry="11" fill="none" stroke="#1f1b16" stroke-width="4"/>
+    </g>
+    <text x="336" y="191" class="mono" style="font-size: 9px; fill: #1f1b16;" text-anchor="middle">KEY</text>
+    <!-- Number badge 2 -->
+    <circle cx="336" cy="274" r="10" fill="#1f1b16"/>
+    <text x="336" y="278" class="mono" style="font-size: 10.5px; fill: #f7f3ec;" text-anchor="middle">2</text>
+
+    <text x="202" y="294" class="sub" style="font-size: 10px; font-weight: 700;" text-anchor="middle">one-way ratchet</text>
+  </g>
+
+  <!-- MIDDLE CONNECTOR -->
+  <g>
+    <circle cx="400" cy="188" r="17" fill="#d6552b"/>
+    <path d="M 392 188 L 408 188 M 402 182 L 408 188 L 402 194" stroke="#fffdf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- RIGHT PANEL: Inside the Watch -->
+  <g>
+    <rect x="424" y="64" width="336" height="248" rx="12" fill="#fffdf8" stroke="#1f1b16" stroke-width="2"/>
+    <rect x="424" y="64" width="336" height="34" rx="12" fill="#ebe4d6"/>
+    <rect x="424" y="84" width="336" height="14" fill="#ebe4d6"/>
+    <line x1="424" y1="98" x2="760" y2="98" stroke="#1f1b16" stroke-width="1.6"/>
+    <text x="442" y="86" class="mono" style="font-size: 10.5px; fill: #d6552b; letter-spacing: 1.2px;">02 · INSIDE THE WATCH</text>
+    <text x="742" y="86" class="sub" style="font-weight: 700;" text-anchor="end">Automatic movement</text>
+
+    <!-- Watch round cutaway (scaled down slightly so barrel teeth clear panel header cleanly) -->
+    <g transform="translate(604, 206) scale(0.92) translate(-604, -200)">
+    <circle cx="604" cy="200" r="92" fill="#f7f3ec" stroke="#1f1b16" stroke-width="2.6"/>
+
+    <!-- Mainspring barrel (upper center: cx=604, cy=144) -->
+    <path d="M 644.0,144.0 L 650.0,145.9 L 649.4,151.1 L 643.2,151.9 L 641.6,157.7 L 646.5,161.5 L 644.3,166.2 L 638.1,164.8 L 634.6,169.7 L 638.0,175.0 L 634.3,178.7 L 629.0,175.3 L 624.0,178.6 L 625.3,184.8 L 620.6,186.9 L 616.8,181.9 L 610.9,183.4 L 610.1,189.6 L 604.9,190.0 L 603.0,184.0 L 597.1,183.4 L 594.1,188.9 L 589.1,187.5 L 589.4,181.2 L 584.0,178.6 L 579.4,182.8 L 575.1,179.8 L 577.5,174.0 L 573.4,169.7 L 567.6,172.1 L 564.6,167.8 L 568.9,163.1 L 566.4,157.7 L 560.2,157.9 L 558.9,152.9 L 564.4,150.0 L 564.0,144.0 L 558.0,142.1 L 558.6,136.9 L 564.8,136.1 L 566.4,130.3 L 561.5,126.5 L 563.7,121.8 L 569.9,123.2 L 573.4,118.3 L 570.0,113.0 L 573.7,109.3 L 579.0,112.7 L 584.0,109.4 L 582.7,103.2 L 587.4,101.1 L 591.2,106.1 L 597.1,104.6 L 597.9,98.4 L 603.1,98.0 L 605.0,104.0 L 610.9,104.6 L 613.9,99.1 L 618.9,100.5 L 618.6,106.8 L 624.0,109.4 L 628.6,105.2 L 632.9,108.2 L 630.5,114.0 L 634.6,118.3 L 640.4,115.9 L 643.4,120.2 L 639.1,124.9 L 641.6,130.3 L 647.8,130.1 L 649.1,135.1 L 643.6,138.0 Z" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.5"/>
+    <circle cx="604" cy="144" r="35" fill="#fffdf8" stroke="#1f1b16" stroke-width="1.8"/>
+    <!-- Highlighted slipping bridle inside barrel wall -->
+    <path d="M 626 167 A 32 32 0 0 0 633 130" fill="none" stroke="#d6552b" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Coiled mainspring -->
+    <path d="M 611.4,140.9 L 612.1,142.7 L 612.4,144.7 L 612.2,146.7 L 611.5,148.7 L 610.3,150.5 L 608.7,152.0 L 606.8,153.0 L 604.6,153.7 L 602.2,153.7 L 599.9,153.2 L 597.7,152.2 L 595.8,150.6 L 594.3,148.5 L 593.3,146.2 L 592.9,143.6 L 593.1,140.9 L 593.9,138.3 L 595.4,135.9 L 597.5,133.9 L 600.0,132.5 L 602.8,131.7 L 605.8,131.5 L 608.7,132.1 L 611.6,133.4 L 614.0,135.3 L 616.0,137.8 L 617.3,140.8 L 617.9,144.0 L 617.7,147.4 L 616.7,150.6 L 614.9,153.6 L 612.5,156.0 L 609.5,157.9 L 606.1,159.0 L 602.4,159.3 L 598.8,158.7 L 595.4,157.2 L 592.3,154.9 L 589.9,151.9 L 588.2,148.4 L 587.4,144.6 L 587.5,140.6 L 588.6,136.7 L 590.6,133.2 L 593.4,130.1 L 596.9,127.8 L 600.9,126.4 L 605.2,126.0 L 609.5,126.5 L 613.6,128.2 L 617.2,130.7 L 620.1,134.1 L 622.2,138.1 L 623.3,142.6 L 623.3,147.2 L 622.2,151.8 L 620.0,156.0 L 616.8,159.6 L 612.9,162.4 L 608.3,164.1 L 603.4,164.8 L 598.5,164.3 L 593.7,162.6 L 589.5,159.8 L 586.0,156.0 L 583.5,151.5 L 582.1,146.4 L 581.9,141.2 L 583.0,135.9 L 585.3,131.1 L 588.8,126.9 L 593.2,123.6 L 598.2,121.4 L 603.8,120.5 L 609.4,120.9 L 614.8,122.6 L 619.7,125.6 L 623.8,129.7 L 626.8,134.7 L 628.5,140.3 L 628.9,146.3 L 627.9,152.1 L 625.4,157.7 L 621.7,162.5 L 617.0,166.4 L 611.4,169.0 L 605.3,170.2 L 599.0,170.0 L 592.9,168.3 L 587.3,165.1 L 582.6,160.7 L 579.1,155.3 L 576.9,149.1 L 576.3,142.5 L 577.2,136.0 L 579.7,129.8 L 583.6,124.3 L 588.7,119.8 L 594.8,116.7 L 601.5,115.1" fill="none" stroke="#1f1b16" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Half-moon rotor (lower arc) -->
+    <path d="M 526 200 A 78 78 0 0 0 682 200 L 622 200 A 18 18 0 0 1 586 200 Z" fill="#ebe4d6" stroke="#1f1b16" stroke-width="2.2"/>
+    <path d="M 528 200 A 76 76 0 0 0 680 200 L 668 200 A 64 64 0 0 1 540 200 Z" fill="#d6552b" stroke="#1f1b16" stroke-width="1.6"/>
+    <circle cx="604" cy="200" r="10" fill="#d6552b" stroke="#1f1b16" stroke-width="1.8"/>
+    <circle cx="604" cy="200" r="3.5" fill="#fffdf8"/>
+
+    <!-- Swing arrows -->
+    <path d="M 505 224 A 102 102 0 0 1 505 170" fill="none" stroke="#d6552b" stroke-width="2" stroke-dasharray="4 3" marker-start="url(#d1-arr-o)" marker-end="url(#d1-arr-o)"/>
+    </g>
+
+    <!-- Callout badges inside panel -->
+    <!-- 2: Mainspring -->
+    <line x1="556" y1="142" x2="508" y2="142" stroke="#1f1b16" stroke-width="1.4"/>
+    <circle cx="496" cy="142" r="10" fill="#1f1b16"/>
+    <text x="496" y="146" class="mono" style="font-size: 10.5px; fill: #f7f3ec;" text-anchor="middle">2</text>
+    <text x="480" y="146" class="sub" style="font-size: 10px; font-weight: 700;" text-anchor="end">Spring</text>
+
+    <!-- 3: Slipping bridle -->
+    <line x1="636" y1="144" x2="684" y2="144" stroke="#d6552b" stroke-width="1.8"/>
+    <circle cx="696" cy="144" r="10" fill="#d6552b"/>
+    <text x="696" y="148" class="mono" style="font-size: 10.5px; fill: #fffdf8;" text-anchor="middle">3</text>
+    <text x="712" y="141" class="sub" style="font-size: 10px; font-weight: 700; fill: #b43e19;">Bridle</text>
+    <text x="712" y="153" class="sub" style="font-size: 9.5px; fill: #b43e19;">(slips)</text>
+
+    <!-- 1: Rotor -->
+    <line x1="664" y1="246" x2="690" y2="262" stroke="#1f1b16" stroke-width="1.4"/>
+    <circle cx="698" cy="268" r="10" fill="#1f1b16"/>
+    <text x="698" y="272" class="mono" style="font-size: 10.5px; fill: #f7f3ec;" text-anchor="middle">1</text>
+    <text x="714" y="272" class="sub" style="font-size: 10px; font-weight: 700;">Rotor</text>
+  </g>
+
+  <!-- BOTTOM 3-COLUMN MAPPING STRIP -->
+  <g transform="translate(40, 326)">
+    <!-- Pair 1 -->
+    <rect x="0" y="0" width="228" height="62" rx="10" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.6"/>
+    <circle cx="24" cy="24" r="10" fill="#1f1b16"/>
+    <text x="24" y="28" class="mono" style="font-size: 10.5px; fill: #f7f3ec;" text-anchor="middle">1</text>
+    <text x="42" y="28" class="label">Tire swing → Rotor</text>
+    <text x="16" y="48" class="sub">Weighted arc swung by gravity</text>
+
+    <!-- Pair 2 -->
+    <rect x="246" y="0" width="228" height="62" rx="10" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.6"/>
+    <circle cx="270" cy="24" r="10" fill="#1f1b16"/>
+    <text x="270" y="28" class="mono" style="font-size: 10.5px; fill: #f7f3ec;" text-anchor="middle">2</text>
+    <text x="288" y="28" class="label">Key → Mainspring</text>
+    <text x="262" y="48" class="sub">Coiled ribbon stores energy</text>
+
+    <!-- Pair 3 -->
+    <rect x="492" y="0" width="228" height="62" rx="10" fill="#f4d9cb" stroke="#d6552b" stroke-width="2"/>
+    <circle cx="516" cy="24" r="10" fill="#d6552b"/>
+    <text x="516" y="28" class="mono" style="font-size: 10.5px; fill: #fffdf8;" text-anchor="middle">3</text>
+    <text x="534" y="28" class="label" style="fill: #b43e19;">Clutch → Bridle</text>
+    <text x="508" y="48" class="sub" style="fill: #b43e19; font-weight: 700;">Slides safely at 100% wind</text>
+  </g>
+</svg>

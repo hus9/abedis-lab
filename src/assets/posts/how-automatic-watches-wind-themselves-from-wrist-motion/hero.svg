@@ -1,0 +1,155 @@
+<svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">Cutaway editorial illustration of an automatic watch showing the spinning half-moon rotor pivoting at the center, the coiled mainspring tucked inside its toothed barrel, and the orange slipping bridle hugging the inner barrel wall</title>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .grid { stroke: #e3dccf; stroke-width: 1.4; fill: none; }
+      .leader { stroke: #1f1b16; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+      .leader-accent { stroke: #d6552b; stroke-width: 2; fill: none; stroke-linecap: round; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 12.5px; fill: #1f1b16; letter-spacing: 0.4px; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-weight: 600; }
+      .display { font-family: 'Fraunces', Georgia, serif; font-weight: 900; fill: #1f1b16; }
+    </style>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d6552b"/>
+    </marker>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1f1b16"/>
+    </marker>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="420" class="paper"/>
+
+  <!-- Editorial drafting rules -->
+  <g class="grid">
+    <line x1="48" y1="58" x2="752" y2="58"/>
+    <line x1="48" y1="364" x2="752" y2="364"/>
+    <line x1="400" y1="68" x2="400" y2="354" stroke-dasharray="3 6"/>
+    <line x1="210" y1="214" x2="590" y2="214" stroke-dasharray="3 6"/>
+  </g>
+
+  <!-- Header bar -->
+  <text x="50" y="40" class="mono" style="font-size: 11.5px; fill: #d6552b; letter-spacing: 1.4px;">LIT BULB LAB · TINKERING</text>
+  <text x="750" y="40" class="mono" style="font-size: 11.5px; fill: #4a423a; letter-spacing: 1.1px;" text-anchor="end">360° ROTOR · SLIPPING BRIDLE</text>
+
+  <!-- Watch Lugs (top & bottom) -->
+  <g fill="#ebe4d6" stroke="#1f1b16" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M 342 104 L 352 68 L 368 68 L 368 96 Z"/>
+    <path d="M 458 104 L 448 68 L 432 68 L 432 96 Z"/>
+    <path d="M 342 324 L 352 356 L 368 356 L 368 328 Z"/>
+    <path d="M 458 324 L 448 356 L 432 356 L 432 328 Z"/>
+  </g>
+
+  <!-- Watch Crown (right side, 3 o'clock) -->
+  <g>
+    <rect x="524" y="198" width="16" height="32" rx="4" fill="#ebe4d6" stroke="#1f1b16" stroke-width="2.2"/>
+    <line x1="529" y1="205" x2="536" y2="205" stroke="#1f1b16" stroke-width="1.4"/>
+    <line x1="529" y1="214" x2="536" y2="214" stroke="#1f1b16" stroke-width="1.4"/>
+    <line x1="529" y1="223" x2="536" y2="223" stroke="#1f1b16" stroke-width="1.4"/>
+  </g>
+
+  <!-- Outer Case & Bezel -->
+  <circle cx="400" cy="214" r="127" fill="#ebe4d6" stroke="#1f1b16" stroke-width="3"/>
+  <circle cx="400" cy="214" r="113" fill="#fffdf8" stroke="#1f1b16" stroke-width="2"/>
+
+  <!-- Subtle degree markers around inside bezel -->
+  <g stroke="#d4cbbd" stroke-width="1.5" stroke-linecap="round">
+    <line x1="400" y1="106" x2="400" y2="114"/>
+    <line x1="400" y1="314" x2="400" y2="322"/>
+    <line x1="292" y1="214" x2="300" y2="214"/>
+    <line x1="500" y1="214" x2="508" y2="214"/>
+    <line x1="324" y1="138" x2="330" y2="144"/>
+    <line x1="476" y1="138" x2="470" y2="144"/>
+    <line x1="324" y1="290" x2="330" y2="284"/>
+    <line x1="476" y1="290" x2="470" y2="284"/>
+  </g>
+
+  <!-- Subtle movement plate / bridge ring -->
+  <circle cx="400" cy="214" r="102" fill="#f7f3ec" stroke="#e3dccf" stroke-width="1.5"/>
+
+  <!-- Small transfer gear between barrel & center pivot -->
+  <path d="M 418.8,226.8 L 423.5,229.1 L 422.3,233.0 L 417.1,232.2 L 414.9,235.9 L 417.8,240.1 L 414.8,242.9 L 410.7,239.7 L 406.9,241.7 L 407.3,246.9 L 403.4,247.8 L 401.4,242.9 L 397.2,242.8 L 394.9,247.5 L 391.0,246.3 L 391.8,241.1 L 388.1,238.9 L 383.9,241.8 L 381.1,238.8 L 384.3,234.7 L 382.3,230.9 L 377.1,231.3 L 376.2,227.4 L 381.1,225.4 L 381.2,221.2 L 376.5,218.9 L 377.7,215.0 L 382.9,215.8 L 385.1,212.1 L 382.2,207.9 L 385.2,205.1 L 389.3,208.3 L 393.1,206.3 L 392.7,201.1 L 396.6,200.2 L 398.6,205.1 L 402.8,205.2 L 405.1,200.5 L 409.0,201.7 L 408.2,206.9 L 411.9,209.1 L 416.1,206.2 L 418.9,209.2 L 415.7,213.3 L 417.7,217.1 L 422.9,216.7 L 423.8,220.6 L 418.9,222.6 Z" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.3" transform="translate(0,-10)"/>
+
+  <!-- MAINSPRING BARREL (upper center, clearly exposed) -->
+  <g>
+    <!-- Toothed outer drum -->
+    <path d="M 446.0,148.0 L 452.0,150.0 L 451.5,155.2 L 445.3,156.2 L 443.7,162.2 L 448.8,165.9 L 446.7,170.8 L 440.5,169.8 L 437.2,175.0 L 440.9,180.1 L 437.4,184.1 L 431.8,181.2 L 427.0,185.2 L 429.0,191.2 L 424.4,193.9 L 420.0,189.4 L 414.2,191.7 L 414.2,198.0 L 409.0,199.2 L 406.2,193.6 L 400.0,194.0 L 398.0,200.0 L 392.8,199.5 L 391.8,193.3 L 385.8,191.7 L 382.1,196.8 L 377.2,194.7 L 378.2,188.5 L 373.0,185.2 L 367.9,188.9 L 363.9,185.4 L 366.8,179.8 L 362.8,175.0 L 356.8,177.0 L 354.1,172.4 L 358.6,168.0 L 356.3,162.2 L 350.0,162.2 L 348.8,157.0 L 354.4,154.2 L 354.0,148.0 L 348.0,146.0 L 348.5,140.8 L 354.7,139.8 L 356.3,133.8 L 351.2,130.1 L 353.3,125.2 L 359.5,126.2 L 362.8,121.0 L 359.1,115.9 L 362.6,111.9 L 368.2,114.8 L 373.0,110.8 L 371.0,104.8 L 375.6,102.1 L 380.0,106.6 L 385.8,104.3 L 385.8,98.0 L 391.0,96.8 L 393.8,102.4 L 400.0,102.0 L 402.0,96.0 L 407.2,96.5 L 408.2,102.7 L 414.2,104.3 L 417.9,99.2 L 422.8,101.3 L 421.8,107.5 L 427.0,110.8 L 432.1,107.1 L 436.1,110.6 L 433.2,116.2 L 437.2,121.0 L 443.2,119.0 L 445.9,123.6 L 441.4,128.0 L 443.7,133.8 L 450.0,133.8 L 451.2,139.0 L 445.6,141.8 Z" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.6"/>
+    <!-- Inner drum wall -->
+    <circle cx="400" cy="148" r="40.5" fill="#fffdf8" stroke="#1f1b16" stroke-width="2"/>
+    <!-- Highlighted slipping bridle arc hugging the inner barrel wall -->
+    <path d="M 426.5 174.5 A 37.5 37.5 0 0 0 434.2 132.5" fill="none" stroke="#d6552b" stroke-width="5" stroke-linecap="round"/>
+    <!-- Tiny slip motion cue around bridle -->
+    <path d="M 429.5 123.5 A 45 45 0 0 1 439.5 162" fill="none" stroke="#d6552b" stroke-width="1.6" stroke-dasharray="3 3" marker-end="url(#arrow-orange)"/>
+    <!-- Coiled mainspring ribbon -->
+    <path d="M 407.9,143.7 L 408.9,145.6 L 409.5,147.8 L 409.4,150.1 L 408.9,152.4 L 407.8,154.5 L 406.1,156.4 L 404.0,157.8 L 401.6,158.7 L 399.0,159.0 L 396.4,158.7 L 393.8,157.7 L 391.5,156.1 L 389.6,154.0 L 388.3,151.4 L 387.6,148.5 L 387.6,145.5 L 388.3,142.6 L 389.8,139.8 L 391.9,137.4 L 394.5,135.6 L 397.6,134.4 L 400.9,134.0 L 404.3,134.4 L 407.5,135.6 L 410.4,137.6 L 412.7,140.3 L 414.4,143.4 L 415.3,147.0 L 415.4,150.7 L 414.5,154.4 L 412.7,157.8 L 410.2,160.7 L 407.0,162.9 L 403.3,164.4 L 399.3,164.9 L 395.2,164.5 L 391.3,163.1 L 387.8,160.8 L 384.9,157.6 L 382.9,153.8 L 381.8,149.6 L 381.7,145.2 L 382.6,140.8 L 384.7,136.8 L 387.6,133.3 L 391.4,130.6 L 395.7,128.8 L 400.4,128.1 L 405.2,128.5 L 409.8,130.1 L 413.9,132.8 L 417.3,136.4 L 419.8,140.8 L 421.1,145.6 L 421.3,150.8 L 420.3,155.8 L 418.0,160.5 L 414.7,164.6 L 410.4,167.8 L 405.4,170.0 L 400.1,170.9 L 394.6,170.4 L 389.3,168.7 L 384.5,165.8 L 380.6,161.7 L 377.7,156.8 L 376.0,151.2 L 375.7,145.4 L 376.8,139.6 L 379.2,134.2 L 382.9,129.5 L 387.7,125.8 L 393.3,123.3 L 399.3,122.2 L 405.5,122.5 L 411.5,124.4 L 416.9,127.6 L 421.5,132.1 L 424.9,137.6 L 426.8,143.7 L 427.3,150.3 L 426.2,156.8 L 423.6,162.9 L 419.5,168.2 L 414.3,172.5 L 408.1,175.4 L 401.4,176.7 L 394.5,176.5 L 387.8,174.6 L 381.7,171.1 L 376.6,166.2 L 372.7,160.2 L 370.4,153.4 L 369.7,146.2 L 370.8,139.0 L 373.6,132.2 L 377.9,126.2 L 383.6,121.4 L 390.3,118.0 L 397.7,116.4 L 405.4,116.5 L 412.8,118.5 L 419.6,122.2 L 425.3,127.4 L 429.7,133.9 L 432.4,141.3 L 433.3,149.2 L 432.3,157.2 L 429.4,164.7 L 424.7,171.3" fill="none" stroke="#1f1b16" stroke-width="2.1" stroke-linecap="round"/>
+    <!-- Barrel arbor center -->
+    <circle cx="400" cy="148" r="6.5" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.8"/>
+  </g>
+
+  <!-- HALF-MOON SPINNING ROTOR (lower arc, pivoted at center 400,214) -->
+  <g>
+    <!-- Rotor body -->
+    <path d="M 301 214 A 99 99 0 0 0 499 214 L 422 214 A 22 22 0 0 1 378 214 Z" fill="#ebe4d6" fill-opacity="0.96" stroke="#1f1b16" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Skeletonized radial cutouts -->
+    <path d="M 326 226 A 75 75 0 0 0 385 288 L 388 260 A 47 47 0 0 1 354 226 Z" fill="#fffdf8" stroke="#1f1b16" stroke-width="1.6"/>
+    <path d="M 474 226 A 75 75 0 0 1 415 288 L 412 260 A 47 47 0 0 0 446 226 Z" fill="#fffdf8" stroke="#1f1b16" stroke-width="1.6"/>
+    <!-- Weighted outer tungsten/gold rim band in signature orange -->
+    <path d="M 304 214 A 96 96 0 0 0 496 214 L 481 214 A 81 81 0 0 1 319 214 Z" fill="#d6552b" stroke="#1f1b16" stroke-width="1.8"/>
+    <!-- Rotor radial accent groove -->
+    <line x1="400" y1="242" x2="400" y2="288" stroke="#1f1b16" stroke-width="1.6" stroke-dasharray="3 3"/>
+    <rect x="357" y="294" width="86" height="15" rx="7.5" fill="#1f1b16"/>
+    <text x="400" y="304.5" class="mono" style="font-size: 7.5px; fill: #fffdf8; letter-spacing: 1px;" text-anchor="middle">ROTOR WEIGHT</text>
+  </g>
+
+  <!-- Center Pivot Bearing -->
+  <g>
+    <circle cx="400" cy="214" r="19" fill="#ebe4d6" stroke="#1f1b16" stroke-width="2.2"/>
+    <circle cx="400" cy="214" r="10.5" fill="#d6552b" stroke="#1f1b16" stroke-width="1.8"/>
+    <circle cx="400" cy="214" r="3.5" fill="#fffdf8"/>
+  </g>
+
+  <!-- Bidirectional Swing Motion Arcs outside case -->
+  <path d="M 271 258 A 139 139 0 0 1 267 175" fill="none" stroke="#d6552b" stroke-width="2.4" stroke-dasharray="6 5" marker-start="url(#arrow-orange)" marker-end="url(#arrow-orange)"/>
+  <path d="M 529 258 A 139 139 0 0 0 538 175" fill="none" stroke="#d6552b" stroke-width="2.4" stroke-dasharray="6 5" marker-start="url(#arrow-orange)" marker-end="url(#arrow-orange)"/>
+
+  <!-- LEFT CALLOUTS -->
+  <g>
+    <!-- Callout 1: Half-moon rotor -->
+    <rect x="46" y="106" width="182" height="58" rx="9" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.6"/>
+    <text x="60" y="129" class="label">HALF-MOON ROTOR</text>
+    <text x="60" y="148" class="sub">Swings via gravity &amp; inertia</text>
+    <path d="M 228 135 L 254 135 L 306 238" class="leader-accent" marker-end="url(#arrow-orange)"/>
+
+    <!-- Callout 2: Center pivot -->
+    <rect x="46" y="256" width="182" height="58" rx="9" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.6"/>
+    <text x="60" y="279" class="label">CENTER PIVOT</text>
+    <text x="60" y="298" class="sub">Free-spinning hub bearing</text>
+    <path d="M 228 285 L 254 285 L 380 220" class="leader" marker-end="url(#arrow-ink)"/>
+  </g>
+
+  <!-- RIGHT CALLOUTS -->
+  <g>
+    <!-- Callout 3: Mainspring barrel -->
+    <rect x="572" y="96" width="182" height="62" rx="9" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.6"/>
+    <text x="586" y="120" class="label">MAINSPRING BARREL</text>
+    <text x="586" y="139" class="sub">Coiled ribbon stores energy</text>
+    <path d="M 572 127 L 542 127 L 456 144" class="leader" marker-end="url(#arrow-ink)"/>
+
+    <!-- Callout 4: Slipping bridle -->
+    <rect x="572" y="252" width="182" height="68" rx="9" fill="#f4d9cb" stroke="#d6552b" stroke-width="2"/>
+    <text x="586" y="276" class="label" style="fill: #b43e19;">SLIPPING BRIDLE</text>
+    <text x="586" y="295" class="sub">Slides inside barrel wall</text>
+    <text x="586" y="310" class="sub" style="font-weight: 700; fill: #b43e19;">so full wind can't snap</text>
+    <path d="M 572 284 L 546 284 L 440 162" class="leader-accent" marker-end="url(#arrow-orange)"/>
+  </g>
+
+  <!-- Footer editorial caption -->
+  <text x="400" y="392" class="sub" style="font-size: 12.5px; font-style: italic;" text-anchor="middle">Every flick of your wrist swings the rotor to coil the spring — until full wind, when the outer bridle slips on purpose.</text>
+</svg>
