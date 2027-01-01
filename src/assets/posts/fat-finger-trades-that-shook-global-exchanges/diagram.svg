@@ -1,0 +1,158 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d1-title d1-desc">
+  <title id="d1-title">Step-by-step UI chain of Citigroup's May 2, 2022 fat-finger error</title>
+  <desc id="d1-desc">Four-step horizontal flow: typing 58 million in Quantity instead of Notional, a missing benchmark price multiplying by negative one to display -58,000,000, one click dismissing all 711 warning alerts, and a $444 billion order hitting 349 stocks in 13 countries.</desc>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 13px; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-weight: 600; }
+      .display { font-family: 'Fraunces', Georgia, serif; font-weight: 900; fill: #1f1b16; }
+    </style>
+    <marker id="arr-o" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d6552b"/>
+    </marker>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="450" class="paper"/>
+  <rect width="800" height="6" class="accent"/>
+
+  <!-- Header bar -->
+  <text x="34" y="34" class="mono" style="font-size: 11px; fill: #d6552b; letter-spacing: 1.4px;">LIT BULB LAB · TRADING</text>
+  <text x="766" y="34" class="mono" style="font-size: 11px; fill: #4a423a; letter-spacing: 1.1px;" text-anchor="end">MAY 2, 2022 · UK BANK HOLIDAY</text>
+  <line x1="34" y1="48" x2="766" y2="48" stroke="#dcd3c3" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="34" y="80" class="display" style="font-size: 22px;">How one typo slipped past 711 alarms</text>
+  <text x="34" y="100" class="sub" style="font-size: 12.5px;">Citigroup London equity basket order — four moments that turned $58M into $444B.</text>
+
+  <!-- Connecting arrows between steps -->
+  <line x1="196" y1="242" x2="215" y2="242" stroke="#d6552b" stroke-width="3" marker-end="url(#arr-o)"/>
+  <line x1="382" y1="242" x2="401" y2="242" stroke="#d6552b" stroke-width="3" marker-end="url(#arr-o)"/>
+  <line x1="568" y1="242" x2="587" y2="242" stroke="#d6552b" stroke-width="3" marker-end="url(#arr-o)"/>
+
+  <!-- ================= STEP 1: Wrong Box ================= -->
+  <g transform="translate(34, 122)">
+    <rect width="160" height="236" rx="10" fill="#fffdf8" stroke="#1f1b16" stroke-width="2"/>
+    <rect width="160" height="32" rx="10" fill="#ebe4d6"/>
+    <rect y="20" width="160" height="12" fill="#ebe4d6"/>
+    <line x1="0" y1="32" x2="160" y2="32" stroke="#1f1b16" stroke-width="1.6"/>
+    <text x="14" y="21" class="mono" style="font-size: 10px; fill: #d6552b; letter-spacing: 0.9px;">01 · WRONG BOX</text>
+
+    <!-- Notional field (empty, meant to be used) -->
+    <text x="14" y="57" class="mono" style="font-size: 9px; fill: #4a423a;">NOTIONAL ($)</text>
+    <rect x="14" y="63" width="132" height="30" rx="5" fill="#f7f3ec" stroke="#b9af9e" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <text x="24" y="82" class="mono" style="font-size: 11px; fill: #8c8273;">(empty)</text>
+    <text x="146" y="57" class="mono" style="font-size: 8.5px; fill: #2f7d53;" text-anchor="end">wanted</text>
+
+    <!-- Quantity field (typed by mistake!) -->
+    <text x="14" y="121" class="mono" style="font-size: 9px; fill: #d6552b;">QUANTITY (SHARES)</text>
+    <rect x="14" y="127" width="132" height="34" rx="5" fill="#fceee6" stroke="#d6552b" stroke-width="2.2"/>
+    <text x="24" y="149" class="mono" style="font-size: 14px; fill: #1f1b16;">58,000,000</text>
+    <!-- Text caret -->
+    <line x1="136" y1="134" x2="136" y2="154" stroke="#d6552b" stroke-width="2"/>
+
+    <!-- Swap indicator -->
+    <rect x="14" y="176" width="132" height="22" rx="11" fill="#1f1b16"/>
+    <text x="80" y="191" class="mono" style="font-size: 9px; fill: #f7f3ec;" text-anchor="middle">SHARES ≠ DOLLARS</text>
+
+    <text x="80" y="219" class="sub" style="font-size: 10.5px; font-weight: 700;" text-anchor="middle">Typed into Quantity</text>
+  </g>
+
+  <!-- ================= STEP 2: Missing Price Mask ================= -->
+  <g transform="translate(220, 122)">
+    <rect width="160" height="236" rx="10" fill="#fffdf8" stroke="#1f1b16" stroke-width="2"/>
+    <rect width="160" height="32" rx="10" fill="#ebe4d6"/>
+    <rect y="20" width="160" height="12" fill="#ebe4d6"/>
+    <line x1="0" y1="32" x2="160" y2="32" stroke="#1f1b16" stroke-width="1.6"/>
+    <text x="14" y="21" class="mono" style="font-size: 10px; fill: #d6552b; letter-spacing: 0.9px;">02 · UI QUIRK</text>
+
+    <!-- Formula card -->
+    <text x="14" y="56" class="mono" style="font-size: 9px; fill: #4a423a;">BENCHMARK PRICE</text>
+    <rect x="14" y="62" width="132" height="28" rx="5" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.4"/>
+    <text x="80" y="80" class="mono" style="font-size: 10.5px; fill: #4a423a;" text-anchor="middle">MISSING → × −1</text>
+
+    <!-- Down math arrow -->
+    <text x="80" y="108" class="mono" style="font-size: 15px; fill: #d6552b;" text-anchor="middle">=</text>
+
+    <!-- Displayed misleading number -->
+    <rect x="14" y="116" width="132" height="44" rx="6" fill="#1f1b16"/>
+    <text x="80" y="132" class="mono" style="font-size: 8.5px; fill: #c3b9a8;" text-anchor="middle">SCREEN SHOWED</text>
+    <text x="80" y="151" class="mono" style="font-size: 13.5px; fill: #f47b4f;" text-anchor="middle">−58,000,000</text>
+
+    <!-- Disguise badge -->
+    <rect x="14" y="176" width="132" height="22" rx="11" fill="#f4d9cb" stroke="#d6552b" stroke-width="1.3"/>
+    <text x="80" y="191" class="mono" style="font-size: 8.8px; fill: #b83a14;" text-anchor="middle">LOOKED LIKE $58M</text>
+
+    <text x="80" y="219" class="sub" style="font-size: 10.5px; font-weight: 700;" text-anchor="middle">Disguised the $444B size</text>
+  </g>
+
+  <!-- ================= STEP 3: 711 Alerts Dismissed ================= -->
+  <g transform="translate(406, 122)">
+    <rect width="160" height="236" rx="10" fill="#fffdf8" stroke="#1f1b16" stroke-width="2"/>
+    <rect width="160" height="32" rx="10" fill="#ebe4d6"/>
+    <rect y="20" width="160" height="12" fill="#ebe4d6"/>
+    <line x1="0" y1="32" x2="160" y2="32" stroke="#1f1b16" stroke-width="1.6"/>
+    <text x="14" y="21" class="mono" style="font-size: 10px; fill: #d6552b; letter-spacing: 0.9px;">03 · 1-CLICK SKIP</text>
+
+    <!-- Stacked alert cards -->
+    <rect x="22" y="54" width="122" height="34" rx="5" fill="#f4d9cb" stroke="#1f1b16" stroke-width="1.3"/>
+    <rect x="18" y="61" width="122" height="34" rx="5" fill="#fae9df" stroke="#1f1b16" stroke-width="1.3"/>
+    <rect x="14" y="68" width="122" height="36" rx="5" fill="#fffdf8" stroke="#d6552b" stroke-width="1.9"/>
+    <polygon points="30,78 22,94 38,94" fill="#d6552b"/>
+    <rect x="29" y="83" width="2" height="6" fill="#fffdf8"/>
+    <text x="46" y="86" class="mono" style="font-size: 11px; fill: #d6552b;">711 ALERTS</text>
+    <text x="46" y="98" class="sub" style="font-size: 9px;">System caught error</text>
+
+    <!-- Single Dismiss All Button -->
+    <rect x="14" y="126" width="132" height="36" rx="18" fill="#d6552b" stroke="#1f1b16" stroke-width="2"/>
+    <text x="80" y="149" class="label" style="font-size: 11.5px; fill: #fffdf8;" text-anchor="middle">DISMISS ALL</text>
+    <!-- Crisp cursor arrow clicking button -->
+    <polygon points="118,154 118,176 124,170 131,179 135,176 128,167 136,166" fill="#1f1b16" stroke="#fffdf8" stroke-width="1.3" stroke-linejoin="round"/>
+
+    <rect x="14" y="176" width="102" height="22" rx="11" fill="#ebe4d6"/>
+    <text x="65" y="191" class="mono" style="font-size: 8.5px; fill: #4a423a;" text-anchor="middle">NO SCROLL NEEDED</text>
+
+    <text x="80" y="219" class="sub" style="font-size: 10.5px; font-weight: 700;" text-anchor="middle">Cleared in one click</text>
+  </g>
+
+  <!-- ================= STEP 4: $444B Order Launched ================= -->
+  <g transform="translate(592, 122)">
+    <rect width="174" height="236" rx="10" fill="#1f1b16" stroke="#1f1b16" stroke-width="2"/>
+    <rect width="174" height="32" rx="10" fill="#d6552b"/>
+    <rect y="20" width="174" height="12" fill="#d6552b"/>
+    <text x="14" y="21" class="mono" style="font-size: 10px; fill: #fffdf8; letter-spacing: 0.9px;">04 · MARKET HIT</text>
+
+    <!-- Big hero number -->
+    <text x="87" y="72" class="display" style="font-size: 32px; fill: #f47b4f;" text-anchor="middle">$444B</text>
+    <text x="87" y="92" class="mono" style="font-size: 10px; fill: #f2ebdf;" text-anchor="middle">349 stocks · 13 countries</text>
+
+    <!-- Divider -->
+    <line x1="18" y1="106" x2="156" y2="106" stroke="#3c342b" stroke-width="1.2"/>
+
+    <!-- Mini OMX Stockholm 30 plunge chart -->
+    <text x="18" y="124" class="mono" style="font-size: 8.8px; fill: #c3b9a8;">OMX STOCKHOLM 30</text>
+    <text x="156" y="124" class="mono" style="font-size: 9px; fill: #f47b4f;" text-anchor="end">≈ −8%</text>
+    <polyline points="18,140 50,141 64,138 76,178 96,172 118,158 140,152 156,149" fill="none" stroke="#f47b4f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="18" y1="140" x2="156" y2="140" stroke="#5a4e41" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="76" cy="178" r="4" fill="#d6552b" stroke="#f2ebdf" stroke-width="1.5"/>
+    <text x="87" y="196" class="mono" style="font-size: 8.5px; fill: #c3b9a8;" text-anchor="middle">Plunged in 5 minutes</text>
+
+    <text x="87" y="219" class="sub" style="font-size: 10.5px; fill: #f2ebdf; font-weight: 700;" text-anchor="middle">~$1.4B filled before cancel</text>
+  </g>
+
+  <!-- ================= BOTTOM OUTCOME BAR ================= -->
+  <g transform="translate(34, 380)">
+    <rect width="732" height="44" rx="8" fill="#ebe4d6" stroke="#1f1b16" stroke-width="1.6"/>
+    <rect x="14" y="11" width="98" height="22" rx="4" fill="#d6552b"/>
+    <text x="63" y="26" class="mono" style="font-size: 10px; fill: #fffdf8; letter-spacing: 0.7px;" text-anchor="middle">MAY 2024</text>
+    <text x="128" y="27" class="label" style="font-size: 13px;">UK regulators fined Citigroup £61.6M combined</text>
+    <text x="716" y="27" class="mono" style="font-size: 11px; fill: #4a423a;" text-anchor="end">FCA £27.77M · PRA £33.88M</text>
+  </g>
+</svg>

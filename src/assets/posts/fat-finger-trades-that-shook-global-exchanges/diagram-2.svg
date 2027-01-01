@@ -1,0 +1,161 @@
+<svg viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d2-title d2-desc">
+  <title id="d2-title">Split-path guardrail diagram comparing a soft block versus four automated hard blocks</title>
+  <desc id="d2-desc">Top lane shows a flimsy velvet-rope soft block with a Dismiss All button that lets a 58,000,000 order sprint straight to the exchange. Bottom lane shows four solid hard blocks—Quantity Limit, Notional Cap, Price Collar, and Kill-Switch—stopping the order before it reaches the exchange.</desc>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .good { fill: #2f7d53; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 13px; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-weight: 600; }
+      .display { font-family: 'Fraunces', Georgia, serif; font-weight: 900; fill: #1f1b16; }
+    </style>
+    <marker id="d2-arr-o" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d6552b"/>
+    </marker>
+    <marker id="d2-arr-g" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2f7d53"/>
+    </marker>
+  </defs>
+
+  <!-- Warm paper background -->
+  <rect width="800" height="440" class="paper"/>
+  <rect width="800" height="6" class="accent"/>
+
+  <!-- Header -->
+  <text x="36" y="34" class="mono" style="font-size: 11px; fill: #d6552b; letter-spacing: 1.4px;">LIT BULB LAB · TRADING</text>
+  <text x="764" y="34" class="mono" style="font-size: 11px; fill: #4a423a; letter-spacing: 1.1px;" text-anchor="end">SOFT BLOCK VS HARD BLOCKS</text>
+  <line x1="36" y1="48" x2="764" y2="48" stroke="#dcd3c3" stroke-width="1.5"/>
+
+  <!-- ================= TOP LANE: SOFT BLOCK (VELVET ROPE) ================= -->
+  <g transform="translate(36, 68)">
+    <rect width="728" height="148" rx="12" fill="#fcf3ee" stroke="#d6552b" stroke-width="2"/>
+    <rect x="14" y="12" width="178" height="22" rx="4" fill="#d6552b"/>
+    <text x="103" y="27" class="mono" style="font-size: 10px; fill: #fffdf8; letter-spacing: 0.7px;" text-anchor="middle">PATH A · SOFT BLOCK</text>
+    <text x="712" y="27" class="mono" style="font-size: 10px; fill: #b83a14;" text-anchor="end">COLLAPSES UNDER ALERT FATIGUE</text>
+
+    <!-- Incoming order chip -->
+    <g transform="translate(18, 66)">
+      <rect width="128" height="46" rx="8" fill="#1f1b16"/>
+      <text x="64" y="20" class="mono" style="font-size: 9px; fill: #c3b9a8;" text-anchor="middle">FAT-FINGER ORDER</text>
+      <text x="64" y="36" class="mono" style="font-size: 13px; fill: #f47b4f;" text-anchor="middle">58,000,000</text>
+    </g>
+
+    <!-- Flimsy velvet rope stanchions -->
+    <g transform="translate(274, 58)">
+      <!-- Left post -->
+      <rect x="0" y="18" width="10" height="44" rx="2" fill="#c9a86a" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="5" cy="14" r="6" fill="#c9a86a" stroke="#1f1b16" stroke-width="1.5"/>
+      <rect x="-8" y="60" width="26" height="6" rx="3" fill="#1f1b16"/>
+      <!-- Right post -->
+      <rect x="92" y="18" width="10" height="44" rx="2" fill="#c9a86a" stroke="#1f1b16" stroke-width="1.5"/>
+      <circle cx="97" cy="14" r="6" fill="#c9a86a" stroke="#1f1b16" stroke-width="1.5"/>
+      <rect x="84" y="60" width="26" height="6" rx="3" fill="#1f1b16"/>
+      <!-- Sagging velvet rope -->
+      <path d="M 10 26 Q 51 64 92 26" fill="none" stroke="#d6552b" stroke-width="5.5" stroke-linecap="round"/>
+      <text x="51" y="76" class="mono" style="font-size: 9px; fill: #4a423a;" text-anchor="middle">VELVET ROPE</text>
+    </g>
+
+    <!-- Dashed arc showing order leaping straight over the velvet rope (drawn BEFORE button so text stays crystal clear) -->
+    <path d="M 148 88 L 210 88 C 232 88 244 55 270 55 L 380 55 C 406 55 418 88 456 88 L 570 88" fill="none" stroke="#d6552b" stroke-width="3.2" stroke-dasharray="8 5" marker-end="url(#d2-arr-o)"/>
+
+    <!-- Floating Dismiss All button right over the rope -->
+    <g transform="translate(268, 42)">
+      <rect width="114" height="26" rx="13" fill="#d6552b" stroke="#1f1b16" stroke-width="1.8"/>
+      <text x="57" y="17" class="mono" style="font-size: 9.5px; fill: #fffdf8;" text-anchor="middle">DISMISS ALL</text>
+    </g>
+    <!-- Sprint speed lines -->
+    <line x1="454" y1="74" x2="492" y2="74" stroke="#d6552b" stroke-width="2" stroke-linecap="round"/>
+    <line x1="468" y1="102" x2="508" y2="102" stroke="#d6552b" stroke-width="2" stroke-linecap="round"/>
+    <text x="488" y="122" class="mono" style="font-size: 9.5px; fill: #b83a14;" text-anchor="middle">STRAIGHT THROUGH</text>
+
+    <!-- Exchange target (hit!) -->
+    <g transform="translate(578, 56)">
+      <rect x="-5" y="-5" width="142" height="76" rx="12" fill="none" stroke="#d6552b" stroke-width="2" stroke-dasharray="4 3"/>
+      <rect width="132" height="66" rx="9" fill="#d6552b" stroke="#1f1b16" stroke-width="2"/>
+      <text x="66" y="25" class="mono" style="font-size: 10px; fill: #fde5d8; letter-spacing: 0.7px;" text-anchor="middle">EXCHANGE</text>
+      <text x="66" y="45" class="label" style="font-size: 13px; fill: #fffdf8;" text-anchor="middle">FLASH CRASH</text>
+      <text x="66" y="59" class="mono" style="font-size: 8.5px; fill: #fde5d8;" text-anchor="middle">milliseconds</text>
+    </g>
+  </g>
+
+  <!-- ================= BOTTOM LANE: HARD BLOCKS (4 SOLID GATES) ================= -->
+  <g transform="translate(36, 232)">
+    <rect width="728" height="154" rx="12" fill="#fffdf8" stroke="#1f1b16" stroke-width="2.2"/>
+    <rect x="14" y="12" width="186" height="22" rx="4" fill="#2f7d53"/>
+    <text x="107" y="27" class="mono" style="font-size: 10px; fill: #fffdf8; letter-spacing: 0.7px;" text-anchor="middle">PATH B · HARD BLOCKS</text>
+    <text x="712" y="27" class="mono" style="font-size: 10px; fill: #2f7d53;" text-anchor="end">NO POP-UP · NO OVERRIDE BUTTON</text>
+
+    <!-- Incoming order chip -->
+    <g transform="translate(18, 69)">
+      <rect width="128" height="46" rx="8" fill="#1f1b16"/>
+      <text x="64" y="20" class="mono" style="font-size: 9px; fill: #c3b9a8;" text-anchor="middle">FAT-FINGER ORDER</text>
+      <text x="64" y="36" class="mono" style="font-size: 13px; fill: #f47b4f;" text-anchor="middle">58,000,000</text>
+    </g>
+
+    <!-- Arrow hitting the first wall -->
+    <line x1="146" y1="92" x2="180" y2="92" stroke="#d6552b" stroke-width="3.2" marker-end="url(#d2-arr-o)"/>
+
+    <!-- Solid Barrier 1: Quantity Limit -->
+    <g transform="translate(189, 54)">
+      <rect width="84" height="76" rx="6" fill="#1f1b16" stroke="#1f1b16" stroke-width="2"/>
+      <rect x="0" y="0" width="84" height="10" rx="3" fill="#2f7d53"/>
+      <text x="42" y="34" class="mono" style="font-size: 9px; fill: #f2ebdf;" text-anchor="middle">QUANTITY</text>
+      <text x="42" y="48" class="mono" style="font-size: 9px; fill: #f2ebdf;" text-anchor="middle">LIMIT</text>
+      <text x="42" y="65" class="sub" style="font-size: 9px; fill: #c3b9a8;" text-anchor="middle">max shares</text>
+    </g>
+
+    <!-- Solid Barrier 2: Notional Cap -->
+    <g transform="translate(285, 54)">
+      <rect width="84" height="76" rx="6" fill="#1f1b16" stroke="#1f1b16" stroke-width="2"/>
+      <rect x="0" y="0" width="84" height="10" rx="3" fill="#2f7d53"/>
+      <text x="42" y="34" class="mono" style="font-size: 9px; fill: #f2ebdf;" text-anchor="middle">NOTIONAL</text>
+      <text x="42" y="48" class="mono" style="font-size: 9px; fill: #f2ebdf;" text-anchor="middle">CAP</text>
+      <text x="42" y="65" class="sub" style="font-size: 9px; fill: #c3b9a8;" text-anchor="middle">max $ value</text>
+    </g>
+
+    <!-- Solid Barrier 3: Price Collar -->
+    <g transform="translate(381, 54)">
+      <rect width="84" height="76" rx="6" fill="#1f1b16" stroke="#1f1b16" stroke-width="2"/>
+      <rect x="0" y="0" width="84" height="10" rx="3" fill="#2f7d53"/>
+      <text x="42" y="34" class="mono" style="font-size: 9px; fill: #f2ebdf;" text-anchor="middle">PRICE</text>
+      <text x="42" y="48" class="mono" style="font-size: 9px; fill: #f2ebdf;" text-anchor="middle">COLLAR</text>
+      <text x="42" y="65" class="sub" style="font-size: 9px; fill: #c3b9a8;" text-anchor="middle">safe band</text>
+    </g>
+
+    <!-- Solid Barrier 4: Kill-Switch -->
+    <g transform="translate(477, 54)">
+      <rect width="84" height="76" rx="6" fill="#1f1b16" stroke="#1f1b16" stroke-width="2"/>
+      <rect x="0" y="0" width="84" height="10" rx="3" fill="#2f7d53"/>
+      <text x="42" y="34" class="mono" style="font-size: 9px; fill: #f2ebdf;" text-anchor="middle">KILL-</text>
+      <text x="42" y="48" class="mono" style="font-size: 9px; fill: #f2ebdf;" text-anchor="middle">SWITCH</text>
+      <text x="42" y="65" class="sub" style="font-size: 9px; fill: #c3b9a8;" text-anchor="middle">instant off</text>
+    </g>
+
+    <!-- Calm protected exchange on the right -->
+    <g transform="translate(578, 59)">
+      <rect width="132" height="66" rx="9" fill="#e5f2eb" stroke="#2f7d53" stroke-width="2.2"/>
+      <text x="66" y="25" class="mono" style="font-size: 10px; fill: #2f7d53; letter-spacing: 0.7px;" text-anchor="middle">EXCHANGE</text>
+      <text x="66" y="45" class="label" style="font-size: 13px; fill: #1f1b16;" text-anchor="middle">PROTECTED</text>
+      <text x="66" y="59" class="mono" style="font-size: 8.5px; fill: #2f7d53;" text-anchor="middle">0 shares leaked</text>
+    </g>
+
+    <!-- Blocked badge floating cleanly in front above the impact arrow -->
+    <g transform="translate(116, 44)">
+      <rect width="66" height="20" rx="10" fill="#d6552b" stroke="#fffdf8" stroke-width="2"/>
+      <text x="33" y="13.5" class="mono" style="font-size: 8.5px; fill: #fffdf8;" text-anchor="middle">BLOCKED</text>
+    </g>
+
+    <!-- Rebound X under arrows -->
+    <text x="373" y="144" class="mono" style="font-size: 9px; fill: #4a423a;" text-anchor="middle">AUTOMATED PRE-TRADE RISK CONTROLS</text>
+  </g>
+
+  <!-- Footer rule -->
+  <text x="36" y="416" class="sub" style="font-size: 11.5px;">In the U.S., <tspan style="font-weight: 700; fill: #1f1b16;">SEC Rule 15c3-5</tspan> (Market Access Rule) mandates direct automated hard blocks and kill-switch controls.</text>
+  <text x="764" y="416" class="mono" style="font-size: 10px; fill: #d6552b;" text-anchor="end">STOP BEFORE SEND</text>
+</svg>

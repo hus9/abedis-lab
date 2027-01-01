@@ -1,0 +1,124 @@
+---
+title: "711 Warning Alerts Didn't Stop One Click From Launching a $444 Billion Order"
+gist: "Because exchanges match orders in milliseconds, a single typo can spark a flash crash — especially when software lets one click skip 711 warnings instead of stopping the trade."
+category: Trading
+topic: "Fat-finger trades that shook global exchanges"
+pubDate: 2027-01-01
+readingTime: 5
+---
+
+import CompareCard from '../../components/CompareCard.astro';
+
+The system caught the mistake and fired 711 warning alerts — and one click still launched a $444 billion order across 13 countries.
+
+Nobody hacked the market. Nobody wrote a clever algorithm. Somebody hit the wrong box on a screen.
+
+In trading, that kind of mistake is called a **fat-finger error** — a plain physical keyboard or screen input slip. You add an extra zero, swap the price and quantity boxes, or pick the wrong unit from a dropdown.
+
+Then software turns a tiny human fumble into a very expensive mistake.
+
+![Editorial illustration of a giant fingertip hovering over a glowing Dismiss All button atop a stack of 711 warning pop-ups beside a single banana worth $0.58 and a shipping crate stamped 58,000,000](../../assets/posts/fat-finger-trades-that-shook-global-exchanges/hero.svg)
+
+## One banana, or fifty-eight million?
+
+Imagine ordering groceries online. You want **1 banana for $0.58**.
+
+Instead, you accidentally type **58,000,000** into the quantity box. A giant pile of warning pop-ups explodes across your screen.
+
+You click **"Dismiss All."**
+
+Before your brain catches up and hits cancel, the store has already charged your card and started dispatching truckloads of bananas.
+
+Electronic stock exchanges work like that store, except faster. Modern exchanges match orders in **milliseconds** — thousandths of a second.
+
+So when a bogus order slips out, it can bounce across multiple trading venues and trigger a multi-minute **flash crash** (a sudden, brief market plunge) before a human even realizes what happened and cancels it.
+
+Most of the famous disasters come from three painfully ordinary mistakes:
+
+- Adding an extra zero.
+- Swapping the **price** box and the **quantity** box.
+- Picking the wrong **unit** — like shares instead of cash.
+
+## Selling 40 times more shares than existed — for 1 yen each
+
+On **December 8, 2005**, in Tokyo, a broker at **Mizuho Securities** meant to sell **1 share** of newly listed **J-Com Co.** for **610,000 yen**.
+
+Instead, the broker entered an order to sell **610,000 shares for 1 yen each**.
+
+Just one small catch: J-Com only had roughly **14,400 shares** actually issued. Mizuho was trying to sell **over 40 times** more shares than the company had ever created. For pocket change.
+
+Normally, you would hit cancel and quietly apologize to your boss.
+
+Here, the **Tokyo Stock Exchange's** software refused Mizuho's cancellation requests. There was no "undo."
+
+By the time the dust settled, Mizuho was stuck with a net loss of roughly **40.7 billion yen**.
+
+## The day 2.8 billion "ghost shares" appeared out of thin air
+
+On **April 6, 2018**, in South Korea, an employee at **Samsung Securities** had a routine job: pay a **cash dividend** (a cash payout per share) of **1,000 won per share** to employees in the stock-ownership plan.
+
+Instead of selecting **"won,"** the employee selected **"shares."**
+
+With one dropdown slip, Samsung Securities accidentally created **2.8 billion "ghost shares."** On paper, they were worth roughly **112.6 trillion won / $105 billion** — more than **30 times** Samsung Securities' actual issued stock.
+
+Then came the part that sounds like a sitcom plot.
+
+The company's own internal software actually let employees sell phantom shares that did not exist. **16 employees** saw phantom shares worth more than 30 times the entire brokerage appear in employee accounts and immediately tried to cash out before anyone noticed.
+
+They sold **5.01 million** non-existent shares in the **37 minutes** before accounts were frozen, knocking the stock down more than **11%**.
+
+## 711 warnings, one click, and a very unhelpful minus sign
+
+On **May 2, 2022** — a **UK bank holiday** — a trader at **Citigroup Global Markets Limited** in London meant to sell a **$58 million equity basket** (a bundle of stocks sold together).
+
+Instead, the trader typed **58 million** into the **quantity** field (how many shares) instead of the **notional** field (the total dollar value).
+
+That turned a routine trade into a **$444 billion** order across **349 stocks** in **13 countries**.
+
+Here is the strangest part: Citigroup's system **actually caught it**. It fired **711 warning alerts**.
+
+So why didn't it stop?
+
+Two screen quirks teamed up at the exact wrong moment:
+
+- **One click cleared everything.** The screen let the trader override all **711 warnings** in a single click, without even scrolling through them.
+- **A missing price disguised the number.** A missing **benchmark price** (a reference price used to calculate an order's value) defaulted to multiplying the bogus quantity by **`-1`**. So the screen displayed **`-58,000,000`** — close enough to the **$58 million** the trader meant to enter that it helped lull them right past every alarm.
+
+Before the order was canceled, roughly **$1.4 billion** went through. Sweden's **OMX Stockholm 30** index plunged nearly **8%** in **five minutes**.
+
+In **May 2024**, UK regulators fined Citigroup a combined **£61.6 million** — **£27.77 million** from the FCA (the UK's market regulator) and **£33.88 million** from the PRA (its banking regulator).
+
+![Four-step UI chain diagram showing Citigroup's May 2, 2022 fat-finger error: typing 58,000,000 in Quantity instead of Notional, a missing benchmark price multiplying by negative one to display -58,000,000, one click dismissing all 711 warning alerts, and a $444 billion order hitting 349 stocks in 13 countries](../../assets/posts/fat-finger-trades-that-shook-global-exchanges/diagram.svg)
+
+## Pop-ups beg. Hard blocks actually stop you.
+
+After reading those three stories, a pattern jumps out. Humans are going to make typos. The real question is what the software does next.
+
+A warning pop-up is a **soft block**. It flashes red, asks "Are you sure?", and hands you the override button.
+
+When hundreds of warnings pile up, **alert fatigue** kicks in — your brain stops reading them and reaches for the fastest way to make the noise stop. One "Dismiss All" click wipes out 711 alarms without reading a single one.
+
+The alternative is **pre-trade risk controls** — automated **hard blocks** that reject absurd orders *before* they ever reach an exchange. No pop-up. No override button. No truckloads of bananas.
+
+<CompareCard
+  caption="How automated hard blocks compare to warning pop-ups that ask politely."
+  rows={[
+    { term: "Soft block (warning pop-up)", meaning: "Asks 'are you sure?' — collapses under alert fatigue" },
+    { term: "Quantity limits", meaning: "Hard cap on how many shares fit in one order" },
+    { term: "Notional value caps", meaning: "Hard cap on the total dollar value of one order" },
+    { term: "Price collars", meaning: "Blocks prices far outside normal trading range" },
+    { term: "Kill-switch", meaning: "Instant shutoff to stop runaway orders" },
+  ]}
+/>
+
+In the U.S., **SEC Rule 15c3-5** (the **Market Access Rule**) puts this in writing. Broker-dealers providing market access must maintain direct, exclusive automated risk controls and kill-switch capabilities — instead of relying on manual trader review.
+
+![Split-path guardrail diagram comparing a flimsy velvet-rope soft block with a Dismiss All button that lets a 58,000,000 order sprint to the exchange against four solid hard blocks labeled Quantity Limit, Notional Cap, Price Collar, and Kill-Switch that stop the order before it leaves](../../assets/posts/fat-finger-trades-that-shook-global-exchanges/diagram-2.svg)
+
+## Humans still have thumbs
+
+None of these crashes required a genius villain. They just required a person making a distracted slip — swapping two fields, picking shares instead of won, or trusting a misleading minus sign.
+
+Electronic markets turn those tiny slips into billions of dollars in milliseconds.
+
+If your software lets one click skip 711 alarms, the typo isn't the real bug. The real bug is shipping **58,000,000** bananas when a customer clearly only wanted one.

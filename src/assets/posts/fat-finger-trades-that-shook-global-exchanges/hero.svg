@@ -1,0 +1,193 @@
+<svg viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Giant fingertip hovering over a Dismiss All button atop 711 warning pop-ups beside a single banana and a crate stamped 58,000,000</title>
+  <desc id="hero-desc">Editorial diagram illustrating how a single click dismisses 711 warning alerts while comparing one banana worth $0.58 against a massive shipping crate stamped 58,000,000.</desc>
+  <defs>
+    <style>
+      .paper { fill: #f7f3ec; }
+      .raised { fill: #ebe4d6; }
+      .ink { fill: #1f1b16; }
+      .ink-soft { fill: #4a423a; }
+      .accent { fill: #d6552b; }
+      .accent-soft { fill: #f4d9cb; }
+      .label { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 13px; fill: #1f1b16; }
+      .sub { font-family: 'Atkinson Hyperlegible', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; fill: #4a423a; }
+      .mono { font-family: 'IBM Plex Mono', Menlo, monospace; font-weight: 600; }
+      .display { font-family: 'Fraunces', Georgia, serif; font-weight: 900; fill: #1f1b16; }
+    </style>
+    <pattern id="dotgrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#e0d8ca"/>
+    </pattern>
+    <radialGradient id="btnGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#d6552b" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#d6552b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f7f3ec" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Warm paper background + subtle editorial grid -->
+  <rect width="800" height="440" class="paper"/>
+  <rect width="800" height="440" fill="url(#dotgrid)"/>
+
+  <!-- Top accent stripe -->
+  <rect width="800" height="6" class="accent"/>
+
+  <!-- Header bar -->
+  <text x="42" y="38" class="mono" style="font-size: 11px; fill: #d6552b; letter-spacing: 1.5px;">LIT BULB LAB · TRADING</text>
+  <text x="758" y="38" class="mono" style="font-size: 11px; fill: #4a423a; letter-spacing: 1.2px;" text-anchor="end">711 ALERTS · 1 CLICK · $444B</text>
+  <line x1="42" y1="52" x2="758" y2="52" stroke="#dcd3c3" stroke-width="1.5"/>
+
+  <!-- Vertical divider separating alert stack from banana vs crate -->
+  <line x1="448" y1="74" x2="448" y2="390" stroke="#d5cbb9" stroke-width="1.5" stroke-dasharray="5 6"/>
+
+  <!-- Ground baseline -->
+  <line x1="42" y1="364" x2="758" y2="364" stroke="#1f1b16" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- ================= LEFT HALF: 711 Warning Stack + Dismiss All + Fingertip ================= -->
+  <text x="42" y="80" class="mono" style="font-size: 10.5px; fill: #4a423a; letter-spacing: 1.2px;">THE ALERT CASCADE</text>
+
+  <!-- Depth shadow beneath card stack -->
+  <ellipse cx="242" cy="364" rx="154" ry="8" fill="#dfd7c8"/>
+
+  <!-- Stacked warning pop-ups (back to front, slightly fanned for 711 feel) -->
+  <g stroke="#1f1b16" stroke-width="1.8">
+    <!-- Deepest layer -->
+    <rect x="114" y="294" width="234" height="58" rx="7" fill="#efe7da" transform="rotate(-4 231 323)"/>
+    <rect x="130" y="280" width="234" height="58" rx="7" fill="#f7e4da" transform="rotate(3 247 309)"/>
+    <rect x="108" y="266" width="234" height="58" rx="7" fill="#fffdf8" transform="rotate(-2 225 295)"/>
+    <rect x="134" y="252" width="234" height="58" rx="7" fill="#f4d9cb" transform="rotate(2.2 251 281)"/>
+    <rect x="112" y="238" width="234" height="58" rx="7" fill="#fffdf8" transform="rotate(-1.5 229 267)"/>
+    <rect x="128" y="224" width="234" height="58" rx="7" fill="#fbe8df" transform="rotate(1.6 245 253)"/>
+    <rect x="118" y="210" width="234" height="58" rx="7" fill="#fffdf8" transform="rotate(-0.8 235 239)"/>
+    <!-- Frontmost visible warning card -->
+    <rect x="124" y="196" width="236" height="62" rx="8" fill="#fffdf8" stroke="#d6552b" stroke-width="2.2"/>
+  </g>
+
+  <!-- Alert detail inside front card -->
+  <g>
+    <polygon points="150,213 136,240 164,240" fill="#d6552b" stroke="#1f1b16" stroke-width="1.5" stroke-linejoin="round"/>
+    <rect x="148.5" y="222" width="3" height="9" rx="1.5" fill="#fffdf8"/>
+    <circle cx="150" cy="235" r="1.8" fill="#fffdf8"/>
+    <text x="176" y="223" class="mono" style="font-size: 11px; fill: #d6552b; letter-spacing: 0.6px;">ALERT 711 OF 711</text>
+    <text x="176" y="241" class="sub" style="font-size: 11.5px; fill: #1f1b16; font-weight: 700;">Order exceeds limit!</text>
+  </g>
+
+  <!-- Tiny mini red warning chips popping off stack sides -->
+  <g>
+    <rect x="64" y="232" width="54" height="22" rx="4" fill="#d6552b" stroke="#1f1b16" stroke-width="1.5" transform="rotate(-11 91 243)"/>
+    <text x="91" y="247" class="mono" style="font-size: 9px; fill: #fffdf8;" text-anchor="middle" transform="rotate(-11 91 243)">#104</text>
+
+    <rect x="358" y="246" width="56" height="22" rx="4" fill="#c94122" stroke="#1f1b16" stroke-width="1.5" transform="rotate(9 386 257)"/>
+    <text x="386" y="261" class="mono" style="font-size: 9px; fill: #fffdf8;" text-anchor="middle" transform="rotate(9 386 257)">#529</text>
+
+    <rect x="74" y="294" width="48" height="20" rx="4" fill="#f4d9cb" stroke="#d6552b" stroke-width="1.5" transform="rotate(7 98 304)"/>
+    <text x="98" y="308" class="mono" style="font-size: 8.5px; fill: #b83a14;" text-anchor="middle" transform="rotate(7 98 304)">#012</text>
+
+    <rect x="356" y="302" width="52" height="20" rx="4" fill="#f4d9cb" stroke="#d6552b" stroke-width="1.5" transform="rotate(-7 382 312)"/>
+    <text x="382" y="316" class="mono" style="font-size: 8.5px; fill: #b83a14;" text-anchor="middle" transform="rotate(-7 382 312)">#688</text>
+  </g>
+
+  <!-- Glowing Dismiss All button resting atop the warning stack -->
+  <ellipse cx="242" cy="176" rx="126" ry="44" fill="url(#btnGlow)"/>
+  <g>
+    <!-- Button base/depth -->
+    <rect x="150" y="158" width="184" height="44" rx="22" fill="#1f1b16"/>
+    <!-- Button cap -->
+    <rect x="150" y="152" width="184" height="44" rx="22" fill="#d6552b" stroke="#1f1b16" stroke-width="2.4"/>
+    <text x="242" y="180" class="label" style="font-size: 16px; fill: #fffdf8; letter-spacing: 0.8px;" text-anchor="middle">DISMISS ALL</text>
+  </g>
+
+  <!-- Concentric hover rings around the fingertip target -->
+  <ellipse cx="242" cy="152" rx="44" ry="12" fill="none" stroke="#d6552b" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.75"/>
+  <ellipse cx="242" cy="152" rx="24" ry="7" fill="none" stroke="#d6552b" stroke-width="1.8" opacity="0.9"/>
+
+  <!-- Giant stylized editorial fingertip descending from top -->
+  <g transform="translate(242, 0)">
+    <!-- Soft drop shadow onto button area -->
+    <path d="M -26 60 L -26 116 C -26 135 -14 146 0 146 C 14 146 26 135 26 116 L 26 60 Z" fill="#1f1b16" opacity="0.14" transform="translate(5, 6)"/>
+    <!-- Finger body -->
+    <path d="M -26 52 L -26 114 C -26 132 -14 143 0 143 C 14 143 26 132 26 114 L 26 52 Z" fill="#f3dfc8" stroke="#1f1b16" stroke-width="2.6" stroke-linejoin="round"/>
+    <!-- Subtle warm shading strip along right side -->
+    <path d="M 10 54 L 10 118 C 10 129 6 136 1 141 C 14 140 24 130 24 114 L 24 54 Z" fill="#e5c8a7"/>
+    <!-- Knuckle creases -->
+    <path d="M -14 78 Q 0 83 14 78" fill="none" stroke="#c3a07e" stroke-width="2" stroke-linecap="round"/>
+    <path d="M -11 86 Q 0 90 11 86" fill="none" stroke="#c3a07e" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Fingernail -->
+    <path d="M -15 110 C -15 103 -8 100 0 100 C 8 100 15 103 15 110 L 15 123 C 15 131 8 136 0 136 C -8 136 -15 131 -15 123 Z" fill="#fffaf3" stroke="#1f1b16" stroke-width="2"/>
+    <path d="M -10 110 C -6 106 6 106 10 110" fill="none" stroke="#e0cbb3" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Vertical motion ticks -->
+    <line x1="-40" y1="86" x2="-40" y2="112" stroke="#d6552b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="40" y1="86" x2="40" y2="112" stroke="#d6552b" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Count badge -->
+  <text x="242" y="392" class="label" text-anchor="middle">1 click skips all 711 alarms</text>
+  <text x="242" y="412" class="sub" text-anchor="middle">No scroll. No confirmation. Order fires in ms.</text>
+
+  <!-- ================= RIGHT HALF: Single Banana vs 58,000,000 Crate ================= -->
+  <text x="478" y="80" class="mono" style="font-size: 10.5px; fill: #4a423a; letter-spacing: 1.2px;">INTENDED VS TYPED</text>
+
+  <!-- Intended: Single banana -->
+  <g transform="translate(476, 272)">
+    <!-- Shadow -->
+    <ellipse cx="38" cy="91" rx="34" ry="5" fill="#dfd7c8"/>
+    <!-- Banana shape -->
+    <path d="M 8 56 C 14 78 44 88 69 73 C 73 70 72 64 67 63 C 51 69 30 66 19 49 C 16 45 10 46 8 56 Z" fill="#f0c84b" stroke="#1f1b16" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Banana inner highlight curve -->
+    <path d="M 19 59 C 28 73 48 78 63 70" fill="none" stroke="#fce288" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Stem and tip -->
+    <path d="M 11 49 L 7 40 L 14 39 L 16 48 Z" fill="#6b512f" stroke="#1f1b16" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="70" cy="68" r="2.8" fill="#4a3820"/>
+    <!-- Callout label above -->
+    <rect x="-2" y="-12" width="84" height="36" rx="6" fill="#fffdf8" stroke="#1f1b16" stroke-width="1.6"/>
+    <text x="40" y="3" class="mono" style="font-size: 9.5px; fill: #2f7d53;" text-anchor="middle">WANTED</text>
+    <text x="40" y="18" class="label" style="font-size: 12px;" text-anchor="middle">1 · $0.58</text>
+    <line x1="40" y1="24" x2="40" y2="54" stroke="#1f1b16" stroke-width="1.3" stroke-dasharray="3 3"/>
+  </g>
+
+  <!-- Massive Shipping Crate stamped 58,000,000 -->
+  <g transform="translate(576, 132)">
+    <!-- Isometric top lid -->
+    <polygon points="0,34 38,0 180,0 144,34" fill="#e7d4b6" stroke="#1f1b16" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Isometric side panel -->
+    <polygon points="144,34 180,0 180,198 144,232" fill="#d3b992" stroke="#1f1b16" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Front face -->
+    <rect x="0" y="34" width="144" height="198" fill="#dfcaa8" stroke="#1f1b16" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Wooden crate frame slats -->
+    <rect x="12" y="46" width="120" height="174" fill="#ead8bc" stroke="#8b704e" stroke-width="1.8"/>
+    <line x1="12" y1="46" x2="132" y2="220" stroke="#c5aa82" stroke-width="2.2"/>
+    <line x1="132" y1="46" x2="12" y2="220" stroke="#c5aa82" stroke-width="2.2"/>
+
+    <!-- Side diagonal brace -->
+    <line x1="149" y1="40" x2="175" y2="192" stroke="#8b704e" stroke-width="1.6" opacity="0.7"/>
+    <line x1="149" y1="220" x2="175" y2="14" stroke="#8b704e" stroke-width="1.6" opacity="0.7"/>
+
+    <!-- Top shipping tape strip -->
+    <polygon points="62,34 100,0 120,0 82,34" fill="#d6552b" opacity="0.85"/>
+
+    <!-- Orange stenciled stamp plate -->
+    <rect x="8" y="96" width="128" height="72" rx="4" fill="#fffdf8" stroke="#d6552b" stroke-width="2.8" transform="rotate(-4 72 132)"/>
+    <text x="72" y="121" class="mono" style="font-size: 9.5px; fill: #d6552b; letter-spacing: 1px;" text-anchor="middle" transform="rotate(-4 72 132)">QUANTITY</text>
+    <text x="72" y="144" class="mono" style="font-size: 16.5px; fill: #1f1b16; letter-spacing: 0.2px;" text-anchor="middle" transform="rotate(-4 72 132)">58,000,000</text>
+    <text x="72" y="159" class="mono" style="font-size: 8.5px; fill: #4a423a;" text-anchor="middle" transform="rotate(-4 72 132)">DISPATCHED · NO UNDO</text>
+
+    <!-- Up arrows stamp in bottom-left corner -->
+    <g stroke="#1f1b16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="28" y1="208" x2="28" y2="190"/>
+      <polyline points="23,195 28,189 33,195"/>
+      <line x1="42" y1="208" x2="42" y2="190"/>
+      <polyline points="37,195 42,189 47,195"/>
+      <line x1="22" y1="212" x2="48" y2="212"/>
+    </g>
+
+    <!-- Corner nails -->
+    <circle cx="8" cy="42" r="2" fill="#4a423a"/>
+    <circle cx="136" cy="42" r="2" fill="#4a423a"/>
+    <circle cx="8" cy="224" r="2" fill="#4a423a"/>
+    <circle cx="136" cy="224" r="2" fill="#4a423a"/>
+  </g>
+
+  <!-- Right half footer caption -->
+  <text x="614" y="392" class="label" text-anchor="middle">One extra slip, massive scale</text>
+  <text x="614" y="412" class="sub" text-anchor="middle">Quantity box vs. dollar value box.</text>
+</svg>
